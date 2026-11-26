@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T16:55:35.369201",
+  "generated_at": "2026-11-26T18:06:12.705732",
   "issue": {
     "url": "https://github.com/hashicorp/terraform-provider-aws/issues/47005"
   },
@@ -10,22 +10,22 @@
   },
   "source_repo": {
     "repo": "hashicorp/terraform-provider-aws",
-    "commit": "6070c09bd2d301b60b153b2da992952e87da853d"
+    "commit": "e01f7a86e40e0217eb243b04b08aa5447469375f"
   },
   "dashboard": {
     "provider": "hashicorp/aws",
-    "list_resources": 280
+    "list_resources": 286
   },
   "provider_schema": {
     "provider": "hashicorp/aws",
-    "version": "6.73.0",
+    "version": "6.74.0",
     "terraform_version": "1.17.2",
     "counts": {
-      "resources": 1766,
+      "resources": 1771,
       "data_sources": 689,
       "ephemeral_resources": 11,
-      "list_resources": 280,
-      "identity_resources": 582,
+      "list_resources": 286,
+      "identity_resources": 589,
       "actions": 12
     },
     "list_resources": [
@@ -86,8 +86,10 @@
       "aws_cloudwatch_metric_alarm",
       "aws_cloudwatchomni_access_grant",
       "aws_cloudwatchomni_access_profile",
+      "aws_cloudwatchomni_alert",
       "aws_cloudwatchomni_dashboard",
       "aws_cloudwatchomni_domain",
+      "aws_cloudwatchomni_organization_access_grant",
       "aws_cloudwatchomni_organization_domain",
       "aws_cloudwatchomni_space",
       "aws_cloudwatchomni_view",
@@ -101,6 +103,7 @@
       "aws_default_security_group",
       "aws_devopsagent_agent_space",
       "aws_devopsagent_asset",
+      "aws_devopsagent_asset_file",
       "aws_directory_service_directory_setting",
       "aws_directory_service_ip_route",
       "aws_directoryservicedata_group",
@@ -155,6 +158,7 @@
       "aws_iam_user",
       "aws_iam_user_policy",
       "aws_iam_user_policy_attachment",
+      "aws_identitystore_group_membership",
       "aws_instance",
       "aws_internet_gateway",
       "aws_key_pair",
@@ -218,6 +222,7 @@
       "aws_pinpointsmsvoicev2_keyword",
       "aws_pinpointsmsvoicev2_pool",
       "aws_pinpointsmsvoicev2_protect_configuration",
+      "aws_pinpointsmsvoicev2_protect_configuration_association",
       "aws_pinpointsmsvoicev2_resource_policy",
       "aws_pinpointsmsvoicev2_sender_id",
       "aws_pricingplanmanager_subscription",
@@ -294,6 +299,7 @@
       "aws_ssm_patch_group",
       "aws_ssm_service_setting",
       "aws_ssoadmin_account_assignment",
+      "aws_ssoadmin_managed_policy_attachment",
       "aws_ssoadmin_region",
       "aws_subnet",
       "aws_volume_attachment",
@@ -312,8 +318,8 @@
     ]
   },
   "registry_comparison": {
-    "registry_pages": 280,
-    "exact_pages": 279,
+    "registry_pages": 286,
+    "exact_pages": 285,
     "combined_pages": {},
     "other_provider_pages": [],
     "unexplained_registry_pages": [
@@ -326,15 +332,15 @@
   },
   "script_results": {
     "returncode": 0,
-    "stdout_line_count": 3275,
+    "stdout_line_count": 3289,
     "stderr_line_count": 0,
     "parsed": {
       "overall": {
         "percent": 16,
-        "implemented": 285,
-        "total": 1754
+        "implemented": 288,
+        "total": 1756
       },
-      "service_count": 252,
+      "service_count": 254,
       "services": [
         {
           "service": "accessanalyzer",
@@ -739,6 +745,12 @@
           "total": 17
         },
         {
+          "service": "continuum",
+          "percent": 100,
+          "implemented": 1,
+          "total": 1
+        },
+        {
           "service": "controltower",
           "percent": 0,
           "implemented": 0,
@@ -884,8 +896,8 @@
         },
         {
           "service": "ec2",
-          "percent": 16,
-          "implemented": 27,
+          "percent": 17,
+          "implemented": 28,
           "total": 161
         },
         {
@@ -970,6 +982,12 @@
           "service": "emrserverless",
           "percent": 0,
           "implemented": 0,
+          "total": 1
+        },
+        {
+          "service": "eventbridgev2",
+          "percent": 100,
+          "implemented": 1,
           "total": 1
         },
         {
@@ -2644,6 +2662,14 @@
           ],
           "list_resources": []
         },
+        "continuum": {
+          "all_resources": [
+            "continuum/integration.go"
+          ],
+          "list_resources": [
+            "continuum/integration.go"
+          ]
+        },
         "controltower": {
           "all_resources": [
             "controltower/baseline.go",
@@ -3079,6 +3105,7 @@
             "ec2/wavelength_carrier_gateway.go"
           ],
           "list_resources": [
+            "ec2/ebs_encryption_by_default.go",
             "ec2/ebs_volume.go",
             "ec2/ebs_volume_attachment.go",
             "ec2/ec2_ami_launch_permission.go",
@@ -3288,6 +3315,14 @@
             "emrserverless/application.go"
           ],
           "list_resources": []
+        },
+        "eventbridgev2": {
+          "all_resources": [
+            "eventbridgev2/event_bus.go"
+          ],
+          "list_resources": [
+            "eventbridgev2/event_bus.go"
+          ]
         },
         "events": {
           "all_resources": [
@@ -5231,16 +5266,16 @@
           "list_resources": []
         }
       },
-      "last_updated": "2026-11-19 16:55:35 UTC"
+      "last_updated": "2026-11-26 18:06:12 UTC"
     }
   },
   "service_coverage": {
-    "services_with_list": 81,
+    "services_with_list": 83,
     "top_services": [
       {
         "service": "ec2",
-        "percent": 16,
-        "implemented": 27,
+        "percent": 17,
+        "implemented": 28,
         "total": 161
       },
       {
@@ -6123,6 +6158,14 @@
         ],
         "list_resources": []
       },
+      "continuum": {
+        "all_resources": [
+          "continuum/integration.go"
+        ],
+        "list_resources": [
+          "continuum/integration.go"
+        ]
+      },
       "controltower": {
         "all_resources": [
           "controltower/baseline.go",
@@ -6558,6 +6601,7 @@
           "ec2/wavelength_carrier_gateway.go"
         ],
         "list_resources": [
+          "ec2/ebs_encryption_by_default.go",
           "ec2/ebs_volume.go",
           "ec2/ebs_volume_attachment.go",
           "ec2/ec2_ami_launch_permission.go",
@@ -6767,6 +6811,14 @@
           "emrserverless/application.go"
         ],
         "list_resources": []
+      },
+      "eventbridgev2": {
+        "all_resources": [
+          "eventbridgev2/event_bus.go"
+        ],
+        "list_resources": [
+          "eventbridgev2/event_bus.go"
+        ]
       },
       "events": {
         "all_resources": [
@@ -8713,13 +8765,13 @@
   },
   "validation": {
     "matches": false,
-    "schema_list_resources": 280,
-    "schema_identity_resources": 582,
-    "schema_provider_version": "6.73.0",
-    "dashboard_list_resources": 280,
-    "script_implemented_list": 285,
-    "script_minus_schema": 5,
-    "script_total_resources": 1754,
+    "schema_list_resources": 286,
+    "schema_identity_resources": 589,
+    "schema_provider_version": "6.74.0",
+    "dashboard_list_resources": 286,
+    "script_implemented_list": 288,
+    "script_minus_schema": 2,
+    "script_total_resources": 1756,
     "script_percent": 16
   }
 }

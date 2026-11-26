@@ -4125,6 +4125,11 @@
           "subcategory": "CloudWatch Omni"
         },
         {
+          "title": "cloudwatchomni_alert",
+          "slug": "cloudwatchomni_alert",
+          "subcategory": "CloudWatch Omni"
+        },
+        {
           "title": "cloudwatchomni_dashboard",
           "slug": "cloudwatchomni_dashboard",
           "subcategory": "CloudWatch Omni"
@@ -4132,6 +4137,11 @@
         {
           "title": "cloudwatchomni_domain",
           "slug": "cloudwatchomni_domain",
+          "subcategory": "CloudWatch Omni"
+        },
+        {
+          "title": "cloudwatchomni_organization_access_grant",
+          "slug": "cloudwatchomni_organization_access_grant",
           "subcategory": "CloudWatch Omni"
         },
         {
@@ -4197,6 +4207,11 @@
         {
           "title": "devopsagent_asset",
           "slug": "devopsagent_asset",
+          "subcategory": "DevOps Agent"
+        },
+        {
+          "title": "devopsagent_asset_file",
+          "slug": "devopsagent_asset_file",
           "subcategory": "DevOps Agent"
         },
         {
@@ -4473,6 +4488,11 @@
           "title": "iam_user_policy_attachment",
           "slug": "iam_user_policy_attachment",
           "subcategory": "IAM (Identity & Access Management)"
+        },
+        {
+          "title": "identitystore_group_membership",
+          "slug": "identitystore_group_membership",
+          "subcategory": "SSO Identity Store"
         },
         {
           "title": "instance",
@@ -4787,6 +4807,11 @@
         {
           "title": "pinpointsmsvoicev2_protect_configuration",
           "slug": "pinpointsmsvoicev2_protect_configuration",
+          "subcategory": "End User Messaging SMS"
+        },
+        {
+          "title": "pinpointsmsvoicev2_protect_configuration_association",
+          "slug": "pinpointsmsvoicev2_protect_configuration_association",
           "subcategory": "End User Messaging SMS"
         },
         {
@@ -5167,6 +5192,11 @@
         {
           "title": "ssoadmin_account_assignment",
           "slug": "ssoadmin_account_assignment",
+          "subcategory": "SSO Admin"
+        },
+        {
+          "title": "ssoadmin_managed_policy_attachment",
+          "slug": "ssoadmin_managed_policy_attachment",
           "subcategory": "SSO Admin"
         },
         {
@@ -6794,6 +6824,11 @@
           "subcategory": "CloudWatch Omni"
         },
         {
+          "title": "cloudwatchomni_alert",
+          "slug": "cloudwatchomni_alert",
+          "subcategory": "CloudWatch Omni"
+        },
+        {
           "title": "cloudwatchomni_dashboard",
           "slug": "cloudwatchomni_dashboard",
           "subcategory": "CloudWatch Omni"
@@ -6801,6 +6836,11 @@
         {
           "title": "cloudwatchomni_domain",
           "slug": "cloudwatchomni_domain",
+          "subcategory": "CloudWatch Omni"
+        },
+        {
+          "title": "cloudwatchomni_organization_access_grant",
+          "slug": "cloudwatchomni_organization_access_grant",
           "subcategory": "CloudWatch Omni"
         },
         {
@@ -7611,6 +7651,11 @@
         {
           "title": "devopsagent_asset",
           "slug": "devopsagent_asset",
+          "subcategory": "DevOps Agent"
+        },
+        {
+          "title": "devopsagent_asset_file",
+          "slug": "devopsagent_asset_file",
           "subcategory": "DevOps Agent"
         },
         {
@@ -11039,6 +11084,11 @@
           "subcategory": "End User Messaging"
         },
         {
+          "title": "pinpointsmsvoicev2_account_default_protect_configuration",
+          "slug": "pinpointsmsvoicev2_account_default_protect_configuration",
+          "subcategory": "End User Messaging SMS"
+        },
+        {
           "title": "pinpointsmsvoicev2_configuration_set",
           "slug": "pinpointsmsvoicev2_configuration_set",
           "subcategory": "End User Messaging SMS"
@@ -11071,6 +11121,11 @@
         {
           "title": "pinpointsmsvoicev2_protect_configuration",
           "slug": "pinpointsmsvoicev2_protect_configuration",
+          "subcategory": "End User Messaging SMS"
+        },
+        {
+          "title": "pinpointsmsvoicev2_protect_configuration_association",
+          "slug": "pinpointsmsvoicev2_protect_configuration_association",
           "subcategory": "End User Messaging SMS"
         },
         {
@@ -14055,7 +14110,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:54:18.050356"
+    "docs_refreshed_at": "2026-11-26T18:04:49.301983"
   },
   "hashicorp/awscc": {
     "version": "1.68.0",
@@ -14119,6 +14174,16 @@
         {
           "title": "acmpca_permission",
           "slug": "acmpca_permission",
+          "subcategory": ""
+        },
+        {
+          "title": "agentregistry_publisher",
+          "slug": "agentregistry_publisher",
+          "subcategory": ""
+        },
+        {
+          "title": "agentregistry_publishers",
+          "slug": "agentregistry_publishers",
           "subcategory": ""
         },
         {
@@ -14454,6 +14519,111 @@
         {
           "title": "apigateway_vpc_links",
           "slug": "apigateway_vpc_links",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_discovery_configuration",
+          "slug": "apiportal_discovery_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_discovery_configurations",
+          "slug": "apiportal_discovery_configurations",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_discovery_enablement",
+          "slug": "apiportal_discovery_enablement",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_managed_api",
+          "slug": "apiportal_managed_api",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_managed_apis",
+          "slug": "apiportal_managed_apis",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_organization_discovery_configuration",
+          "slug": "apiportal_organization_discovery_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_organization_discovery_configurations",
+          "slug": "apiportal_organization_discovery_configurations",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_portal",
+          "slug": "apiportal_portal",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_portal_publication",
+          "slug": "apiportal_portal_publication",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_portal_publications",
+          "slug": "apiportal_portal_publications",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_portals",
+          "slug": "apiportal_portals",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product",
+          "slug": "apiportal_product",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_api_page",
+          "slug": "apiportal_product_api_page",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_display_order",
+          "slug": "apiportal_product_display_order",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_display_orders",
+          "slug": "apiportal_product_display_orders",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_managed_api_association",
+          "slug": "apiportal_product_managed_api_association",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_managed_api_associations",
+          "slug": "apiportal_product_managed_api_associations",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_page",
+          "slug": "apiportal_product_page",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_products",
+          "slug": "apiportal_products",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_sharing_policies",
+          "slug": "apiportal_product_sharing_policies",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_sharing_policy",
+          "slug": "apiportal_product_sharing_policy",
           "subcategory": ""
         },
         {
@@ -14994,6 +15164,16 @@
         {
           "title": "athena_prepared_statement",
           "slug": "athena_prepared_statement",
+          "subcategory": ""
+        },
+        {
+          "title": "athena_system_tables",
+          "slug": "athena_system_tables",
+          "subcategory": ""
+        },
+        {
+          "title": "athena_system_tables_plural",
+          "slug": "athena_system_tables_plural",
           "subcategory": ""
         },
         {
@@ -16717,6 +16897,16 @@
           "subcategory": ""
         },
         {
+          "title": "cloudwatch_metric_data_query_definition",
+          "slug": "cloudwatch_metric_data_query_definition",
+          "subcategory": ""
+        },
+        {
+          "title": "cloudwatch_metric_data_query_definitions",
+          "slug": "cloudwatch_metric_data_query_definitions",
+          "subcategory": ""
+        },
+        {
           "title": "cloudwatch_metric_stream",
           "slug": "cloudwatch_metric_stream",
           "subcategory": ""
@@ -16972,6 +17162,11 @@
           "subcategory": ""
         },
         {
+          "title": "cognito_cimd_policy",
+          "slug": "cognito_cimd_policy",
+          "subcategory": ""
+        },
+        {
           "title": "cognito_identity_pool",
           "slug": "cognito_identity_pool",
           "subcategory": ""
@@ -17012,6 +17207,11 @@
           "subcategory": ""
         },
         {
+          "title": "cognito_user_pool_client_session_configuration_attachment",
+          "slug": "cognito_user_pool_client_session_configuration_attachment",
+          "subcategory": ""
+        },
+        {
           "title": "cognito_user_pool_domain",
           "slug": "cognito_user_pool_domain",
           "subcategory": ""
@@ -17044,6 +17244,11 @@
         {
           "title": "cognito_user_pool_risk_configuration_attachment",
           "slug": "cognito_user_pool_risk_configuration_attachment",
+          "subcategory": ""
+        },
+        {
+          "title": "cognito_user_pool_session_configuration_attachment",
+          "slug": "cognito_user_pool_session_configuration_attachment",
           "subcategory": ""
         },
         {
@@ -18272,6 +18477,16 @@
           "subcategory": ""
         },
         {
+          "title": "dms_replication_instance",
+          "slug": "dms_replication_instance",
+          "subcategory": ""
+        },
+        {
+          "title": "dms_replication_instances",
+          "slug": "dms_replication_instances",
+          "subcategory": ""
+        },
+        {
           "title": "dms_replication_subnet_group",
           "slug": "dms_replication_subnet_group",
           "subcategory": ""
@@ -18299,6 +18514,16 @@
         {
           "title": "docdb_db_cluster_parameter_groups",
           "slug": "docdb_db_cluster_parameter_groups",
+          "subcategory": ""
+        },
+        {
+          "title": "docdb_db_instance",
+          "slug": "docdb_db_instance",
+          "subcategory": ""
+        },
+        {
+          "title": "docdb_db_instances",
+          "slug": "docdb_db_instances",
           "subcategory": ""
         },
         {
@@ -18574,6 +18799,26 @@
         {
           "title": "ec2_enclave_certificate_iam_role_associations",
           "slug": "ec2_enclave_certificate_iam_role_associations",
+          "subcategory": ""
+        },
+        {
+          "title": "ec2_fca_policies",
+          "slug": "ec2_fca_policies",
+          "subcategory": ""
+        },
+        {
+          "title": "ec2_fca_policy",
+          "slug": "ec2_fca_policy",
+          "subcategory": ""
+        },
+        {
+          "title": "ec2_fca_policy_association",
+          "slug": "ec2_fca_policy_association",
+          "subcategory": ""
+        },
+        {
+          "title": "ec2_fca_policy_associations",
+          "slug": "ec2_fca_policy_associations",
           "subcategory": ""
         },
         {
@@ -19294,6 +19539,16 @@
         {
           "title": "ec2_transit_gateway_multicast_group_sources",
           "slug": "ec2_transit_gateway_multicast_group_sources",
+          "subcategory": ""
+        },
+        {
+          "title": "ec2_transit_gateway_network_function_attachment",
+          "slug": "ec2_transit_gateway_network_function_attachment",
+          "subcategory": ""
+        },
+        {
+          "title": "ec2_transit_gateway_network_function_attachments",
+          "slug": "ec2_transit_gateway_network_function_attachments",
           "subcategory": ""
         },
         {
@@ -20527,6 +20782,11 @@
           "subcategory": ""
         },
         {
+          "title": "fsx_cluster_peers",
+          "slug": "fsx_cluster_peers",
+          "subcategory": ""
+        },
+        {
           "title": "fsx_data_repository_association",
           "slug": "fsx_data_repository_association",
           "subcategory": ""
@@ -20552,8 +20812,23 @@
           "subcategory": ""
         },
         {
+          "title": "fsx_snapmirror_policies",
+          "slug": "fsx_snapmirror_policies",
+          "subcategory": ""
+        },
+        {
+          "title": "fsx_snapmirror_relationships",
+          "slug": "fsx_snapmirror_relationships",
+          "subcategory": ""
+        },
+        {
           "title": "fsx_snapshot",
           "slug": "fsx_snapshot",
+          "subcategory": ""
+        },
+        {
+          "title": "fsx_snapshot_policies",
+          "slug": "fsx_snapshot_policies",
           "subcategory": ""
         },
         {
@@ -20564,6 +20839,11 @@
         {
           "title": "fsx_storage_virtual_machine",
           "slug": "fsx_storage_virtual_machine",
+          "subcategory": ""
+        },
+        {
+          "title": "fsx_storage_virtual_machine_peers",
+          "slug": "fsx_storage_virtual_machine_peers",
           "subcategory": ""
         },
         {
@@ -22422,6 +22702,16 @@
           "subcategory": ""
         },
         {
+          "title": "kinesisanalyticsv2_snapshot",
+          "slug": "kinesisanalyticsv2_snapshot",
+          "subcategory": ""
+        },
+        {
+          "title": "kinesisanalyticsv2_snapshots",
+          "slug": "kinesisanalyticsv2_snapshots",
+          "subcategory": ""
+        },
+        {
           "title": "kinesis_channel",
           "slug": "kinesis_channel",
           "subcategory": ""
@@ -22439,6 +22729,16 @@
         {
           "title": "kinesisfirehose_delivery_streams",
           "slug": "kinesisfirehose_delivery_streams",
+          "subcategory": ""
+        },
+        {
+          "title": "kinesis_queue",
+          "slug": "kinesis_queue",
+          "subcategory": ""
+        },
+        {
+          "title": "kinesis_queues",
+          "slug": "kinesis_queues",
           "subcategory": ""
         },
         {
@@ -22644,6 +22944,26 @@
         {
           "title": "lambda_resource_policy",
           "slug": "lambda_resource_policy",
+          "subcategory": ""
+        },
+        {
+          "title": "lambda_runtime",
+          "slug": "lambda_runtime",
+          "subcategory": ""
+        },
+        {
+          "title": "lambda_runtime_alias",
+          "slug": "lambda_runtime_alias",
+          "subcategory": ""
+        },
+        {
+          "title": "lambda_runtimes",
+          "slug": "lambda_runtimes",
+          "subcategory": ""
+        },
+        {
+          "title": "lambda_runtime_version",
+          "slug": "lambda_runtime_version",
           "subcategory": ""
         },
         {
@@ -24142,6 +24462,16 @@
           "subcategory": ""
         },
         {
+          "title": "networkflowmonitor_performance_monitor",
+          "slug": "networkflowmonitor_performance_monitor",
+          "subcategory": ""
+        },
+        {
+          "title": "networkflowmonitor_performance_monitors",
+          "slug": "networkflowmonitor_performance_monitors",
+          "subcategory": ""
+        },
+        {
           "title": "networkflowmonitor_scope",
           "slug": "networkflowmonitor_scope",
           "subcategory": ""
@@ -24162,6 +24492,11 @@
           "subcategory": ""
         },
         {
+          "title": "networkmanager_connection",
+          "slug": "networkmanager_connection",
+          "subcategory": ""
+        },
+        {
           "title": "networkmanager_connect_peer",
           "slug": "networkmanager_connect_peer",
           "subcategory": ""
@@ -24169,6 +24504,21 @@
         {
           "title": "networkmanager_connect_peers",
           "slug": "networkmanager_connect_peers",
+          "subcategory": ""
+        },
+        {
+          "title": "networkmanager_context_store",
+          "slug": "networkmanager_context_store",
+          "subcategory": ""
+        },
+        {
+          "title": "networkmanager_context_store_association",
+          "slug": "networkmanager_context_store_association",
+          "subcategory": ""
+        },
+        {
+          "title": "networkmanager_context_stores",
+          "slug": "networkmanager_context_stores",
           "subcategory": ""
         },
         {
@@ -24657,6 +25007,16 @@
           "subcategory": ""
         },
         {
+          "title": "opensearchmemory_space",
+          "slug": "opensearchmemory_space",
+          "subcategory": ""
+        },
+        {
+          "title": "opensearchmemory_spaces",
+          "slug": "opensearchmemory_spaces",
+          "subcategory": ""
+        },
+        {
           "title": "opensearchserverless_access_policy",
           "slug": "opensearchserverless_access_policy",
           "subcategory": ""
@@ -24724,6 +25084,16 @@
         {
           "title": "opensearchservice_domain",
           "slug": "opensearchservice_domain",
+          "subcategory": ""
+        },
+        {
+          "title": "opensearchservice_replication_peer",
+          "slug": "opensearchservice_replication_peer",
+          "subcategory": ""
+        },
+        {
+          "title": "opensearchservice_replication_peers",
+          "slug": "opensearchservice_replication_peers",
           "subcategory": ""
         },
         {
@@ -26037,6 +26407,16 @@
           "subcategory": ""
         },
         {
+          "title": "route53globalresolver_core_network_endpoint",
+          "slug": "route53globalresolver_core_network_endpoint",
+          "subcategory": ""
+        },
+        {
+          "title": "route53globalresolver_core_network_endpoints",
+          "slug": "route53globalresolver_core_network_endpoints",
+          "subcategory": ""
+        },
+        {
           "title": "route53globalresolver_dns_view",
           "slug": "route53globalresolver_dns_view",
           "subcategory": ""
@@ -26079,6 +26459,16 @@
         {
           "title": "route53_health_checks",
           "slug": "route53_health_checks",
+          "subcategory": ""
+        },
+        {
+          "title": "route53_health_check_source",
+          "slug": "route53_health_check_source",
+          "subcategory": ""
+        },
+        {
+          "title": "route53_health_check_sources",
+          "slug": "route53_health_check_sources",
           "subcategory": ""
         },
         {
@@ -26139,6 +26529,11 @@
         {
           "title": "route53_record_set",
           "slug": "route53_record_set",
+          "subcategory": ""
+        },
+        {
+          "title": "route53_record_set_protection",
+          "slug": "route53_record_set_protection",
           "subcategory": ""
         },
         {
@@ -26822,6 +27217,11 @@
           "subcategory": ""
         },
         {
+          "title": "sagemaker_endpoint_policy",
+          "slug": "sagemaker_endpoint_policy",
+          "subcategory": ""
+        },
+        {
           "title": "sagemaker_endpoints",
           "slug": "sagemaker_endpoints",
           "subcategory": ""
@@ -26844,6 +27244,11 @@
         {
           "title": "sagemaker_experiment_trial_components",
           "slug": "sagemaker_experiment_trial_components",
+          "subcategory": ""
+        },
+        {
+          "title": "sagemaker_extension",
+          "slug": "sagemaker_extension",
           "subcategory": ""
         },
         {
@@ -26909,6 +27314,16 @@
         {
           "title": "sagemaker_inference_experiments",
           "slug": "sagemaker_inference_experiments",
+          "subcategory": ""
+        },
+        {
+          "title": "sagemaker_inference_router",
+          "slug": "sagemaker_inference_router",
+          "subcategory": ""
+        },
+        {
+          "title": "sagemaker_inference_routers",
+          "slug": "sagemaker_inference_routers",
           "subcategory": ""
         },
         {
@@ -28152,6 +28567,16 @@
           "subcategory": ""
         },
         {
+          "title": "ssm_default_host_management_configuration",
+          "slug": "ssm_default_host_management_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "ssm_default_host_management_configurations",
+          "slug": "ssm_default_host_management_configurations",
+          "subcategory": ""
+        },
+        {
           "title": "ssm_document",
           "slug": "ssm_document",
           "subcategory": ""
@@ -29261,6 +29686,11 @@
           "subcategory": ""
         },
         {
+          "title": "agentregistry_publisher",
+          "slug": "agentregistry_publisher",
+          "subcategory": ""
+        },
+        {
           "title": "agentregistry_registry",
           "slug": "agentregistry_registry",
           "subcategory": ""
@@ -29363,6 +29793,51 @@
         {
           "title": "apigateway_vpc_link",
           "slug": "apigateway_vpc_link",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_discovery_configuration",
+          "slug": "apiportal_discovery_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_managed_api",
+          "slug": "apiportal_managed_api",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_organization_discovery_configuration",
+          "slug": "apiportal_organization_discovery_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_portal",
+          "slug": "apiportal_portal",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_portal_publication",
+          "slug": "apiportal_portal_publication",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product",
+          "slug": "apiportal_product",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_display_order",
+          "slug": "apiportal_product_display_order",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_managed_api_association",
+          "slug": "apiportal_product_managed_api_association",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_sharing_policy",
+          "slug": "apiportal_product_sharing_policy",
           "subcategory": ""
         },
         {
@@ -29558,6 +30033,11 @@
         {
           "title": "athena_named_query",
           "slug": "athena_named_query",
+          "subcategory": ""
+        },
+        {
+          "title": "athena_system_tables",
+          "slug": "athena_system_tables",
           "subcategory": ""
         },
         {
@@ -30316,6 +30796,11 @@
           "subcategory": ""
         },
         {
+          "title": "cloudwatch_metric_data_query_definition",
+          "slug": "cloudwatch_metric_data_query_definition",
+          "subcategory": ""
+        },
+        {
           "title": "cloudwatch_metric_stream",
           "slug": "cloudwatch_metric_stream",
           "subcategory": ""
@@ -30866,6 +31351,11 @@
           "subcategory": ""
         },
         {
+          "title": "dms_replication_instance",
+          "slug": "dms_replication_instance",
+          "subcategory": ""
+        },
+        {
           "title": "dms_replication_subnet_group",
           "slug": "dms_replication_subnet_group",
           "subcategory": ""
@@ -30878,6 +31368,11 @@
         {
           "title": "docdb_db_cluster_parameter_group",
           "slug": "docdb_db_cluster_parameter_group",
+          "subcategory": ""
+        },
+        {
+          "title": "docdb_db_instance",
+          "slug": "docdb_db_instance",
           "subcategory": ""
         },
         {
@@ -31008,6 +31503,16 @@
         {
           "title": "ec2_enclave_certificate_iam_role_association",
           "slug": "ec2_enclave_certificate_iam_role_association",
+          "subcategory": ""
+        },
+        {
+          "title": "ec2_fca_policy",
+          "slug": "ec2_fca_policy",
+          "subcategory": ""
+        },
+        {
+          "title": "ec2_fca_policy_association",
+          "slug": "ec2_fca_policy_association",
           "subcategory": ""
         },
         {
@@ -31353,6 +31858,11 @@
         {
           "title": "ec2_transit_gateway_multicast_group_source",
           "slug": "ec2_transit_gateway_multicast_group_source",
+          "subcategory": ""
+        },
+        {
+          "title": "ec2_transit_gateway_network_function_attachment",
+          "slug": "ec2_transit_gateway_network_function_attachment",
           "subcategory": ""
         },
         {
@@ -32756,6 +33266,11 @@
           "subcategory": ""
         },
         {
+          "title": "kinesisanalyticsv2_snapshot",
+          "slug": "kinesisanalyticsv2_snapshot",
+          "subcategory": ""
+        },
+        {
           "title": "kinesis_channel",
           "slug": "kinesis_channel",
           "subcategory": ""
@@ -32763,6 +33278,11 @@
         {
           "title": "kinesisfirehose_delivery_stream",
           "slug": "kinesisfirehose_delivery_stream",
+          "subcategory": ""
+        },
+        {
+          "title": "kinesis_queue",
+          "slug": "kinesis_queue",
           "subcategory": ""
         },
         {
@@ -32843,6 +33363,11 @@
         {
           "title": "lambda_network_connector",
           "slug": "lambda_network_connector",
+          "subcategory": ""
+        },
+        {
+          "title": "lambda_runtime",
+          "slug": "lambda_runtime",
           "subcategory": ""
         },
         {
@@ -33521,6 +34046,11 @@
           "subcategory": ""
         },
         {
+          "title": "networkflowmonitor_performance_monitor",
+          "slug": "networkflowmonitor_performance_monitor",
+          "subcategory": ""
+        },
+        {
           "title": "networkflowmonitor_scope",
           "slug": "networkflowmonitor_scope",
           "subcategory": ""
@@ -33533,6 +34063,11 @@
         {
           "title": "networkmanager_connect_peer",
           "slug": "networkmanager_connect_peer",
+          "subcategory": ""
+        },
+        {
+          "title": "networkmanager_context_store",
+          "slug": "networkmanager_context_store",
           "subcategory": ""
         },
         {
@@ -33736,6 +34271,11 @@
           "subcategory": ""
         },
         {
+          "title": "opensearchmemory_space",
+          "slug": "opensearchmemory_space",
+          "subcategory": ""
+        },
+        {
           "title": "opensearchserverless_collection",
           "slug": "opensearchserverless_collection",
           "subcategory": ""
@@ -33753,6 +34293,11 @@
         {
           "title": "opensearchservice_application",
           "slug": "opensearchservice_application",
+          "subcategory": ""
+        },
+        {
+          "title": "opensearchservice_replication_peer",
+          "slug": "opensearchservice_replication_peer",
           "subcategory": ""
         },
         {
@@ -34321,6 +34866,11 @@
           "subcategory": ""
         },
         {
+          "title": "route53globalresolver_core_network_endpoint",
+          "slug": "route53globalresolver_core_network_endpoint",
+          "subcategory": ""
+        },
+        {
           "title": "route53globalresolver_firewall_domain_list",
           "slug": "route53globalresolver_firewall_domain_list",
           "subcategory": ""
@@ -34333,6 +34883,11 @@
         {
           "title": "route53_health_check",
           "slug": "route53_health_check",
+          "subcategory": ""
+        },
+        {
+          "title": "route53_health_check_source",
+          "slug": "route53_health_check_source",
           "subcategory": ""
         },
         {
@@ -34698,6 +35253,11 @@
         {
           "title": "sagemaker_inference_experiment",
           "slug": "sagemaker_inference_experiment",
+          "subcategory": ""
+        },
+        {
+          "title": "sagemaker_inference_router",
+          "slug": "sagemaker_inference_router",
           "subcategory": ""
         },
         {
@@ -35261,6 +35821,11 @@
           "subcategory": ""
         },
         {
+          "title": "ssm_default_host_management_configuration",
+          "slug": "ssm_default_host_management_configuration",
+          "subcategory": ""
+        },
+        {
           "title": "ssm_document",
           "slug": "ssm_document",
           "subcategory": ""
@@ -35755,6 +36320,11 @@
           "subcategory": ""
         },
         {
+          "title": "agentregistry_publisher",
+          "slug": "agentregistry_publisher",
+          "subcategory": ""
+        },
+        {
           "title": "agentregistry_registry",
           "slug": "agentregistry_registry",
           "subcategory": ""
@@ -35977,6 +36547,66 @@
         {
           "title": "apigateway_vpc_link",
           "slug": "apigateway_vpc_link",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_discovery_configuration",
+          "slug": "apiportal_discovery_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_discovery_enablement",
+          "slug": "apiportal_discovery_enablement",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_managed_api",
+          "slug": "apiportal_managed_api",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_organization_discovery_configuration",
+          "slug": "apiportal_organization_discovery_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_portal",
+          "slug": "apiportal_portal",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_portal_publication",
+          "slug": "apiportal_portal_publication",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product",
+          "slug": "apiportal_product",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_api_page",
+          "slug": "apiportal_product_api_page",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_display_order",
+          "slug": "apiportal_product_display_order",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_managed_api_association",
+          "slug": "apiportal_product_managed_api_association",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_page",
+          "slug": "apiportal_product_page",
+          "subcategory": ""
+        },
+        {
+          "title": "apiportal_product_sharing_policy",
+          "slug": "apiportal_product_sharing_policy",
           "subcategory": ""
         },
         {
@@ -36322,6 +36952,11 @@
         {
           "title": "athena_prepared_statement",
           "slug": "athena_prepared_statement",
+          "subcategory": ""
+        },
+        {
+          "title": "athena_system_tables",
+          "slug": "athena_system_tables",
           "subcategory": ""
         },
         {
@@ -37275,6 +37910,11 @@
           "subcategory": ""
         },
         {
+          "title": "cloudwatch_metric_data_query_definition",
+          "slug": "cloudwatch_metric_data_query_definition",
+          "subcategory": ""
+        },
+        {
           "title": "cloudwatch_metric_stream",
           "slug": "cloudwatch_metric_stream",
           "subcategory": ""
@@ -37410,6 +38050,11 @@
           "subcategory": ""
         },
         {
+          "title": "cognito_cimd_policy",
+          "slug": "cognito_cimd_policy",
+          "subcategory": ""
+        },
+        {
           "title": "cognito_identity_pool",
           "slug": "cognito_identity_pool",
           "subcategory": ""
@@ -37445,6 +38090,11 @@
           "subcategory": ""
         },
         {
+          "title": "cognito_user_pool_client_session_configuration_attachment",
+          "slug": "cognito_user_pool_client_session_configuration_attachment",
+          "subcategory": ""
+        },
+        {
           "title": "cognito_user_pool_domain",
           "slug": "cognito_user_pool_domain",
           "subcategory": ""
@@ -37477,6 +38127,11 @@
         {
           "title": "cognito_user_pool_risk_configuration_attachment",
           "slug": "cognito_user_pool_risk_configuration_attachment",
+          "subcategory": ""
+        },
+        {
+          "title": "cognito_user_pool_session_configuration_attachment",
+          "slug": "cognito_user_pool_session_configuration_attachment",
           "subcategory": ""
         },
         {
@@ -38270,6 +38925,11 @@
           "subcategory": ""
         },
         {
+          "title": "dms_replication_instance",
+          "slug": "dms_replication_instance",
+          "subcategory": ""
+        },
+        {
           "title": "dms_replication_subnet_group",
           "slug": "dms_replication_subnet_group",
           "subcategory": ""
@@ -38282,6 +38942,11 @@
         {
           "title": "docdb_db_cluster_parameter_group",
           "slug": "docdb_db_cluster_parameter_group",
+          "subcategory": ""
+        },
+        {
+          "title": "docdb_db_instance",
+          "slug": "docdb_db_instance",
           "subcategory": ""
         },
         {
@@ -38427,6 +39092,16 @@
         {
           "title": "ec2_enclave_certificate_iam_role_association",
           "slug": "ec2_enclave_certificate_iam_role_association",
+          "subcategory": ""
+        },
+        {
+          "title": "ec2_fca_policy",
+          "slug": "ec2_fca_policy",
+          "subcategory": ""
+        },
+        {
+          "title": "ec2_fca_policy_association",
+          "slug": "ec2_fca_policy_association",
           "subcategory": ""
         },
         {
@@ -38807,6 +39482,11 @@
         {
           "title": "ec2_transit_gateway_multicast_group_source",
           "slug": "ec2_transit_gateway_multicast_group_source",
+          "subcategory": ""
+        },
+        {
+          "title": "ec2_transit_gateway_network_function_attachment",
+          "slug": "ec2_transit_gateway_network_function_attachment",
           "subcategory": ""
         },
         {
@@ -40510,6 +41190,11 @@
           "subcategory": ""
         },
         {
+          "title": "kinesisanalyticsv2_snapshot",
+          "slug": "kinesisanalyticsv2_snapshot",
+          "subcategory": ""
+        },
+        {
           "title": "kinesis_channel",
           "slug": "kinesis_channel",
           "subcategory": ""
@@ -40517,6 +41202,11 @@
         {
           "title": "kinesisfirehose_delivery_stream",
           "slug": "kinesisfirehose_delivery_stream",
+          "subcategory": ""
+        },
+        {
+          "title": "kinesis_queue",
+          "slug": "kinesis_queue",
           "subcategory": ""
         },
         {
@@ -40642,6 +41332,21 @@
         {
           "title": "lambda_resource_policy",
           "slug": "lambda_resource_policy",
+          "subcategory": ""
+        },
+        {
+          "title": "lambda_runtime",
+          "slug": "lambda_runtime",
+          "subcategory": ""
+        },
+        {
+          "title": "lambda_runtime_alias",
+          "slug": "lambda_runtime_alias",
+          "subcategory": ""
+        },
+        {
+          "title": "lambda_runtime_version",
+          "slug": "lambda_runtime_version",
           "subcategory": ""
         },
         {
@@ -41450,6 +42155,11 @@
           "subcategory": ""
         },
         {
+          "title": "networkflowmonitor_performance_monitor",
+          "slug": "networkflowmonitor_performance_monitor",
+          "subcategory": ""
+        },
+        {
           "title": "networkflowmonitor_scope",
           "slug": "networkflowmonitor_scope",
           "subcategory": ""
@@ -41460,8 +42170,23 @@
           "subcategory": ""
         },
         {
+          "title": "networkmanager_connection",
+          "slug": "networkmanager_connection",
+          "subcategory": ""
+        },
+        {
           "title": "networkmanager_connect_peer",
           "slug": "networkmanager_connect_peer",
+          "subcategory": ""
+        },
+        {
+          "title": "networkmanager_context_store",
+          "slug": "networkmanager_context_store",
+          "subcategory": ""
+        },
+        {
+          "title": "networkmanager_context_store_association",
+          "slug": "networkmanager_context_store_association",
           "subcategory": ""
         },
         {
@@ -41745,6 +42470,11 @@
           "subcategory": ""
         },
         {
+          "title": "opensearchmemory_space",
+          "slug": "opensearchmemory_space",
+          "subcategory": ""
+        },
+        {
           "title": "opensearchserverless_access_policy",
           "slug": "opensearchserverless_access_policy",
           "subcategory": ""
@@ -41792,6 +42522,11 @@
         {
           "title": "opensearchservice_domain",
           "slug": "opensearchservice_domain",
+          "subcategory": ""
+        },
+        {
+          "title": "opensearchservice_replication_peer",
+          "slug": "opensearchservice_replication_peer",
           "subcategory": ""
         },
         {
@@ -42540,6 +43275,11 @@
           "subcategory": ""
         },
         {
+          "title": "route53globalresolver_core_network_endpoint",
+          "slug": "route53globalresolver_core_network_endpoint",
+          "subcategory": ""
+        },
+        {
           "title": "route53globalresolver_dns_view",
           "slug": "route53globalresolver_dns_view",
           "subcategory": ""
@@ -42567,6 +43307,11 @@
         {
           "title": "route53_health_check",
           "slug": "route53_health_check",
+          "subcategory": ""
+        },
+        {
+          "title": "route53_health_check_source",
+          "slug": "route53_health_check_source",
           "subcategory": ""
         },
         {
@@ -42602,6 +43347,11 @@
         {
           "title": "route53_record_set",
           "slug": "route53_record_set",
+          "subcategory": ""
+        },
+        {
+          "title": "route53_record_set_protection",
+          "slug": "route53_record_set_protection",
           "subcategory": ""
         },
         {
@@ -42990,6 +43740,11 @@
           "subcategory": ""
         },
         {
+          "title": "sagemaker_endpoint_policy",
+          "slug": "sagemaker_endpoint_policy",
+          "subcategory": ""
+        },
+        {
           "title": "sagemaker_experiment",
           "slug": "sagemaker_experiment",
           "subcategory": ""
@@ -42997,6 +43752,11 @@
         {
           "title": "sagemaker_experiment_trial_component",
           "slug": "sagemaker_experiment_trial_component",
+          "subcategory": ""
+        },
+        {
+          "title": "sagemaker_extension",
+          "slug": "sagemaker_extension",
           "subcategory": ""
         },
         {
@@ -43032,6 +43792,11 @@
         {
           "title": "sagemaker_inference_experiment",
           "slug": "sagemaker_inference_experiment",
+          "subcategory": ""
+        },
+        {
+          "title": "sagemaker_inference_router",
+          "slug": "sagemaker_inference_router",
           "subcategory": ""
         },
         {
@@ -43715,6 +44480,11 @@
           "subcategory": ""
         },
         {
+          "title": "ssm_default_host_management_configuration",
+          "slug": "ssm_default_host_management_configuration",
+          "subcategory": ""
+        },
+        {
           "title": "ssm_document",
           "slug": "ssm_document",
           "subcategory": ""
@@ -44351,7 +45121,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:54:18.660934"
+    "docs_refreshed_at": "2026-11-26T18:04:49.818443"
   },
   "hashicorp/azuread": {
     "version": "3.7.0",
@@ -44810,7 +45580,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:54:19.068623"
+    "docs_refreshed_at": "2026-11-26T18:04:50.155039"
   },
   "hashicorp/azurerm": {
     "version": "4.57.0",
@@ -47047,6 +47817,11 @@
           "subcategory": "CDN"
         },
         {
+          "title": "cdn_frontdoor_edge_action",
+          "slug": "cdn_frontdoor_edge_action",
+          "subcategory": "CDN"
+        },
+        {
           "title": "cdn_frontdoor_origin",
           "slug": "cdn_frontdoor_origin",
           "subcategory": "CDN"
@@ -47107,6 +47882,11 @@
           "subcategory": "DataProtection"
         },
         {
+          "title": "data_protection_backup_vault_resource_guard_association",
+          "slug": "data_protection_backup_vault_resource_guard_association",
+          "subcategory": "DataProtection"
+        },
+        {
           "title": "dedicated_host_group",
           "slug": "dedicated_host_group",
           "subcategory": "Compute"
@@ -47155,6 +47935,16 @@
           "title": "firewall_policy_rule_collection_group",
           "slug": "firewall_policy_rule_collection_group",
           "subcategory": "Network"
+        },
+        {
+          "title": "horizondb_cluster",
+          "slug": "horizondb_cluster",
+          "subcategory": "HorizonDB"
+        },
+        {
+          "title": "horizondb_firewall_rule",
+          "slug": "horizondb_firewall_rule",
+          "subcategory": "HorizonDB"
         },
         {
           "title": "ip_group",
@@ -48441,6 +49231,11 @@
           "subcategory": "CDN"
         },
         {
+          "title": "cdn_frontdoor_edge_action",
+          "slug": "cdn_frontdoor_edge_action",
+          "subcategory": "CDN"
+        },
+        {
           "title": "cdn_frontdoor_endpoint",
           "slug": "cdn_frontdoor_endpoint",
           "subcategory": "CDN"
@@ -49246,6 +50041,11 @@
           "subcategory": "DataProtection"
         },
         {
+          "title": "data_protection_backup_vault_resource_guard_association",
+          "slug": "data_protection_backup_vault_resource_guard_association",
+          "subcategory": "DataProtection"
+        },
+        {
           "title": "data_protection_resource_guard",
           "slug": "data_protection_resource_guard",
           "subcategory": "DataProtection"
@@ -49819,6 +50619,16 @@
           "title": "healthcare_workspace",
           "slug": "healthcare_workspace",
           "subcategory": "Healthcare"
+        },
+        {
+          "title": "horizondb_cluster",
+          "slug": "horizondb_cluster",
+          "subcategory": "HorizonDB"
+        },
+        {
+          "title": "horizondb_firewall_rule",
+          "slug": "horizondb_firewall_rule",
+          "subcategory": "HorizonDB"
         },
         {
           "title": "image",
@@ -51681,6 +52491,11 @@
           "subcategory": "Search"
         },
         {
+          "title": "search_service_datasource_blob",
+          "slug": "search_service_datasource_blob",
+          "subcategory": "Search"
+        },
+        {
           "title": "search_shared_private_link_service",
           "slug": "search_shared_private_link_service",
           "subcategory": "Search"
@@ -53147,7 +53962,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:54:19.546453"
+    "docs_refreshed_at": "2026-11-26T18:04:50.561337"
   },
   "hashicorp/azurestack": {
     "version": "1.0.0",
@@ -53496,7 +54311,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:54:19.942536"
+    "docs_refreshed_at": "2026-11-26T18:04:50.898764"
   },
   "hashicorp/boundary": {
     "version": "1.5.0",
@@ -63304,7 +64119,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:54:20.514606"
+    "docs_refreshed_at": "2026-11-26T18:04:51.340966"
   },
   "hashicorp/google-beta": {
     "docs": {
@@ -72845,7 +73660,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:54:21.034244"
+    "docs_refreshed_at": "2026-11-26T18:04:51.770163"
   },
   "4ek0/neko": {
     "docs": {

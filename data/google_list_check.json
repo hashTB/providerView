@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-19T16:55:45.653884",
+  "generated_at": "2026-11-26T18:06:23.040206",
   "source_repo": {
     "repo": "hashicorp/terraform-provider-google",
     "url": "https://github.com/hashicorp/terraform-provider-google.git",
-    "commit": "8450ebb933491fa3ca4cb77a3622ff4a7bd60aac"
+    "commit": "4cadca0cf18201c5c48d4d0319e277af07b1a3de"
   },
   "registration_sources": {
     "scan_root": "google",
-    "file_count": 157,
+    "file_count": 158,
     "files": [
       {
         "file": "google/services/apigee/list_apigee_addons_config.go",
@@ -356,6 +356,11 @@
       },
       {
         "file": "google/services/contactcenterinsights/list_contact_center_insights_view.go",
+        "type": "MMv1",
+        "registrations": 1
+      },
+      {
+        "file": "google/services/datapipeline/list_data_pipeline_pipeline.go",
         "type": "MMv1",
         "registrations": 1
       },
@@ -795,7 +800,7 @@
         "registrations": 1
       }
     ],
-    "sha256": "7bae9842bdeb28a04e7f170fa7bb05f3b121a1d0839aa25ea7a4b1f402b8acda",
+    "sha256": "37b2513f31fa36d4422c9d517466d845898ffa483cfcf606b5605b8c739d6958",
     "note": "Magic Modules generator emits these registrations into the provider repo. Each list resource self-registers in an init() block via registry.FrameworkListResource{...}.Register(); the provider exposes the aggregated set through registry.FrameworkListResourceFuncs(). Source-of-truth lives in GoogleCloudPlatform/magic-modules under mmv1/third_party/terraform/services/<service>/list_*.go and mmv1/third_party/terraform/registry/registry.go."
   },
   "dashboard": {
@@ -1014,6 +1019,7 @@
   },
   "source_scan_diff": {
     "source_only": [
+      "google_data_pipeline_pipeline",
       "google_gkeonprem_bare_metal_admin_cluster",
       "google_gkeonprem_bare_metal_cluster",
       "google_gkeonprem_vmware_admin_cluster",
@@ -1490,6 +1496,13 @@
         "package": "ContactCenterInsights",
         "constructor": "NewContactCenterInsightsViewListResource",
         "file": "google/services/contactcenterinsights/list_contact_center_insights_view.go",
+        "line": 40
+      },
+      {
+        "name": "google_data_pipeline_pipeline",
+        "package": "DataPipeline",
+        "constructor": "NewDataPipelinePipelineListResource",
+        "file": "google/services/datapipeline/list_data_pipeline_pipeline.go",
         "line": 40
       },
       {
@@ -2524,7 +2537,7 @@
     "schema_identity_resources": 976,
     "schema_provider_version": "8.12.0",
     "dashboard_list_resources": 160,
-    "registered_count": 158,
+    "registered_count": 159,
     "source_scan_complete": true
   }
 }
