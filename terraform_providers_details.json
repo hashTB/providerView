@@ -86,7 +86,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:42.345010"
+    "docs_refreshed_at": "2026-11-26T18:08:01.342798"
   },
   "hashicorp/ad": {
     "version": "0.5.0",
@@ -73707,7 +73707,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:22.839389"
+    "docs_refreshed_at": "2026-11-26T18:07:44.750396"
   },
   "Azure/azapi": {
     "docs": {
@@ -77343,7 +77343,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:23.724701"
+    "docs_refreshed_at": "2026-11-26T18:07:45.820447"
   },
   "CiscoDevNet/iosxe": {
     "docs": {
@@ -79253,7 +79253,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:25.021245"
+    "docs_refreshed_at": "2026-11-26T18:07:46.865750"
   },
   "CiscoDevNet/nxos": {
     "docs": {
@@ -79913,7 +79913,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:25.893015"
+    "docs_refreshed_at": "2026-11-26T18:07:47.586740"
   },
   "CleverCloud/clevercloud": {
     "docs": {
@@ -80196,7 +80196,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:26.318033"
+    "docs_refreshed_at": "2026-11-26T18:07:47.930292"
   },
   "DanielMSchmidt/wait": {
     "docs": {
@@ -80215,7 +80215,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:26.732824"
+    "docs_refreshed_at": "2026-11-26T18:07:48.270424"
   },
   "FlowerWitch/hashicups": {
     "docs": {
@@ -80262,7 +80262,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:28.864136"
+    "docs_refreshed_at": "2026-11-26T18:07:50.323853"
   },
   "Jamf-Concepts/jamfplatform": {
     "docs": {
@@ -82036,7 +82036,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:31.571434"
+    "docs_refreshed_at": "2026-11-26T18:07:52.578156"
   },
   "MScottBlake/iru": {
     "docs": {
@@ -85765,7 +85765,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:35.444078"
+    "docs_refreshed_at": "2026-11-26T18:07:55.706595"
   },
   "PaloAltoNetworks/panos": {
     "docs": {
@@ -87114,7 +87114,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:35.878245"
+    "docs_refreshed_at": "2026-11-26T18:07:56.069774"
   },
   "SAP/btp": {
     "docs": {
@@ -87851,7 +87851,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:37.172979"
+    "docs_refreshed_at": "2026-11-26T18:07:57.123303"
   },
   "SAP/scc": {
     "docs": {
@@ -88106,7 +88106,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:38.025839"
+    "docs_refreshed_at": "2026-11-26T18:07:57.810735"
   },
   "Skybound1/skybound": {
     "docs": {
@@ -88153,7 +88153,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:38.448776"
+    "docs_refreshed_at": "2026-11-26T18:07:58.154277"
   },
   "Sokren/aap": {
     "docs": {
@@ -88236,7 +88236,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:38.878083"
+    "docs_refreshed_at": "2026-11-26T18:07:58.497500"
   },
   "TechXploreLabs/opsy": {
     "docs": {
@@ -88283,10 +88283,15 @@
           "title": "seristack",
           "slug": "seristack",
           "subcategory": ""
+        },
+        {
+          "title": "seristack_ephemeral",
+          "slug": "seristack_ephemeral",
+          "subcategory": ""
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:39.300761"
+    "docs_refreshed_at": "2026-11-26T18:07:58.847232"
   },
   "adampie/ctf": {
     "docs": {
@@ -88333,7 +88338,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:40.976222"
+    "docs_refreshed_at": "2026-11-26T18:08:00.217981"
   },
   "ansible/ansible": {
     "docs": {
@@ -88403,7 +88408,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:42.761520"
+    "docs_refreshed_at": "2026-11-26T18:08:01.690608"
   },
   "aslafy-z/ansible": {
     "docs": {
@@ -88451,7 +88456,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:43.680862"
+    "docs_refreshed_at": "2026-11-26T18:08:02.409372"
   },
   "austinvalle/bufo": {
     "docs": {
@@ -88477,7 +88482,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:44.104831"
+    "docs_refreshed_at": "2026-11-26T18:08:02.754256"
   },
   "brad-jones/denobridge": {
     "docs": {
@@ -88534,7 +88539,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:45.363794"
+    "docs_refreshed_at": "2026-11-26T18:08:04.125303"
   },
   "cdsre/capellaextras": {
     "docs": {
@@ -88560,7 +88565,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:46.622781"
+    "docs_refreshed_at": "2026-11-26T18:08:05.178543"
   },
   "cysp/braze": {
     "docs": {
@@ -88616,7 +88621,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:49.613862"
+    "docs_refreshed_at": "2026-11-26T18:08:07.623433"
   },
   "cysp/contentful": {
     "docs": {
@@ -88947,7 +88952,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:52.613583"
+    "docs_refreshed_at": "2026-11-26T18:08:09.706079"
   },
   "deploymenttheory/microsoft365": {
     "docs": {
@@ -89680,6 +89685,11 @@
           "subcategory": "Applications"
         },
         {
+          "title": "graph_beta_applications_oauth2_permission_grant",
+          "slug": "graph_beta_applications_oauth2_permission_grant",
+          "subcategory": "Applications"
+        },
+        {
           "title": "graph_beta_applications_on_premises_connector_group",
           "slug": "graph_beta_applications_on_premises_connector_group",
           "subcategory": "Applications"
@@ -89705,6 +89715,11 @@
           "subcategory": "Applications"
         },
         {
+          "title": "graph_beta_applications_service_principal_claims_policy_json",
+          "slug": "graph_beta_applications_service_principal_claims_policy_json",
+          "subcategory": "Applications"
+        },
+        {
           "title": "graph_beta_applications_service_principal_owner",
           "slug": "graph_beta_applications_service_principal_owner",
           "subcategory": "Applications"
@@ -89712,6 +89727,16 @@
         {
           "title": "graph_beta_applications_service_principal_preferred_token_signing_key_thumbprint",
           "slug": "graph_beta_applications_service_principal_preferred_token_signing_key_thumbprint",
+          "subcategory": "Applications"
+        },
+        {
+          "title": "graph_beta_applications_service_principal_synchronization_job",
+          "slug": "graph_beta_applications_service_principal_synchronization_job",
+          "subcategory": "Applications"
+        },
+        {
+          "title": "graph_beta_applications_service_principal_synchronization_schema_json",
+          "slug": "graph_beta_applications_service_principal_synchronization_schema_json",
           "subcategory": "Applications"
         },
         {
@@ -89905,6 +89930,11 @@
           "subcategory": "Device Management"
         },
         {
+          "title": "graph_beta_device_management_endpoint_security_intent",
+          "slug": "graph_beta_device_management_endpoint_security_intent",
+          "subcategory": "Device Management"
+        },
+        {
           "title": "graph_beta_device_management_group_policy_configuration",
           "slug": "graph_beta_device_management_group_policy_configuration",
           "subcategory": "Device Management"
@@ -89987,6 +90017,11 @@
         {
           "title": "graph_beta_device_management_managed_device_cleanup_rule",
           "slug": "graph_beta_device_management_managed_device_cleanup_rule",
+          "subcategory": "Device Management"
+        },
+        {
+          "title": "graph_beta_device_management_mobile_threat_defense_connector",
+          "slug": "graph_beta_device_management_mobile_threat_defense_connector",
           "subcategory": "Device Management"
         },
         {
@@ -90180,6 +90215,11 @@
           "subcategory": "Groups"
         },
         {
+          "title": "graph_beta_identity_and_access_admin_consent_request_policy",
+          "slug": "graph_beta_identity_and_access_admin_consent_request_policy",
+          "subcategory": "Identity and Access"
+        },
+        {
           "title": "graph_beta_identity_and_access_administrative_unit",
           "slug": "graph_beta_identity_and_access_administrative_unit",
           "subcategory": "Identity and Access"
@@ -90210,6 +90250,11 @@
           "subcategory": "Identity and Access"
         },
         {
+          "title": "graph_beta_identity_and_access_authentication_methods_policy",
+          "slug": "graph_beta_identity_and_access_authentication_methods_policy",
+          "subcategory": "Identity and Access"
+        },
+        {
           "title": "graph_beta_identity_and_access_authentication_strength_policy",
           "slug": "graph_beta_identity_and_access_authentication_strength_policy",
           "subcategory": "Identity and Access"
@@ -90232,6 +90277,11 @@
         {
           "title": "graph_beta_identity_and_access_conditional_access_policy",
           "slug": "graph_beta_identity_and_access_conditional_access_policy",
+          "subcategory": "Identity and Access"
+        },
+        {
+          "title": "graph_beta_identity_and_access_connected_organization",
+          "slug": "graph_beta_identity_and_access_connected_organization",
           "subcategory": "Identity and Access"
         },
         {
@@ -90270,8 +90320,33 @@
           "subcategory": "Identity and Access"
         },
         {
+          "title": "graph_beta_identity_and_access_device_registration_policy",
+          "slug": "graph_beta_identity_and_access_device_registration_policy",
+          "subcategory": "Identity and Access"
+        },
+        {
+          "title": "graph_beta_identity_and_access_directory_role_assignment",
+          "slug": "graph_beta_identity_and_access_directory_role_assignment",
+          "subcategory": "Identity and Access"
+        },
+        {
           "title": "graph_beta_identity_and_access_external_identities_policy",
           "slug": "graph_beta_identity_and_access_external_identities_policy",
+          "subcategory": "Identity and Access"
+        },
+        {
+          "title": "graph_beta_identity_and_access_lifecycle_workflow",
+          "slug": "graph_beta_identity_and_access_lifecycle_workflow",
+          "subcategory": "Identity and Access"
+        },
+        {
+          "title": "graph_beta_identity_and_access_lifecycle_workflow_custom_task_extension",
+          "slug": "graph_beta_identity_and_access_lifecycle_workflow_custom_task_extension",
+          "subcategory": "Identity and Access"
+        },
+        {
+          "title": "graph_beta_identity_and_access_lifecycle_workflow_settings",
+          "slug": "graph_beta_identity_and_access_lifecycle_workflow_settings",
           "subcategory": "Identity and Access"
         },
         {
@@ -90315,6 +90390,16 @@
           "subcategory": "Identity and Access"
         },
         {
+          "title": "graph_beta_identity_and_access_network_default_forwarding_profile",
+          "slug": "graph_beta_identity_and_access_network_default_forwarding_profile",
+          "subcategory": "Identity and Access"
+        },
+        {
+          "title": "graph_beta_identity_and_access_network_device_forwarding_profile",
+          "slug": "graph_beta_identity_and_access_network_device_forwarding_profile",
+          "subcategory": "Identity and Access"
+        },
+        {
           "title": "graph_beta_identity_and_access_network_explicit_forward_proxy",
           "slug": "graph_beta_identity_and_access_network_explicit_forward_proxy",
           "subcategory": "Identity and Access"
@@ -90340,8 +90425,18 @@
           "subcategory": "Identity and Access"
         },
         {
+          "title": "graph_beta_identity_and_access_network_forwarding_profile",
+          "slug": "graph_beta_identity_and_access_network_forwarding_profile",
+          "subcategory": "Identity and Access"
+        },
+        {
           "title": "graph_beta_identity_and_access_network_forwarding_profile_policy_link",
           "slug": "graph_beta_identity_and_access_network_forwarding_profile_policy_link",
+          "subcategory": "Identity and Access"
+        },
+        {
+          "title": "graph_beta_identity_and_access_network_forwarding_profile_private_access_policy_link",
+          "slug": "graph_beta_identity_and_access_network_forwarding_profile_private_access_policy_link",
           "subcategory": "Identity and Access"
         },
         {
@@ -90385,6 +90480,11 @@
           "subcategory": "Identity and Access"
         },
         {
+          "title": "graph_beta_identity_and_access_network_remote_network",
+          "slug": "graph_beta_identity_and_access_network_remote_network",
+          "subcategory": "Identity and Access"
+        },
+        {
           "title": "graph_beta_identity_and_access_network_threat_intelligence_policy",
           "slug": "graph_beta_identity_and_access_network_threat_intelligence_policy",
           "subcategory": "Identity and Access"
@@ -90415,6 +90515,21 @@
           "subcategory": "Identity and Access"
         },
         {
+          "title": "graph_beta_identity_and_access_role_definition",
+          "slug": "graph_beta_identity_and_access_role_definition",
+          "subcategory": "Identity and Access"
+        },
+        {
+          "title": "graph_beta_identity_and_access_role_management_policy",
+          "slug": "graph_beta_identity_and_access_role_management_policy",
+          "subcategory": "Identity and Access"
+        },
+        {
+          "title": "graph_beta_identity_and_access_security_defaults_enforcement_policy",
+          "slug": "graph_beta_identity_and_access_security_defaults_enforcement_policy",
+          "subcategory": "Identity and Access"
+        },
+        {
           "title": "graph_beta_m365_admin_browser_site",
           "slug": "graph_beta_m365_admin_browser_site",
           "subcategory": "M365 Admin"
@@ -90422,6 +90537,16 @@
         {
           "title": "graph_beta_m365_admin_browser_site_list",
           "slug": "graph_beta_m365_admin_browser_site_list",
+          "subcategory": "M365 Admin"
+        },
+        {
+          "title": "graph_beta_m365_admin_profile_card_property",
+          "slug": "graph_beta_m365_admin_profile_card_property",
+          "subcategory": "M365 Admin"
+        },
+        {
+          "title": "graph_beta_m365_admin_sharepoint_settings",
+          "slug": "graph_beta_m365_admin_sharepoint_settings",
           "subcategory": "M365 Admin"
         },
         {
@@ -90566,7 +90691,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:53.480598"
+    "docs_refreshed_at": "2026-11-26T18:08:10.438617"
   },
   "drewmullen/aap": {
     "docs": {
@@ -90674,7 +90799,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:56.012779"
+    "docs_refreshed_at": "2026-11-26T18:08:12.181078"
   },
   "fox-md/foxcon": {
     "docs": {
@@ -90739,7 +90864,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:01.050323"
+    "docs_refreshed_at": "2026-11-26T18:08:16.254190"
   },
   "hashi-demo-lab/bcm": {
     "docs": {
@@ -90842,7 +90967,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:03.326011"
+    "docs_refreshed_at": "2026-11-26T18:08:17.978916"
   },
   "hashicorp/local": {
     "docs": {
@@ -90904,7 +91029,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:04.588902"
+    "docs_refreshed_at": "2026-11-26T18:08:19.014869"
   },
   "jackkleeman/azurerm": {
     "docs": {
@@ -98575,7 +98700,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:08.541087"
+    "docs_refreshed_at": "2026-11-26T18:08:21.874753"
   },
   "jeremmfr/junos": {
     "docs": {
@@ -99408,7 +99533,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:10.273013"
+    "docs_refreshed_at": "2026-11-26T18:08:23.290154"
   },
   "kreemer/loadmaster": {
     "docs": {
@@ -99546,7 +99671,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:14.074367"
+    "docs_refreshed_at": "2026-11-26T18:08:26.380179"
   },
   "magodo/restful": {
     "docs": {
@@ -99605,7 +99730,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:16.602866"
+    "docs_refreshed_at": "2026-11-26T18:08:28.437757"
   },
   "marshallford/ansible": {
     "docs": {
@@ -99657,7 +99782,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:18.006988"
+    "docs_refreshed_at": "2026-11-26T18:08:29.570154"
   },
   "mittwald/mittwald": {
     "docs": {
@@ -99814,7 +99939,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:19.687472"
+    "docs_refreshed_at": "2026-11-26T18:08:30.961875"
   },
   "neilmartin83/axm": {
     "docs": {
@@ -100012,7 +100137,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:20.971148"
+    "docs_refreshed_at": "2026-11-26T18:08:32.006718"
   },
   "olacin-dd/olacin-wiz": {
     "docs": {
@@ -100059,7 +100184,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:23.084083"
+    "docs_refreshed_at": "2026-11-26T18:08:34.070995"
   },
   "scaleway/scaleway": {
     "docs": {
@@ -100088,6 +100213,26 @@
           "title": "cockpit_trigger_test_alert",
           "slug": "cockpit_trigger_test_alert",
           "subcategory": "Cockpit"
+        },
+        {
+          "title": "dataorchestrator_workflow_pause",
+          "slug": "dataorchestrator_workflow_pause",
+          "subcategory": "Data Orchestrator"
+        },
+        {
+          "title": "dataorchestrator_workflow_resume",
+          "slug": "dataorchestrator_workflow_resume",
+          "subcategory": "Data Orchestrator"
+        },
+        {
+          "title": "dataorchestrator_workflow_start",
+          "slug": "dataorchestrator_workflow_start",
+          "subcategory": "Data Orchestrator"
+        },
+        {
+          "title": "dataorchestrator_workflow_terminate",
+          "slug": "dataorchestrator_workflow_terminate",
+          "subcategory": "Data Orchestrator"
         },
         {
           "title": "iam_update_saml_configuration",
@@ -100400,6 +100545,16 @@
           "title": "datalabs",
           "slug": "datalabs",
           "subcategory": "Datalab"
+        },
+        {
+          "title": "dataorchestrator_workflow",
+          "slug": "dataorchestrator_workflow",
+          "subcategory": "Data Orchestrator"
+        },
+        {
+          "title": "dataorchestrator_workflow_run",
+          "slug": "dataorchestrator_workflow_run",
+          "subcategory": "Data Orchestrator"
         },
         {
           "title": "domain_record",
@@ -101454,6 +101609,11 @@
           "subcategory": "Datalab"
         },
         {
+          "title": "dataorchestrator_workflow",
+          "slug": "dataorchestrator_workflow",
+          "subcategory": "Data Orchestrator"
+        },
+        {
           "title": "datawarehouse_database",
           "slug": "datawarehouse_database",
           "subcategory": "Data Warehouse"
@@ -101744,6 +101904,11 @@
           "subcategory": "Jobs"
         },
         {
+          "title": "job_trigger",
+          "slug": "job_trigger",
+          "subcategory": "Jobs"
+        },
+        {
           "title": "k8s_acl",
           "slug": "k8s_acl",
           "subcategory": "Kubernetes"
@@ -101826,6 +101991,11 @@
         {
           "title": "mailbox_domain",
           "slug": "mailbox_domain",
+          "subcategory": "Mailbox"
+        },
+        {
+          "title": "mailbox_forwarding",
+          "slug": "mailbox_forwarding",
           "subcategory": "Mailbox"
         },
         {
@@ -102125,7 +102295,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:33.252280"
+    "docs_refreshed_at": "2026-11-26T18:08:42.268746"
   },
   "soffensive/soff": {
     "docs": {
@@ -102172,7 +102342,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:37.048175"
+    "docs_refreshed_at": "2026-11-26T18:08:45.733248"
   },
   "thrashr888/registry": {
     "docs": {
@@ -102218,6 +102388,25 @@
           "subcategory": ""
         }
       ],
+      "functions": [
+        {
+          "title": "version_satisfies",
+          "slug": "version_satisfies",
+          "subcategory": ""
+        }
+      ],
+      "guides": [
+        {
+          "title": "Registry checks with check blocks",
+          "slug": "check-blocks",
+          "subcategory": ""
+        },
+        {
+          "title": "Find and import registry objects with Terraform Search",
+          "slug": "terraform-search",
+          "subcategory": ""
+        }
+      ],
       "list-resources": [
         {
           "title": "module",
@@ -102260,7 +102449,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:39.704438"
+    "docs_refreshed_at": "2026-11-26T18:08:47.884139"
   },
   "tinkerbell-community/kubectl": {
     "docs": {
@@ -102705,7 +102894,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:41.433683"
+    "docs_refreshed_at": "2026-11-26T18:08:49.265051"
   },
   "waldur/waldur": {
     "docs": {
@@ -103115,7 +103304,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:44.847292"
+    "docs_refreshed_at": "2026-11-26T18:08:52.052915"
   },
   "Jamf-Concepts/jamfprotect": {
     "docs": {
@@ -103420,7 +103609,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:32.000340"
+    "docs_refreshed_at": "2026-11-26T18:07:52.922947"
   },
   "hashicorp-oss/kubectl": {
     "docs": {
@@ -103475,7 +103664,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:04.169355"
+    "docs_refreshed_at": "2026-11-26T18:08:18.668515"
   },
   "timofurrer/desec": {
     "docs": {
@@ -103634,7 +103823,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:40.124269"
+    "docs_refreshed_at": "2026-11-26T18:08:48.226455"
   },
   "vidurb/profilarr": {
     "docs": {
@@ -103717,7 +103906,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:43.968182"
+    "docs_refreshed_at": "2026-11-26T18:08:51.358051"
   },
   "Forcepoint-NSP/fp-ngfw-smc": {
     "docs": {
@@ -106376,6 +106565,11 @@
           "subcategory": "situations"
         },
         {
+          "title": "replica_internal_endpoint",
+          "slug": "replica_internal_endpoint",
+          "subcategory": ""
+        },
+        {
           "title": "replica_internal_gateway",
           "slug": "replica_internal_gateway",
           "subcategory": ""
@@ -106927,7 +107121,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:29.311369"
+    "docs_refreshed_at": "2026-11-26T18:07:50.693797"
   },
   "kenchan0130/neon": {
     "docs": {
@@ -107222,7 +107416,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:12.386962"
+    "docs_refreshed_at": "2026-11-26T18:08:25.016071"
   },
   "marshallford/pfsense": {
     "docs": {
@@ -107340,7 +107534,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:18.429508"
+    "docs_refreshed_at": "2026-11-26T18:08:29.916831"
   },
   "Jamf-Concepts/jamfschool": {
     "docs": {
@@ -107510,7 +107704,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:32.430570"
+    "docs_refreshed_at": "2026-11-26T18:07:53.265053"
   },
   "branchgrove/debian": {
     "docs": {
@@ -107625,7 +107819,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:45.786323"
+    "docs_refreshed_at": "2026-11-26T18:08:04.489574"
   },
   "fivetran/fivetran": {
     "docs": {
@@ -107880,8 +108074,18 @@
       ],
       "guides": [
         {
+          "title": "account_external_logging_v2_migration",
+          "slug": "account_external_logging_v2_migration",
+          "subcategory": ""
+        },
+        {
           "title": "connector_setup",
           "slug": "connector_setup",
+          "subcategory": ""
+        },
+        {
+          "title": "external_logging_v2_migration",
+          "slug": "external_logging_v2_migration",
           "subcategory": ""
         },
         {
@@ -108014,6 +108218,11 @@
           "subcategory": ""
         },
         {
+          "title": "external_logging_v2",
+          "slug": "external_logging_v2",
+          "subcategory": ""
+        },
+        {
           "title": "group",
           "slug": "group",
           "subcategory": ""
@@ -108090,7 +108299,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:00.630634"
+    "docs_refreshed_at": "2026-11-26T18:08:15.911639"
   },
   "hashicorp/tfe": {
     "docs": {
@@ -108775,7 +108984,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:05.062313"
+    "docs_refreshed_at": "2026-11-26T18:08:19.399026"
   },
   "juju/juju": {
     "docs": {
@@ -109050,7 +109259,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:11.114265"
+    "docs_refreshed_at": "2026-11-26T18:08:23.977646"
   },
   "LaurentLesle/rest": {
     "docs": {
@@ -109151,7 +109360,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:34.131660"
+    "docs_refreshed_at": "2026-11-26T18:07:54.653909"
   },
   "cloudfoundry/cloudfoundry": {
     "docs": {
@@ -109594,7 +109803,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:47.925164"
+    "docs_refreshed_at": "2026-11-26T18:08:06.249403"
   },
   "kreuzwerker/docker": {
     "docs": {
@@ -109742,7 +109951,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:14.494238"
+    "docs_refreshed_at": "2026-11-26T18:08:26.727669"
   },
   "radeksimko/test": {
     "docs": {
@@ -109789,7 +109998,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:28.382525"
+    "docs_refreshed_at": "2026-11-26T18:08:38.342357"
   },
   "sebastianfs82/komodo": {
     "docs": {
@@ -110182,7 +110391,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:33.669476"
+    "docs_refreshed_at": "2026-11-26T18:08:42.612711"
   },
   "svilendotorg/unifi": {
     "docs": {
@@ -110407,16 +110616,11 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:38.320128"
+    "docs_refreshed_at": "2026-11-26T18:08:46.765947"
   },
   "lcp-llp/veeambackup": {
     "docs": {
       "actions": [
-        {
-          "title": "azure_sql_databases_rescan",
-          "slug": "azure_sql_databases_rescan",
-          "subcategory": "Azure"
-        },
         {
           "title": "vbr_start_backup_job",
           "slug": "vbr_start_backup_job",
@@ -110645,7 +110849,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:15.765665"
+    "docs_refreshed_at": "2026-11-26T18:08:27.752553"
   },
   "hetznercloud/hcloud": {
     "docs": {
@@ -111067,7 +111271,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:05.489768"
+    "docs_refreshed_at": "2026-11-26T18:08:19.742222"
   },
   "ja-guerrero/iru": {
     "docs": {
@@ -111536,7 +111740,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:08.046071"
+    "docs_refreshed_at": "2026-11-26T18:08:21.471420"
   },
   "public-cloud-wl/aws": {
     "docs": {
@@ -123502,7 +123706,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:27.013291"
+    "docs_refreshed_at": "2026-11-26T18:08:37.654521"
   },
   "rubrikinc/polaris": {
     "docs": {
@@ -124087,7 +124291,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:31.382551"
+    "docs_refreshed_at": "2026-11-26T18:08:40.767384"
   },
   "rubrikinc/rubrik": {
     "docs": {
@@ -124717,7 +124921,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:31.814208"
+    "docs_refreshed_at": "2026-11-26T18:08:41.112454"
   },
   "dmalch/genealogy": {
     "docs": {
@@ -124780,7 +124984,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:54.747301"
+    "docs_refreshed_at": "2026-11-26T18:08:11.135528"
   },
   "Vivicta-SC/ocp": {
     "docs": {
@@ -124863,7 +125067,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:40.136882"
+    "docs_refreshed_at": "2026-11-26T18:07:59.535242"
   },
   "compunet-cloud/azurefilesacl": {
     "docs": {
@@ -124894,7 +125098,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:48.764475"
+    "docs_refreshed_at": "2026-11-26T18:08:06.932934"
   },
   "day0-sandbox/azavd": {
     "docs": {
@@ -124925,7 +125129,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:51.771767"
+    "docs_refreshed_at": "2026-11-26T18:08:09.018162"
   },
   "day0-sandbox/azurefilesacl": {
     "docs": {
@@ -124956,7 +125160,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:52.187146"
+    "docs_refreshed_at": "2026-11-26T18:08:09.363136"
   },
   "fianulabs/fianu": {
     "docs": {
@@ -125119,7 +125323,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:00.185362"
+    "docs_refreshed_at": "2026-11-26T18:08:15.559387"
   },
   "nomatronio/nomatron": {
     "docs": {
@@ -125157,6 +125361,11 @@
           "subcategory": ""
         },
         {
+          "title": "connectivity_agent",
+          "slug": "connectivity_agent",
+          "subcategory": ""
+        },
+        {
           "title": "environment",
           "slug": "environment",
           "subcategory": ""
@@ -125179,11 +125388,6 @@
         {
           "title": "job",
           "slug": "job",
-          "subcategory": ""
-        },
-        {
-          "title": "network_agent",
-          "slug": "network_agent",
           "subcategory": ""
         },
         {
@@ -125239,8 +125443,8 @@
       ],
       "ephemeral-resources": [
         {
-          "title": "agent_token",
-          "slug": "agent_token",
+          "title": "connectivity_agent_token",
+          "slug": "connectivity_agent_token",
           "subcategory": ""
         },
         {
@@ -125268,6 +125472,11 @@
           "subcategory": ""
         },
         {
+          "title": "connectivity_agent",
+          "slug": "connectivity_agent",
+          "subcategory": ""
+        },
+        {
           "title": "environment",
           "slug": "environment",
           "subcategory": ""
@@ -125290,11 +125499,6 @@
         {
           "title": "job",
           "slug": "job",
-          "subcategory": ""
-        },
-        {
-          "title": "network_agent",
-          "slug": "network_agent",
           "subcategory": ""
         },
         {
@@ -125359,7 +125563,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:21.813357"
+    "docs_refreshed_at": "2026-11-26T18:08:32.690789"
   },
   "PaloAltoNetworks/scm": {
     "docs": {
@@ -125679,16 +125883,6 @@
         {
           "title": "certificate_profile_list",
           "slug": "certificate_profile_list",
-          "subcategory": ""
-        },
-        {
-          "title": "cngfw_ngfirewall",
-          "slug": "cngfw_ngfirewall",
-          "subcategory": ""
-        },
-        {
-          "title": "cngfw_ngfirewall_list",
-          "slug": "cngfw_ngfirewall_list",
           "subcategory": ""
         },
         {
@@ -127021,11 +127215,6 @@
           "subcategory": ""
         },
         {
-          "title": "cngfw_ngfirewall",
-          "slug": "cngfw_ngfirewall",
-          "subcategory": ""
-        },
-        {
           "title": "config_match_list",
           "slug": "config_match_list",
           "subcategory": ""
@@ -127396,11 +127585,6 @@
           "subcategory": ""
         },
         {
-          "title": "security_rule_order",
-          "slug": "security_rule_order",
-          "subcategory": ""
-        },
-        {
           "title": "service",
           "slug": "service",
           "subcategory": ""
@@ -127592,7 +127776,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:36.322863"
+    "docs_refreshed_at": "2026-11-26T18:07:56.433271"
   },
   "gringolito/ansible": {
     "docs": {
@@ -127662,7 +127846,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:02.421055"
+    "docs_refreshed_at": "2026-11-26T18:08:17.294493"
   },
   "pexip/infinity": {
     "docs": {
@@ -128072,7 +128256,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:25.219819"
+    "docs_refreshed_at": "2026-11-26T18:08:36.193444"
   },
   "we-work-in-the-cloud/nullcloud": {
     "docs": {
@@ -128207,7 +128391,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:45.333510"
+    "docs_refreshed_at": "2026-11-26T18:08:52.396083"
   },
   "elastic/elasticstack": {
     "docs": {
@@ -129064,7 +129248,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:57.351793"
+    "docs_refreshed_at": "2026-11-26T18:08:13.231192"
   },
   "WebedMJ/azureactions": {
     "docs": {
@@ -129093,7 +129277,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:40.556833"
+    "docs_refreshed_at": "2026-11-26T18:07:59.878169"
   },
   "public-cloud-wl/google": {
     "docs": {
@@ -137310,7 +137494,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:23.260464"
+    "docs_refreshed_at": "2026-11-26T18:07:45.098307"
   },
   "cloudcenmax/cloudcenmax": {
     "docs": {
@@ -137363,7 +137547,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:47.041795"
+    "docs_refreshed_at": "2026-11-26T18:08:05.519152"
   },
   "ionos-cloud/ionoscloud": {
     "docs": {
@@ -138353,7 +138537,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:07.212100"
+    "docs_refreshed_at": "2026-11-26T18:08:20.782042"
   },
   "536tech/daytona": {
     "docs": {
@@ -139759,7 +139943,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:37.598139"
+    "docs_refreshed_at": "2026-11-26T18:07:57.463587"
   },
   "gringolito/zabbix": {
     "docs": {
@@ -139962,7 +140146,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:02.853514"
+    "docs_refreshed_at": "2026-11-26T18:08:17.635799"
   },
   "samiracho/glitchtip": {
     "docs": {
@@ -140100,7 +140284,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:32.809327"
+    "docs_refreshed_at": "2026-11-26T18:08:41.897461"
   },
   "DrFaust92/airflow": {
     "docs": {
@@ -140133,8 +140317,23 @@
           "subcategory": ""
         },
         {
+          "title": "dag",
+          "slug": "dag",
+          "subcategory": ""
+        },
+        {
           "title": "pool",
           "slug": "pool",
+          "subcategory": ""
+        },
+        {
+          "title": "role",
+          "slug": "role",
+          "subcategory": ""
+        },
+        {
+          "title": "user",
+          "slug": "user",
           "subcategory": ""
         },
         {
@@ -140193,7 +140392,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:27.161675"
+    "docs_refreshed_at": "2026-11-26T18:07:48.613200"
   },
   "jarneson33/komodo": {
     "docs": {
@@ -140616,7 +140815,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:09.845826"
+    "docs_refreshed_at": "2026-11-26T18:08:22.927322"
   },
   "kakaoenterprise/kakaocloud": {
     "docs": {
@@ -141271,7 +141470,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:11.966062"
+    "docs_refreshed_at": "2026-11-26T18:08:24.674607"
   },
   "IBM-Cloud/ibm": {
     "docs": {
@@ -148646,7 +148845,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:30.233554"
+    "docs_refreshed_at": "2026-11-26T18:07:51.463727"
   },
   "damhau/scm": {
     "docs": {
@@ -150859,7 +151058,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:50.505492"
+    "docs_refreshed_at": "2026-11-26T18:08:07.991039"
   },
   "jamesbraid/unifi": {
     "docs": {
@@ -151294,7 +151493,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:08.966501"
+    "docs_refreshed_at": "2026-11-26T18:08:22.215865"
   },
   "nicole-ashley/matomo": {
     "docs": {
@@ -151717,7 +151916,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:21.395457"
+    "docs_refreshed_at": "2026-11-26T18:08:32.345122"
   },
   "sky-cloak/skycloak": {
     "docs": {
@@ -152004,6 +152203,11 @@
           "subcategory": ""
         },
         {
+          "title": "password_blacklist_file",
+          "slug": "password_blacklist_file",
+          "subcategory": ""
+        },
+        {
           "title": "realm",
           "slug": "realm",
           "subcategory": ""
@@ -152065,7 +152269,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:34.933693"
+    "docs_refreshed_at": "2026-11-26T18:08:44.000674"
   },
   "FelGel/mongodb": {
     "docs": {
@@ -152100,28 +152304,28 @@
       ],
       "resources": [
         {
-          "title": "database_collection",
-          "slug": "database_collection",
+          "title": "db_collection",
+          "slug": "db_collection",
           "subcategory": ""
         },
         {
-          "title": "database_index",
-          "slug": "database_index",
+          "title": "db_index",
+          "slug": "db_index",
           "subcategory": ""
         },
         {
-          "title": "database_role",
-          "slug": "database_role",
+          "title": "db_role",
+          "slug": "db_role",
           "subcategory": ""
         },
         {
-          "title": "database_user",
-          "slug": "database_user",
+          "title": "db_user",
+          "slug": "db_user",
           "subcategory": ""
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:28.444094"
+    "docs_refreshed_at": "2026-11-26T18:07:49.980584"
   },
   "kmaris/nerdctl": {
     "docs": {
@@ -152266,7 +152470,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:13.225181"
+    "docs_refreshed_at": "2026-11-26T18:08:25.698887"
   },
   "kosli-dev/kosli": {
     "docs": {
@@ -152309,6 +152513,11 @@
         {
           "title": "policy",
           "slug": "policy",
+          "subcategory": ""
+        },
+        {
+          "title": "rego_policy",
+          "slug": "rego_policy",
           "subcategory": ""
         },
         {
@@ -152393,6 +152602,11 @@
           "subcategory": ""
         },
         {
+          "title": "rego_policy",
+          "slug": "rego_policy",
+          "subcategory": ""
+        },
+        {
           "title": "repo_tags",
           "slug": "repo_tags",
           "subcategory": ""
@@ -152409,10 +152623,17 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:13.655641"
+    "docs_refreshed_at": "2026-11-26T18:08:26.042471"
   },
   "DrFaust92/mapbox": {
     "docs": {
+      "ephemeral-resources": [
+        {
+          "title": "token",
+          "slug": "token",
+          "subcategory": ""
+        }
+      ],
       "list-resources": [
         {
           "title": "token",
@@ -152435,7 +152656,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:27.583672"
+    "docs_refreshed_at": "2026-11-26T18:07:49.293705"
   },
   "devops-rob/terracurl": {
     "docs": {
@@ -152507,7 +152728,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:53.903425"
+    "docs_refreshed_at": "2026-11-26T18:08:10.790908"
   },
   "gitpod-io/ona": {
     "docs": {
@@ -152914,7 +153135,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:01.979283"
+    "docs_refreshed_at": "2026-11-26T18:08:16.950042"
   },
   "ioplane/powerdns": {
     "docs": {
@@ -153081,7 +153302,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:07.628216"
+    "docs_refreshed_at": "2026-11-26T18:08:21.126753"
   },
   "stripe/stripe": {
     "docs": {
@@ -153434,7 +153655,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:37.900105"
+    "docs_refreshed_at": "2026-11-26T18:08:46.423260"
   },
   "terraform-ibm/powerhmc": {
     "docs": {
@@ -153534,7 +153755,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:39.283429"
+    "docs_refreshed_at": "2026-11-26T18:08:47.540702"
   },
   "andrefaria24/sailpoint-isc": {
     "docs": {
@@ -153747,7 +153968,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:41.917852"
+    "docs_refreshed_at": "2026-11-26T18:08:01.001672"
   },
   "comradesharf/hostinger": {
     "docs": {
@@ -153937,7 +154158,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:49.185874"
+    "docs_refreshed_at": "2026-11-26T18:08:07.275618"
   },
   "latitudesh/latitudesh": {
     "docs": {
@@ -154219,7 +154440,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:15.337790"
+    "docs_refreshed_at": "2026-11-26T18:08:27.409007"
   },
   "vhco-pro/stackweaver": {
     "docs": {
@@ -154689,7 +154910,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:43.551938"
+    "docs_refreshed_at": "2026-11-26T18:08:50.991765"
   },
   "vivantel/paddle": {
     "docs": {
@@ -154856,7 +155077,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:44.388136"
+    "docs_refreshed_at": "2026-11-26T18:08:51.700523"
   },
   "BunnyWay/bunnynet": {
     "docs": {
@@ -155064,7 +155285,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:24.155736"
+    "docs_refreshed_at": "2026-11-26T18:07:46.174042"
   },
   "JUSTINWMYLES/spacetraders": {
     "docs": {
@@ -155399,7 +155620,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:31.130105"
+    "docs_refreshed_at": "2026-11-26T18:07:52.203056"
   },
   "clumio-code/clumio": {
     "docs": {
@@ -155634,7 +155855,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:48.349560"
+    "docs_refreshed_at": "2026-11-26T18:08:06.589964"
   },
   "davidsonjon/identitynow": {
     "docs": {
@@ -155932,7 +156153,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:51.357978"
+    "docs_refreshed_at": "2026-11-26T18:08:08.680034"
   },
   "michaelkosir/utils": {
     "docs": {
@@ -155951,7 +156172,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:18.845067"
+    "docs_refreshed_at": "2026-11-26T18:08:30.259095"
   },
   "mwalser/iothub": {
     "docs": {
@@ -156135,7 +156356,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:20.542451"
+    "docs_refreshed_at": "2026-11-26T18:08:31.660173"
   },
   "JUSTINWMYLES/gigavuecore": {
     "docs": {
@@ -162164,7 +162385,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:30.707501"
+    "docs_refreshed_at": "2026-11-26T18:07:51.859494"
   },
   "dash0hq/dash0": {
     "docs": {
@@ -162294,7 +162515,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:50.925200"
+    "docs_refreshed_at": "2026-11-26T18:08:08.332768"
   },
   "gocommunity-io/dockerd": {
     "docs": {
@@ -162498,7 +162719,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:14.914148"
+    "docs_refreshed_at": "2026-11-26T18:08:27.071368"
   },
   "securitls/securitls": {
     "docs": {
@@ -162554,7 +162775,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:34.086657"
+    "docs_refreshed_at": "2026-11-26T18:08:42.956391"
   },
   "smallstep/step-ca-pro": {
     "docs": {
@@ -162590,7 +162811,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:35.351829"
+    "docs_refreshed_at": "2026-11-26T18:08:44.343996"
   },
   "f5-sales-demo/xcsh": {
     "docs": {
@@ -169782,7 +170003,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:58.836464"
+    "docs_refreshed_at": "2026-11-26T18:08:14.505285"
   },
   "CMDennis/easydns": {
     "docs": {
@@ -169992,7 +170213,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:24.581605"
+    "docs_refreshed_at": "2026-11-26T18:07:46.515362"
   },
   "svanrossem/hcloud": {
     "docs": {
@@ -170994,7 +171215,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:22.404620"
+    "docs_refreshed_at": "2026-11-26T18:07:44.410412"
   },
   "Luiggi33/dummybar": {
     "docs": {
@@ -171041,7 +171262,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:34.547032"
+    "docs_refreshed_at": "2026-11-26T18:07:54.994941"
   },
   "Luiggi33/dummyfoo": {
     "docs": {
@@ -171088,7 +171309,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:34.968918"
+    "docs_refreshed_at": "2026-11-26T18:07:55.344031"
   },
   "emqx/emqxcloud": {
     "docs": {
@@ -171181,11 +171402,16 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:58.192660"
+    "docs_refreshed_at": "2026-11-26T18:08:13.918352"
   },
   "fastly/fastly-beta": {
     "docs": {
       "actions": [
+        {
+          "title": "bot_management_category_overrides_clear",
+          "slug": "bot_management_category_overrides_clear",
+          "subcategory": "Bot Management"
+        },
         {
           "title": "service_compute_package_upload",
           "slug": "service_compute_package_upload",
@@ -171231,6 +171457,21 @@
         {
           "title": "audit_log_event_mapping",
           "slug": "audit_log_event_mapping",
+          "subcategory": ""
+        },
+        {
+          "title": "bot_management_bots",
+          "slug": "bot_management_bots",
+          "subcategory": ""
+        },
+        {
+          "title": "bot_management_categories",
+          "slug": "bot_management_categories",
+          "subcategory": ""
+        },
+        {
+          "title": "bot_management_workspace",
+          "slug": "bot_management_workspace",
           "subcategory": ""
         },
         {
@@ -171477,6 +171718,21 @@
         }
       ],
       "list-resources": [
+        {
+          "title": "bot_management_bot",
+          "slug": "bot_management_bot",
+          "subcategory": ""
+        },
+        {
+          "title": "bot_management_category",
+          "slug": "bot_management_category",
+          "subcategory": ""
+        },
+        {
+          "title": "bot_management_workspace",
+          "slug": "bot_management_workspace",
+          "subcategory": ""
+        },
         {
           "title": "ngwaf_country_list",
           "slug": "ngwaf_country_list",
@@ -171904,6 +172160,21 @@
         {
           "title": "audit_log_event_mapping",
           "slug": "audit_log_event_mapping",
+          "subcategory": ""
+        },
+        {
+          "title": "bot_management_bot",
+          "slug": "bot_management_bot",
+          "subcategory": ""
+        },
+        {
+          "title": "bot_management_category",
+          "slug": "bot_management_category",
+          "subcategory": ""
+        },
+        {
+          "title": "bot_management_workspace",
+          "slug": "bot_management_workspace",
           "subcategory": ""
         },
         {
@@ -172503,7 +172774,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:59.736243"
+    "docs_refreshed_at": "2026-11-26T18:08:15.207525"
   },
   "jamf/jamfplatform": {
     "docs": {
@@ -173505,6 +173776,11 @@
           "subcategory": ""
         },
         {
+          "title": "Using actions",
+          "slug": "actions",
+          "subcategory": ""
+        },
+        {
           "title": "AI Governance policies",
           "slug": "ai-governance-policies",
           "subcategory": ""
@@ -173532,6 +173808,11 @@
         {
           "title": "Moving to the jamf namespace",
           "slug": "namespace-migration",
+          "subcategory": ""
+        },
+        {
+          "title": "Package files from cloud storage",
+          "slug": "package-cloud-storage",
           "subcategory": ""
         },
         {
@@ -174497,7 +174778,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:09.418586"
+    "docs_refreshed_at": "2026-11-26T18:08:22.584715"
   },
   "kreuzwenker/docker": {
     "docs": {
@@ -174671,7 +174952,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:24.780547"
+    "docs_refreshed_at": "2026-11-26T18:08:35.846974"
   },
   "tencentcloudstack/tencentcloud": {
     "docs": {
@@ -174679,7 +174960,7 @@
         {
           "title": "antiddos_unblock_resources",
           "slug": "antiddos_unblock_resources",
-          "subcategory": "Provider Meta"
+          "subcategory": "Anti-DDoS(antiddos)"
         },
         {
           "title": "bdrc_run_copy_pair_tasks",
@@ -174689,12 +174970,7 @@
         {
           "title": "dlc_initialize_tc_lake",
           "slug": "dlc_initialize_tc_lake",
-          "subcategory": "Provider Meta"
-        },
-        {
-          "title": "fwm_dispatch_strategy",
-          "slug": "fwm_dispatch_strategy",
-          "subcategory": "Firewall Manager(FWM)"
+          "subcategory": "Data Lake Compute(DLC)"
         },
         {
           "title": "kms_instance",
@@ -174709,7 +174985,7 @@
         {
           "title": "mongodb_restore_db_instance",
           "slug": "mongodb_restore_db_instance",
-          "subcategory": "Provider Meta"
+          "subcategory": "TencentDB for MongoDB(mongodb)"
         },
         {
           "title": "organization_provision_role_configuration",
@@ -174724,7 +175000,7 @@
         {
           "title": "ssl_upload_certificate_instance",
           "slug": "ssl_upload_certificate_instance",
-          "subcategory": "Provider Meta"
+          "subcategory": "SSL Certificates(ssl)"
         },
         {
           "title": "ssm_service",
@@ -175051,6 +175327,11 @@
         {
           "title": "cam_group_user_account",
           "slug": "cam_group_user_account",
+          "subcategory": "Cloud Access Management(CAM)"
+        },
+        {
+          "title": "cam_list_attached_user_policy",
+          "slug": "cam_list_attached_user_policy",
           "subcategory": "Cloud Access Management(CAM)"
         },
         {
@@ -175699,8 +175980,23 @@
           "subcategory": "Cloud Object Storage(COS)"
         },
         {
+          "title": "cos_vector_buckets",
+          "slug": "cos_vector_buckets",
+          "subcategory": "Cloud Object Storage(COS)"
+        },
+        {
+          "title": "cos_vector_indexes",
+          "slug": "cos_vector_indexes",
+          "subcategory": "Cloud Object Storage(COS)"
+        },
+        {
           "title": "css_backup_stream",
           "slug": "css_backup_stream",
+          "subcategory": "Cloud Streaming Services(CSS)"
+        },
+        {
+          "title": "css_deliver_log_down_list",
+          "slug": "css_deliver_log_down_list",
           "subcategory": "Cloud Streaming Services(CSS)"
         },
         {
@@ -175821,6 +176117,11 @@
         {
           "title": "cynosdb_audit_logs",
           "slug": "cynosdb_audit_logs",
+          "subcategory": "TDSQL-C MySQL(CynosDB)"
+        },
+        {
+          "title": "cynosdb_backup_download_url",
+          "slug": "cynosdb_backup_download_url",
           "subcategory": "TDSQL-C MySQL(CynosDB)"
         },
         {
@@ -176399,6 +176700,11 @@
           "subcategory": "DNSPod"
         },
         {
+          "title": "dnspod_domain_instances",
+          "slug": "dnspod_domain_instances",
+          "subcategory": "DNSPod"
+        },
+        {
           "title": "dnspod_domain_list",
           "slug": "dnspod_domain_list",
           "subcategory": "DNSPod"
@@ -176486,6 +176792,11 @@
         {
           "title": "eb_platform_products",
           "slug": "eb_platform_products",
+          "subcategory": "EventBridge(EB)"
+        },
+        {
+          "title": "eb_search",
+          "slug": "eb_search",
           "subcategory": "EventBridge(EB)"
         },
         {
@@ -177109,6 +177420,11 @@
           "subcategory": "TencentDB for MariaDB(MariaDB)"
         },
         {
+          "title": "mariadb_instance_node_info",
+          "slug": "mariadb_instance_node_info",
+          "subcategory": "TencentDB for MariaDB(MariaDB)"
+        },
+        {
           "title": "mariadb_instance_specs",
           "slug": "mariadb_instance_specs",
           "subcategory": "TencentDB for MariaDB(MariaDB)"
@@ -177264,8 +177580,23 @@
           "subcategory": "Cloud Monitor(Monitor)"
         },
         {
+          "title": "monitor_dispense_region",
+          "slug": "monitor_dispense_region",
+          "subcategory": "Cloud Monitor(Monitor)"
+        },
+        {
           "title": "monitor_external_cluster_register_command",
           "slug": "monitor_external_cluster_register_command",
+          "subcategory": "Cloud Monitor(Monitor)"
+        },
+        {
+          "title": "monitor_ext_metric",
+          "slug": "monitor_ext_metric",
+          "subcategory": "Cloud Monitor(Monitor)"
+        },
+        {
+          "title": "monitor_ext_namespace",
+          "slug": "monitor_ext_namespace",
           "subcategory": "Cloud Monitor(Monitor)"
         },
         {
@@ -177301,6 +177632,11 @@
         {
           "title": "monitor_product_namespace",
           "slug": "monitor_product_namespace",
+          "subcategory": "Cloud Monitor(Monitor)"
+        },
+        {
+          "title": "monitor_statistic_data",
+          "slug": "monitor_statistic_data",
           "subcategory": "Cloud Monitor(Monitor)"
         },
         {
@@ -177451,6 +177787,11 @@
         {
           "title": "mysql_project_security_group",
           "slug": "mysql_project_security_group",
+          "subcategory": "TencentDB for MySQL(cdb)"
+        },
+        {
+          "title": "mysql_proxy_custom",
+          "slug": "mysql_proxy_custom",
           "subcategory": "TencentDB for MySQL(cdb)"
         },
         {
@@ -177774,11 +178115,6 @@
           "subcategory": "Virtual Private Cloud(VPC)"
         },
         {
-          "title": "provider_runtime",
-          "slug": "provider_runtime",
-          "subcategory": ""
-        },
-        {
           "title": "pts_scenario_with_jobs",
           "slug": "pts_scenario_with_jobs",
           "subcategory": "Performance Testing Service(PTS)"
@@ -177884,8 +178220,23 @@
           "subcategory": "Real User Monitoring(RUM)"
         },
         {
+          "title": "rum_log_export",
+          "slug": "rum_log_export",
+          "subcategory": "Real User Monitoring(RUM)"
+        },
+        {
           "title": "rum_log_export_list",
           "slug": "rum_log_export_list",
+          "subcategory": "Real User Monitoring(RUM)"
+        },
+        {
+          "title": "rum_log_list",
+          "slug": "rum_log_list",
+          "subcategory": "Real User Monitoring(RUM)"
+        },
+        {
+          "title": "rum_log_stats_log_list",
+          "slug": "rum_log_stats_log_list",
           "subcategory": "Real User Monitoring(RUM)"
         },
         {
@@ -177951,6 +178302,11 @@
         {
           "title": "rum_static_url",
           "slug": "rum_static_url",
+          "subcategory": "Real User Monitoring(RUM)"
+        },
+        {
+          "title": "rum_taw_area",
+          "slug": "rum_taw_area",
           "subcategory": "Real User Monitoring(RUM)"
         },
         {
@@ -178099,6 +178455,11 @@
           "subcategory": "SQLServer"
         },
         {
+          "title": "sqlserver_backups",
+          "slug": "sqlserver_backups",
+          "subcategory": "SQLServer"
+        },
+        {
           "title": "sqlserver_backup_upload_size",
           "slug": "sqlserver_backup_upload_size",
           "subcategory": "SQLServer"
@@ -178106,6 +178467,11 @@
         {
           "title": "sqlserver_basic_instances",
           "slug": "sqlserver_basic_instances",
+          "subcategory": "SQLServer"
+        },
+        {
+          "title": "sqlserver_collation_time_zone",
+          "slug": "sqlserver_collation_time_zone",
           "subcategory": "SQLServer"
         },
         {
@@ -178121,6 +178487,11 @@
         {
           "title": "sqlserver_dbs",
           "slug": "sqlserver_dbs",
+          "subcategory": "SQLServer"
+        },
+        {
+          "title": "sqlserver_desc_ha_log",
+          "slug": "sqlserver_desc_ha_log",
           "subcategory": "SQLServer"
         },
         {
@@ -178514,6 +178885,16 @@
           "subcategory": "TDMQ for Pulsar(tpulsar)"
         },
         {
+          "title": "tdmq_rabbitmq_node_list",
+          "slug": "tdmq_rabbitmq_node_list",
+          "subcategory": "TDMQ for RabbitMQ(trabbit)"
+        },
+        {
+          "title": "tdmq_rabbitmq_vip_instance",
+          "slug": "tdmq_rabbitmq_vip_instance",
+          "subcategory": "TDMQ for RabbitMQ(trabbit)"
+        },
+        {
           "title": "tdmq_rocketmq_cluster",
           "slug": "tdmq_rocketmq_cluster",
           "subcategory": "TDMQ for RocketMQ(trocket)"
@@ -178541,6 +178922,11 @@
         {
           "title": "tdmq_rocketmq_topic",
           "slug": "tdmq_rocketmq_topic",
+          "subcategory": "TDMQ for RocketMQ(trocket)"
+        },
+        {
+          "title": "tdmq_vip_instance",
+          "slug": "tdmq_vip_instance",
           "subcategory": "TDMQ for RocketMQ(trocket)"
         },
         {
@@ -179221,6 +179607,11 @@
         {
           "title": "wedata_ops_alarm_rules",
           "slug": "wedata_ops_alarm_rules",
+          "subcategory": "Wedata"
+        },
+        {
+          "title": "wedata_ops_async_job",
+          "slug": "wedata_ops_async_job",
           "subcategory": "Wedata"
         },
         {
@@ -180002,7 +180393,7 @@
         {
           "title": "cam_update_password_rule_config",
           "slug": "cam_update_password_rule_config",
-          "subcategory": "Provider Meta"
+          "subcategory": "Cloud Access Management(CAM)"
         },
         {
           "title": "cam_user",
@@ -180160,11 +180551,6 @@
           "subcategory": "Cloud Connect Network(CCN)"
         },
         {
-          "title": "cdb_clone_instance",
-          "slug": "cdb_clone_instance",
-          "subcategory": "TencentDB for MySQL(cdb)"
-        },
-        {
           "title": "cdb_start_cpu_expand",
           "slug": "cdb_start_cpu_expand",
           "subcategory": "TencentDB for MySQL(cdb)"
@@ -180275,6 +180661,11 @@
           "subcategory": "Cloud File Storage(CFS)"
         },
         {
+          "title": "cfs_user_quota",
+          "slug": "cfs_user_quota",
+          "subcategory": "Cloud File Storage(CFS)"
+        },
+        {
           "title": "cfw_address_template",
           "slug": "cfw_address_template",
           "subcategory": "Cloud Firewall(CFW)"
@@ -180282,11 +180673,6 @@
         {
           "title": "cfw_block_ignore",
           "slug": "cfw_block_ignore",
-          "subcategory": "Cloud Firewall(CFW)"
-        },
-        {
-          "title": "cfw_cluster_fw_bypass",
-          "slug": "cfw_cluster_fw_bypass",
           "subcategory": "Cloud Firewall(CFW)"
         },
         {
@@ -180885,6 +181271,11 @@
           "subcategory": "Config"
         },
         {
+          "title": "config_alarm_policy",
+          "slug": "config_alarm_policy",
+          "subcategory": "Config"
+        },
+        {
           "title": "config_compliance_pack",
           "slug": "config_compliance_pack",
           "subcategory": "Config"
@@ -180902,6 +181293,11 @@
         {
           "title": "config_remediation",
           "slug": "config_remediation",
+          "subcategory": "Config"
+        },
+        {
+          "title": "config_rule",
+          "slug": "config_rule",
           "subcategory": "Config"
         },
         {
@@ -181000,6 +181396,21 @@
           "subcategory": "Cloud Object Storage(COS)"
         },
         {
+          "title": "cos_vector_bucket",
+          "slug": "cos_vector_bucket",
+          "subcategory": "Cloud Object Storage(COS)"
+        },
+        {
+          "title": "cos_vector_bucket_policy",
+          "slug": "cos_vector_bucket_policy",
+          "subcategory": "Cloud Object Storage(COS)"
+        },
+        {
+          "title": "cos_vector_index",
+          "slug": "cos_vector_index",
+          "subcategory": "Cloud Object Storage(COS)"
+        },
+        {
           "title": "csip_risk_center",
           "slug": "csip_risk_center",
           "subcategory": "CSIP"
@@ -181095,6 +181506,11 @@
           "subcategory": "Cloud Streaming Services(CSS)"
         },
         {
+          "title": "css_record_template",
+          "slug": "css_record_template",
+          "subcategory": "Cloud Streaming Services(CSS)"
+        },
+        {
           "title": "css_snapshot_rule_attachment",
           "slug": "css_snapshot_rule_attachment",
           "subcategory": "Cloud Streaming Services(CSS)"
@@ -181160,6 +181576,11 @@
           "subcategory": "Cloud Virtual Machine(CVM)"
         },
         {
+          "title": "cvm_import_image",
+          "slug": "cvm_import_image",
+          "subcategory": "Cloud Virtual Machine(CVM)"
+        },
+        {
           "title": "cvm_launch_template",
           "slug": "cvm_launch_template",
           "subcategory": "Cloud Virtual Machine(CVM)"
@@ -181175,8 +181596,23 @@
           "subcategory": "Cloud Virtual Machine(CVM)"
         },
         {
+          "title": "cvm_modify_instance_disk_type",
+          "slug": "cvm_modify_instance_disk_type",
+          "subcategory": "Cloud Virtual Machine(CVM)"
+        },
+        {
+          "title": "cvm_program_fpga_image",
+          "slug": "cvm_program_fpga_image",
+          "subcategory": "Cloud Virtual Machine(CVM)"
+        },
+        {
           "title": "cvm_reboot_instance",
           "slug": "cvm_reboot_instance",
+          "subcategory": "Cloud Virtual Machine(CVM)"
+        },
+        {
+          "title": "cvm_renew_host",
+          "slug": "cvm_renew_host",
           "subcategory": "Cloud Virtual Machine(CVM)"
         },
         {
@@ -181345,6 +181781,11 @@
           "subcategory": "TDSQL-C MySQL(CynosDB)"
         },
         {
+          "title": "cynosdb_resource_package",
+          "slug": "cynosdb_resource_package",
+          "subcategory": "TDSQL-C MySQL(CynosDB)"
+        },
+        {
           "title": "cynosdb_restart_instance",
           "slug": "cynosdb_restart_instance",
           "subcategory": "TDSQL-C MySQL(CynosDB)"
@@ -181500,6 +181941,11 @@
           "subcategory": "Anti-DDoS(DayuV2)"
         },
         {
+          "title": "dayu_l4_rule_v2",
+          "slug": "dayu_l4_rule_v2",
+          "subcategory": "Anti-DDoS(DayuV2)"
+        },
+        {
           "title": "dayu_l7_rule",
           "slug": "dayu_l7_rule",
           "subcategory": "Anti-DDoS(Dayu)"
@@ -181572,6 +182018,11 @@
         {
           "title": "dcdb_cancel_dcn_job_operation",
           "slug": "dcdb_cancel_dcn_job_operation",
+          "subcategory": "TDSQL for MySQL(DCDB)"
+        },
+        {
+          "title": "dcdb_db_instance",
+          "slug": "dcdb_db_instance",
           "subcategory": "TDSQL for MySQL(DCDB)"
         },
         {
@@ -181680,8 +182131,18 @@
           "subcategory": "Data Lake Compute(DLC)"
         },
         {
+          "title": "dlc_attach_user_policy_operation",
+          "slug": "dlc_attach_user_policy_operation",
+          "subcategory": "Data Lake Compute(DLC)"
+        },
+        {
           "title": "dlc_attach_work_group_policy_attachment",
           "slug": "dlc_attach_work_group_policy_attachment",
+          "subcategory": "Data Lake Compute(DLC)"
+        },
+        {
+          "title": "dlc_attach_work_group_policy_operation",
+          "slug": "dlc_attach_work_group_policy_operation",
           "subcategory": "Data Lake Compute(DLC)"
         },
         {
@@ -181702,6 +182163,16 @@
         {
           "title": "dlc_datasource_house_attachment",
           "slug": "dlc_datasource_house_attachment",
+          "subcategory": "Data Lake Compute(DLC)"
+        },
+        {
+          "title": "dlc_detach_user_policy_operation",
+          "slug": "dlc_detach_user_policy_operation",
+          "subcategory": "Data Lake Compute(DLC)"
+        },
+        {
+          "title": "dlc_detach_work_group_policy_operation",
+          "slug": "dlc_detach_work_group_policy_operation",
           "subcategory": "Data Lake Compute(DLC)"
         },
         {
@@ -182750,11 +183221,6 @@
           "subcategory": "MapReduce(EMR)"
         },
         {
-          "title": "local_note",
-          "slug": "local_note",
-          "subcategory": ""
-        },
-        {
           "title": "makers_project",
           "slug": "makers_project",
           "subcategory": "Web & Agents Development Platform(Makers)"
@@ -182792,6 +183258,11 @@
         {
           "title": "mariadb_dedicatedcluster_db_instance",
           "slug": "mariadb_dedicatedcluster_db_instance",
+          "subcategory": "TencentDB for MariaDB(MariaDB)"
+        },
+        {
+          "title": "mariadb_encrypt_attributes",
+          "slug": "mariadb_encrypt_attributes",
           "subcategory": "TencentDB for MariaDB(MariaDB)"
         },
         {
@@ -182877,6 +183348,11 @@
         {
           "title": "mongodb_instance_backup",
           "slug": "mongodb_instance_backup",
+          "subcategory": "TencentDB for MongoDB(mongodb)"
+        },
+        {
+          "title": "mongodb_instance_backup_download_task",
+          "slug": "mongodb_instance_backup_download_task",
           "subcategory": "TencentDB for MongoDB(mongodb)"
         },
         {
@@ -183370,6 +183846,11 @@
           "subcategory": "TencentDB for MySQL(cdb)"
         },
         {
+          "title": "mysql_db_import_job_operation",
+          "slug": "mysql_db_import_job_operation",
+          "subcategory": "TencentDB for MySQL(cdb)"
+        },
+        {
           "title": "mysql_deploy_group",
           "slug": "mysql_deploy_group",
           "subcategory": "TencentDB for MySQL(cdb)"
@@ -183515,6 +183996,11 @@
           "subcategory": "TencentDB for MySQL(cdb)"
         },
         {
+          "title": "mysql_switch_proxy",
+          "slug": "mysql_switch_proxy",
+          "subcategory": "TencentDB for MySQL(cdb)"
+        },
+        {
           "title": "mysql_time_window",
           "slug": "mysql_time_window",
           "subcategory": "TencentDB for MySQL(cdb)"
@@ -183543,6 +184029,11 @@
           "title": "nat_refresh_nat_dc_route",
           "slug": "nat_refresh_nat_dc_route",
           "subcategory": "Virtual Private Cloud(VPC)"
+        },
+        {
+          "title": "oceanus_cluster",
+          "slug": "oceanus_cluster",
+          "subcategory": "Oceanus"
         },
         {
           "title": "oceanus_folder",
@@ -183722,6 +184213,11 @@
         {
           "title": "postgresql_account",
           "slug": "postgresql_account",
+          "subcategory": "TencentDB for PostgreSQL(PostgreSQL)"
+        },
+        {
+          "title": "postgresql_account_privileges_operation",
+          "slug": "postgresql_account_privileges_operation",
           "subcategory": "TencentDB for PostgreSQL(PostgreSQL)"
         },
         {
@@ -184165,6 +184661,11 @@
           "subcategory": "Real User Monitoring(RUM)"
         },
         {
+          "title": "rum_release_file",
+          "slug": "rum_release_file",
+          "subcategory": "Real User Monitoring(RUM)"
+        },
+        {
           "title": "rum_taw_instance",
           "slug": "rum_taw_instance",
           "subcategory": "Real User Monitoring(RUM)"
@@ -184252,6 +184753,11 @@
         {
           "title": "security_group_lite_rule",
           "slug": "security_group_lite_rule",
+          "subcategory": "Virtual Private Cloud(VPC)"
+        },
+        {
+          "title": "security_group_rule",
+          "slug": "security_group_rule",
           "subcategory": "Virtual Private Cloud(VPC)"
         },
         {
@@ -184380,6 +184886,11 @@
           "subcategory": "SQLServer"
         },
         {
+          "title": "sqlserver_config_instance_security_groups",
+          "slug": "sqlserver_config_instance_security_groups",
+          "subcategory": "SQLServer"
+        },
+        {
           "title": "sqlserver_config_terminate_db_instance",
           "slug": "sqlserver_config_terminate_db_instance",
           "subcategory": "SQLServer"
@@ -184437,6 +184948,11 @@
         {
           "title": "sqlserver_instance",
           "slug": "sqlserver_instance",
+          "subcategory": "SQLServer"
+        },
+        {
+          "title": "sqlserver_instance_ssl",
+          "slug": "sqlserver_instance_ssl",
           "subcategory": "SQLServer"
         },
         {
@@ -184985,6 +185501,11 @@
           "subcategory": "TencentCloud EdgeOne(TEO)"
         },
         {
+          "title": "teo_application_proxy",
+          "slug": "teo_application_proxy",
+          "subcategory": "TencentCloud EdgeOne(TEO)"
+        },
+        {
           "title": "teo_application_proxy_rule",
           "slug": "teo_application_proxy_rule",
           "subcategory": "TencentCloud EdgeOne(TEO)"
@@ -185177,6 +185698,11 @@
         {
           "title": "teo_ownership_verify",
           "slug": "teo_ownership_verify",
+          "subcategory": "TencentCloud EdgeOne(TEO)"
+        },
+        {
+          "title": "teo_plan",
+          "slug": "teo_plan",
           "subcategory": "TencentCloud EdgeOne(TEO)"
         },
         {
@@ -185485,6 +186011,11 @@
           "subcategory": "Tencent Service Framework(TSF)"
         },
         {
+          "title": "tsf_repository",
+          "slug": "tsf_repository",
+          "subcategory": "Tencent Service Framework(TSF)"
+        },
+        {
           "title": "tsf_task",
           "slug": "tsf_task",
           "subcategory": "Tencent Service Framework(TSF)"
@@ -185565,6 +186096,11 @@
           "subcategory": "Video on Demand(VOD)"
         },
         {
+          "title": "vod_super_player_config",
+          "slug": "vod_super_player_config",
+          "subcategory": "Video on Demand(VOD)"
+        },
+        {
           "title": "vod_transcode_template",
           "slug": "vod_transcode_template",
           "subcategory": "Video on Demand(VOD)"
@@ -185597,6 +186133,16 @@
         {
           "title": "vpc_bandwidth_package_attachment",
           "slug": "vpc_bandwidth_package_attachment",
+          "subcategory": "Virtual Private Cloud(VPC)"
+        },
+        {
+          "title": "vpc_classic_link_attachment",
+          "slug": "vpc_classic_link_attachment",
+          "subcategory": "Virtual Private Cloud(VPC)"
+        },
+        {
+          "title": "vpc_dhcp_associate_address",
+          "slug": "vpc_dhcp_associate_address",
           "subcategory": "Virtual Private Cloud(VPC)"
         },
         {
@@ -185652,6 +186198,11 @@
         {
           "title": "vpc_net_detect",
           "slug": "vpc_net_detect",
+          "subcategory": "Virtual Private Cloud(VPC)"
+        },
+        {
+          "title": "vpc_network_acl_quintuple",
+          "slug": "vpc_network_acl_quintuple",
           "subcategory": "Virtual Private Cloud(VPC)"
         },
         {
@@ -185995,6 +186546,11 @@
           "subcategory": "Wedata"
         },
         {
+          "title": "wedata_code_permissions",
+          "slug": "wedata_code_permissions",
+          "subcategory": "Wedata"
+        },
+        {
           "title": "wedata_data_backfill_plan",
           "slug": "wedata_data_backfill_plan",
           "subcategory": "Wedata"
@@ -186002,6 +186558,11 @@
         {
           "title": "wedata_datasource",
           "slug": "wedata_datasource",
+          "subcategory": "Wedata"
+        },
+        {
+          "title": "wedata_data_source",
+          "slug": "wedata_data_source",
           "subcategory": "Wedata"
         },
         {
@@ -186191,7 +186752,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:38.862268"
+    "docs_refreshed_at": "2026-11-26T18:08:47.195045"
   },
   "TwilightCoders/truenas": {
     "docs": {
@@ -186753,7 +187314,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:39.720556"
+    "docs_refreshed_at": "2026-11-26T18:07:59.194355"
   },
   "rapid7/rapid7": {
     "docs": {
@@ -186869,7 +187430,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:28.797195"
+    "docs_refreshed_at": "2026-11-26T18:08:38.683705"
   },
   "CiscoDevNet/meraki": {
     "docs": {
@@ -189174,7 +189735,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:25.462178"
+    "docs_refreshed_at": "2026-11-26T18:07:47.232726"
   },
   "EyevinnOSC/osc": {
     "docs": {
@@ -190114,7 +190675,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:28.009618"
+    "docs_refreshed_at": "2026-11-26T18:07:49.642754"
   },
   "freefair/semaphore-ex": {
     "docs": {
@@ -191089,7 +191650,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:01.496952"
+    "docs_refreshed_at": "2026-11-26T18:08:16.604389"
   },
   "markddavidoff/unifi": {
     "docs": {
@@ -191444,7 +192005,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:17.584598"
+    "docs_refreshed_at": "2026-11-26T18:08:29.228323"
   },
   "redpanda-data/redpanda": {
     "docs": {
@@ -191607,7 +192168,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:29.221381"
+    "docs_refreshed_at": "2026-11-26T18:08:39.035658"
   },
   "truenas/truenas": {
     "docs": {
@@ -193084,7 +193645,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:40.587116"
+    "docs_refreshed_at": "2026-11-26T18:08:48.573357"
   },
   "blechschmidt/sysutils": {
     "docs": {
@@ -193403,7 +193964,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:44.942647"
+    "docs_refreshed_at": "2026-11-26T18:08:03.781065"
   },
   "devs-ibee/ibee": {
     "docs": {
@@ -193868,7 +194429,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:57.772156"
+    "docs_refreshed_at": "2026-11-26T18:08:13.573526"
   },
   "lettermint/lettermint": {
     "docs": {
@@ -193978,7 +194539,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:16.185001"
+    "docs_refreshed_at": "2026-11-26T18:08:28.091692"
   },
   "turfbuild/kubewait": {
     "docs": {
@@ -193997,7 +194558,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:41.006071"
+    "docs_refreshed_at": "2026-11-26T18:08:48.917477"
   },
   "armitageee/kafka": {
     "docs": {
@@ -194127,7 +194688,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:43.186494"
+    "docs_refreshed_at": "2026-11-26T18:08:02.061508"
   },
   "kestra-io/kestra": {
     "docs": {
@@ -194402,7 +194963,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:12.809831"
+    "docs_refreshed_at": "2026-11-26T18:08:25.358412"
   },
   "northpolesec/nps": {
     "docs": {
@@ -194563,7 +195124,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:22.233791"
+    "docs_refreshed_at": "2026-11-26T18:08:33.036715"
   },
   "ringdas/das": {
     "docs": {
@@ -195298,7 +195859,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:30.953821"
+    "docs_refreshed_at": "2026-11-26T18:08:40.420264"
   },
   "aliyun/alicloud": {
     "docs": {
@@ -205712,7 +206273,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:41.501178"
+    "docs_refreshed_at": "2026-11-26T18:08:00.654078"
   },
   "denisyfrolov/unifi": {
     "docs": {
@@ -206067,7 +206628,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:53.030160"
+    "docs_refreshed_at": "2026-11-26T18:08:10.052347"
   },
   "faradayio/faraday": {
     "docs": {
@@ -206213,7 +206774,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:59.299924"
+    "docs_refreshed_at": "2026-11-26T18:08:14.849596"
   },
   "infobloxopen/infoblox": {
     "docs": {
@@ -208125,7 +208686,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:10.698849"
+    "docs_refreshed_at": "2026-11-26T18:08:23.635676"
   },
   "platform9/pcd": {
     "docs": {
@@ -208715,7 +209276,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:26.072951"
+    "docs_refreshed_at": "2026-11-26T18:08:36.882873"
   },
   "rfdrew/homarr": {
     "docs": {
@@ -208865,7 +209426,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:29.639013"
+    "docs_refreshed_at": "2026-11-26T18:08:39.383604"
   },
   "dmcphearson/iru": {
     "docs": {
@@ -209055,7 +209616,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:55.164407"
+    "docs_refreshed_at": "2026-11-26T18:08:11.479577"
   },
   "implemaab/s4communication": {
     "docs": {
@@ -209143,7 +209704,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:06.326095"
+    "docs_refreshed_at": "2026-11-26T18:08:20.430004"
   },
   "usespotlightai/spotlight": {
     "docs": {
@@ -209180,11 +209741,6 @@
         {
           "title": "hook",
           "slug": "hook",
-          "subcategory": ""
-        },
-        {
-          "title": "inference_endpoint",
-          "slug": "inference_endpoint",
           "subcategory": ""
         },
         {
@@ -209262,11 +209818,6 @@
           "subcategory": ""
         },
         {
-          "title": "inference_endpoint",
-          "slug": "inference_endpoint",
-          "subcategory": ""
-        },
-        {
           "title": "integration",
           "slug": "integration",
           "subcategory": ""
@@ -209318,7 +209869,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:41.847853"
+    "docs_refreshed_at": "2026-11-26T18:08:49.610220"
   },
   "HuberyChen1/cdnpro": {
     "docs": {
@@ -209401,7 +209952,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:29.734330"
+    "docs_refreshed_at": "2026-11-26T18:07:51.039688"
   },
   "dodopayments/dodopayments": {
     "docs": {
@@ -209670,7 +210221,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:55.583222"
+    "docs_refreshed_at": "2026-11-26T18:08:11.822419"
   },
   "hashicorp-dev-advocates/pathfinder": {
     "docs": {
@@ -209733,7 +210284,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:03.750075"
+    "docs_refreshed_at": "2026-11-26T18:08:18.323814"
   },
   "k0rdent/k0rdent": {
     "docs": {
@@ -210082,7 +210633,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:11.539529"
+    "docs_refreshed_at": "2026-11-26T18:08:24.324178"
   },
   "ottramst/vaultwarden": {
     "docs": {
@@ -210287,7 +210838,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:24.362428"
+    "docs_refreshed_at": "2026-11-26T18:08:35.438087"
   },
   "pflege-de-labs/shopify": {
     "docs": {
@@ -210607,7 +211158,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:25.650432"
+    "docs_refreshed_at": "2026-11-26T18:08:36.535327"
   },
   "pushsecurity/pushsecurity": {
     "docs": {
@@ -210882,7 +211433,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:27.956350"
+    "docs_refreshed_at": "2026-11-26T18:08:38.000085"
   },
   "rfdrew/kopia": {
     "docs": {
@@ -210989,7 +211540,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:30.067806"
+    "docs_refreshed_at": "2026-11-26T18:08:39.724512"
   },
   "smoketurner/discord": {
     "docs": {
@@ -211635,7 +212186,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:36.203514"
+    "docs_refreshed_at": "2026-11-26T18:08:45.031413"
   },
   "varnish/varnish": {
     "docs": {
@@ -211708,7 +212259,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:42.271187"
+    "docs_refreshed_at": "2026-11-26T18:08:49.947586"
   },
   "workplace-as-code/msexchangeonline": {
     "docs": {
@@ -212588,7 +213139,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:45.755980"
+    "docs_refreshed_at": "2026-11-26T18:08:52.745729"
   },
   "workplace-as-code/msexchangeserver": {
     "docs": {
@@ -213288,7 +213839,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:46.175158"
+    "docs_refreshed_at": "2026-11-26T18:08:53.095643"
   },
   "workplace-as-code/msteams": {
     "docs": {
@@ -213658,7 +214209,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:46.599403"
+    "docs_refreshed_at": "2026-11-26T18:08:53.436486"
   },
   "pubg/arcane": {
     "docs": {
@@ -213723,7 +214274,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:26.492062"
+    "docs_refreshed_at": "2026-11-26T18:08:37.225159"
   },
   "smoketurner/apple": {
     "docs": {
@@ -214986,7 +215537,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:35.780155"
+    "docs_refreshed_at": "2026-11-26T18:08:44.688061"
   },
   "sntns/nemo": {
     "docs": {
@@ -215046,7 +215597,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:36.623278"
+    "docs_refreshed_at": "2026-11-26T18:08:45.381423"
   },
   "JerryBalmer1/docker": {
     "docs": {
@@ -215777,7 +216328,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:32.856090"
+    "docs_refreshed_at": "2026-11-26T18:07:53.613889"
   },
   "JerryBalmer1/gns3": {
     "docs": {
@@ -215899,7 +216450,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:33.277913"
+    "docs_refreshed_at": "2026-11-26T18:07:53.955620"
   },
   "Labbs/linux": {
     "docs": {
@@ -216082,7 +216633,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:33.704606"
+    "docs_refreshed_at": "2026-11-26T18:07:54.295339"
   },
   "cloudflare/cloudflare": {
     "docs": {
@@ -220077,7 +220628,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:47.507523"
+    "docs_refreshed_at": "2026-11-26T18:08:05.908815"
   },
   "dwhoban/op": {
     "docs": {
@@ -220252,7 +220803,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:56.427065"
+    "docs_refreshed_at": "2026-11-26T18:08:12.524285"
   },
   "hornc-greedy/netcup": {
     "docs": {
@@ -220679,7 +221230,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:05.906429"
+    "docs_refreshed_at": "2026-11-26T18:08:20.087243"
   },
   "mileweb/cdnpro": {
     "docs": {
@@ -220762,7 +221313,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:19.270917"
+    "docs_refreshed_at": "2026-11-26T18:08:30.620194"
   },
   "onetsolutions-net/onetsolutions": {
     "docs": {
@@ -221080,7 +221631,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:23.505347"
+    "docs_refreshed_at": "2026-11-26T18:08:34.410871"
   },
   "siimrebane/waldur": {
     "docs": {
@@ -221490,7 +222041,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:34.505059"
+    "docs_refreshed_at": "2026-11-26T18:08:43.302818"
   },
   "strettch-cloud/strettchcloud": {
     "docs": {
@@ -221553,7 +222104,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:37.470531"
+    "docs_refreshed_at": "2026-11-26T18:08:46.075657"
   },
   "vercel/vercel": {
     "docs": {
@@ -222151,7 +222702,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:42.710034"
+    "docs_refreshed_at": "2026-11-26T18:08:50.291658"
   },
   "PureStorage-OpenConnect/everpure-azure": {
     "docs": {
@@ -222330,7 +222881,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:36.742178"
+    "docs_refreshed_at": "2026-11-26T18:07:56.780132"
   },
   "bedis-elacheche/convoy": {
     "docs": {
@@ -222425,7 +222976,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:44.525678"
+    "docs_refreshed_at": "2026-11-26T18:08:03.438248"
   },
   "camunda-community-hub/camunda": {
     "docs": {
@@ -222590,7 +223141,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:46.205921"
+    "docs_refreshed_at": "2026-11-26T18:08:04.833080"
   },
   "dwhoban/pve": {
     "docs": {
@@ -223792,7 +224343,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:57:56.881770"
+    "docs_refreshed_at": "2026-11-26T18:08:12.874706"
   },
   "majkel-hyggio/awscognito": {
     "docs": {
@@ -236503,7 +237054,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:17.158841"
+    "docs_refreshed_at": "2026-11-26T18:08:28.887571"
   },
   "muratcanozdemir/sonarqube": {
     "docs": {
@@ -236922,7 +237473,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:20.119451"
+    "docs_refreshed_at": "2026-11-26T18:08:31.305277"
   },
   "novec-tech-io/harbour": {
     "docs": {
@@ -236965,7 +237516,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:22.653232"
+    "docs_refreshed_at": "2026-11-26T18:08:33.377349"
   },
   "ottramst/defectdojo": {
     "docs": {
@@ -237225,7 +237776,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:23.944969"
+    "docs_refreshed_at": "2026-11-26T18:08:35.094216"
   },
   "rfdrew/pbs": {
     "docs": {
@@ -237917,7 +238468,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:30.522221"
+    "docs_refreshed_at": "2026-11-26T18:08:40.070986"
   },
   "saikumarmadagoni/googlecustom": {
     "docs": {
@@ -247423,7 +247974,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:32.383170"
+    "docs_refreshed_at": "2026-11-26T18:08:41.559908"
   },
   "verge-io/vergeio": {
     "docs": {
@@ -247551,6 +248102,11 @@
           "subcategory": ""
         },
         {
+          "title": "vm_import",
+          "slug": "vm_import",
+          "subcategory": ""
+        },
+        {
           "title": "vm_recipes",
           "slug": "vm_recipes",
           "subcategory": ""
@@ -247558,6 +248114,11 @@
         {
           "title": "vms",
           "slug": "vms",
+          "subcategory": ""
+        },
+        {
+          "title": "vm_snapshots",
+          "slug": "vm_snapshots",
           "subcategory": ""
         }
       ],
@@ -247587,6 +248148,11 @@
         {
           "title": "Upgrade to v3.0",
           "slug": "version-3-upgrade",
+          "subcategory": ""
+        },
+        {
+          "title": "VM import and migration",
+          "slug": "vm-import",
           "subcategory": ""
         }
       ],
@@ -247786,6 +248352,11 @@
           "subcategory": ""
         },
         {
+          "title": "tenant_copy",
+          "slug": "tenant_copy",
+          "subcategory": ""
+        },
+        {
           "title": "tenant_external_ip",
           "slug": "tenant_external_ip",
           "subcategory": ""
@@ -247831,8 +248402,23 @@
           "subcategory": ""
         },
         {
+          "title": "vm_clone",
+          "slug": "vm_clone",
+          "subcategory": ""
+        },
+        {
           "title": "vm_drive",
           "slug": "vm_drive",
+          "subcategory": ""
+        },
+        {
+          "title": "vm_export",
+          "slug": "vm_export",
+          "subcategory": ""
+        },
+        {
+          "title": "vm_import",
+          "slug": "vm_import",
           "subcategory": ""
         },
         {
@@ -247857,6 +248443,2655 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-11-19T16:58:43.132853"
+    "docs_refreshed_at": "2026-11-26T18:08:50.646071"
+  },
+  "Axual/axual": {
+    "docs": {
+      "data-sources": [
+        {
+          "title": "application",
+          "slug": "application",
+          "subcategory": ""
+        },
+        {
+          "title": "application_access_grant",
+          "slug": "application_access_grant",
+          "subcategory": ""
+        },
+        {
+          "title": "application_access_grants",
+          "slug": "application_access_grants",
+          "subcategory": ""
+        },
+        {
+          "title": "cluster",
+          "slug": "cluster",
+          "subcategory": ""
+        },
+        {
+          "title": "connect_cluster",
+          "slug": "connect_cluster",
+          "subcategory": ""
+        },
+        {
+          "title": "environment",
+          "slug": "environment",
+          "subcategory": ""
+        },
+        {
+          "title": "group",
+          "slug": "group",
+          "subcategory": ""
+        },
+        {
+          "title": "instance",
+          "slug": "instance",
+          "subcategory": ""
+        },
+        {
+          "title": "schema_version",
+          "slug": "schema_version",
+          "subcategory": ""
+        },
+        {
+          "title": "topic",
+          "slug": "topic",
+          "subcategory": ""
+        },
+        {
+          "title": "user",
+          "slug": "user",
+          "subcategory": ""
+        }
+      ],
+      "guides": [
+        {
+          "title": "Connector Application Support",
+          "slug": "connector-application",
+          "subcategory": ""
+        },
+        {
+          "title": "Using Data Sources",
+          "slug": "data-sources",
+          "subcategory": ""
+        },
+        {
+          "title": "Exporting existing resources with terraform query",
+          "slug": "export-with-terraform-query",
+          "subcategory": ""
+        },
+        {
+          "title": "IAM-managed groups",
+          "slug": "iam-managed-groups",
+          "subcategory": ""
+        },
+        {
+          "title": "Importing user and group",
+          "slug": "importing-user-and-groups",
+          "subcategory": ""
+        },
+        {
+          "title": "Custom JSON Schema",
+          "slug": "json-schema",
+          "subcategory": ""
+        },
+        {
+          "title": "Managing application access to topics",
+          "slug": "manage-application-access-to-topics",
+          "subcategory": ""
+        },
+        {
+          "title": "Declarative Multi-Repo Gitops Setup",
+          "slug": "multi-repo",
+          "subcategory": ""
+        },
+        {
+          "title": "Schema Evolution Guide",
+          "slug": "schema-evolution",
+          "subcategory": ""
+        },
+        {
+          "title": "Service account authentication",
+          "slug": "service-account-authentication",
+          "subcategory": ""
+        },
+        {
+          "title": "Quick start: export your resources with terraform query",
+          "slug": "terraform-query-quick-start",
+          "subcategory": ""
+        }
+      ],
+      "list-resources": [
+        {
+          "title": "application",
+          "slug": "application",
+          "subcategory": ""
+        },
+        {
+          "title": "application_access_grant",
+          "slug": "application_access_grant",
+          "subcategory": ""
+        },
+        {
+          "title": "application_access_grant_approval",
+          "slug": "application_access_grant_approval",
+          "subcategory": ""
+        },
+        {
+          "title": "application_access_grant_decision",
+          "slug": "application_access_grant_decision",
+          "subcategory": ""
+        },
+        {
+          "title": "application_access_grant_rejection",
+          "slug": "application_access_grant_rejection",
+          "subcategory": ""
+        },
+        {
+          "title": "application_credential",
+          "slug": "application_credential",
+          "subcategory": ""
+        },
+        {
+          "title": "application_deployment",
+          "slug": "application_deployment",
+          "subcategory": ""
+        },
+        {
+          "title": "application_deployment_state",
+          "slug": "application_deployment_state",
+          "subcategory": ""
+        },
+        {
+          "title": "application_principal",
+          "slug": "application_principal",
+          "subcategory": ""
+        },
+        {
+          "title": "cluster",
+          "slug": "cluster",
+          "subcategory": ""
+        },
+        {
+          "title": "environment",
+          "slug": "environment",
+          "subcategory": ""
+        },
+        {
+          "title": "group",
+          "slug": "group",
+          "subcategory": ""
+        },
+        {
+          "title": "instance",
+          "slug": "instance",
+          "subcategory": ""
+        },
+        {
+          "title": "schema_version",
+          "slug": "schema_version",
+          "subcategory": ""
+        },
+        {
+          "title": "topic",
+          "slug": "topic",
+          "subcategory": ""
+        },
+        {
+          "title": "topic_browse_permissions",
+          "slug": "topic_browse_permissions",
+          "subcategory": ""
+        },
+        {
+          "title": "topic_config",
+          "slug": "topic_config",
+          "subcategory": ""
+        },
+        {
+          "title": "user",
+          "slug": "user",
+          "subcategory": ""
+        }
+      ],
+      "overview": [
+        {
+          "title": "overview",
+          "slug": "index",
+          "subcategory": ""
+        }
+      ],
+      "resources": [
+        {
+          "title": "application",
+          "slug": "application",
+          "subcategory": ""
+        },
+        {
+          "title": "application_access_grant",
+          "slug": "application_access_grant",
+          "subcategory": ""
+        },
+        {
+          "title": "application_access_grant_approval",
+          "slug": "application_access_grant_approval",
+          "subcategory": ""
+        },
+        {
+          "title": "application_access_grant_decision",
+          "slug": "application_access_grant_decision",
+          "subcategory": ""
+        },
+        {
+          "title": "application_access_grant_rejection",
+          "slug": "application_access_grant_rejection",
+          "subcategory": ""
+        },
+        {
+          "title": "application_credential",
+          "slug": "application_credential",
+          "subcategory": ""
+        },
+        {
+          "title": "application_deployment",
+          "slug": "application_deployment",
+          "subcategory": ""
+        },
+        {
+          "title": "application_deployment_state",
+          "slug": "application_deployment_state",
+          "subcategory": ""
+        },
+        {
+          "title": "application_principal",
+          "slug": "application_principal",
+          "subcategory": ""
+        },
+        {
+          "title": "cluster",
+          "slug": "cluster",
+          "subcategory": ""
+        },
+        {
+          "title": "environment",
+          "slug": "environment",
+          "subcategory": ""
+        },
+        {
+          "title": "flink_cluster",
+          "slug": "flink_cluster",
+          "subcategory": ""
+        },
+        {
+          "title": "group",
+          "slug": "group",
+          "subcategory": ""
+        },
+        {
+          "title": "instance",
+          "slug": "instance",
+          "subcategory": ""
+        },
+        {
+          "title": "instance_cluster",
+          "slug": "instance_cluster",
+          "subcategory": ""
+        },
+        {
+          "title": "schema_version",
+          "slug": "schema_version",
+          "subcategory": ""
+        },
+        {
+          "title": "topic",
+          "slug": "topic",
+          "subcategory": ""
+        },
+        {
+          "title": "topic_browse_permissions",
+          "slug": "topic_browse_permissions",
+          "subcategory": ""
+        },
+        {
+          "title": "topic_config",
+          "slug": "topic_config",
+          "subcategory": ""
+        },
+        {
+          "title": "user",
+          "slug": "user",
+          "subcategory": ""
+        }
+      ]
+    },
+    "docs_refreshed_at": "2026-11-26T18:07:45.439407"
+  },
+  "DrFaust92/confluent-schema-registry": {
+    "docs": {
+      "data-sources": [
+        {
+          "title": "schema",
+          "slug": "schema",
+          "subcategory": ""
+        }
+      ],
+      "list-resources": [
+        {
+          "title": "schema",
+          "slug": "schema",
+          "subcategory": ""
+        }
+      ],
+      "overview": [
+        {
+          "title": "overview",
+          "slug": "index",
+          "subcategory": ""
+        }
+      ],
+      "resources": [
+        {
+          "title": "schema",
+          "slug": "schema",
+          "subcategory": ""
+        }
+      ]
+    },
+    "docs_refreshed_at": "2026-11-26T18:07:48.951489"
+  },
+  "baffinbay/threat-protection": {
+    "docs": {
+      "actions": [
+        {
+          "title": "http_proxy_content_cache_purge",
+          "slug": "http_proxy_content_cache_purge",
+          "subcategory": ""
+        }
+      ],
+      "data-sources": [
+        {
+          "title": "ca_certificate",
+          "slug": "ca_certificate",
+          "subcategory": ""
+        },
+        {
+          "title": "ca_certificates",
+          "slug": "ca_certificates",
+          "subcategory": ""
+        },
+        {
+          "title": "certificate",
+          "slug": "certificate",
+          "subcategory": ""
+        },
+        {
+          "title": "certificates",
+          "slug": "certificates",
+          "subcategory": ""
+        },
+        {
+          "title": "custom_page",
+          "slug": "custom_page",
+          "subcategory": ""
+        },
+        {
+          "title": "custom_pages",
+          "slug": "custom_pages",
+          "subcategory": ""
+        },
+        {
+          "title": "http_proxy",
+          "slug": "http_proxy",
+          "subcategory": ""
+        },
+        {
+          "title": "ip_list",
+          "slug": "ip_list",
+          "subcategory": ""
+        },
+        {
+          "title": "ip_lists",
+          "slug": "ip_lists",
+          "subcategory": ""
+        },
+        {
+          "title": "ip_source",
+          "slug": "ip_source",
+          "subcategory": ""
+        },
+        {
+          "title": "ip_sources",
+          "slug": "ip_sources",
+          "subcategory": ""
+        },
+        {
+          "title": "known_service",
+          "slug": "known_service",
+          "subcategory": ""
+        },
+        {
+          "title": "l4_proxy",
+          "slug": "l4_proxy",
+          "subcategory": ""
+        },
+        {
+          "title": "ping",
+          "slug": "ping",
+          "subcategory": ""
+        },
+        {
+          "title": "routed_dsr",
+          "slug": "routed_dsr",
+          "subcategory": ""
+        }
+      ],
+      "overview": [
+        {
+          "title": "overview",
+          "slug": "index",
+          "subcategory": ""
+        }
+      ],
+      "resources": [
+        {
+          "title": "ca_certificate",
+          "slug": "ca_certificate",
+          "subcategory": ""
+        },
+        {
+          "title": "certificate",
+          "slug": "certificate",
+          "subcategory": ""
+        },
+        {
+          "title": "custom_page",
+          "slug": "custom_page",
+          "subcategory": ""
+        },
+        {
+          "title": "http_proxy",
+          "slug": "http_proxy",
+          "subcategory": ""
+        },
+        {
+          "title": "ip_list",
+          "slug": "ip_list",
+          "subcategory": ""
+        },
+        {
+          "title": "l4_proxy",
+          "slug": "l4_proxy",
+          "subcategory": ""
+        },
+        {
+          "title": "routed_dsr",
+          "slug": "routed_dsr",
+          "subcategory": ""
+        }
+      ]
+    },
+    "docs_refreshed_at": "2026-11-26T18:08:03.096595"
+  },
+  "oauth42/oauth42": {
+    "docs": {
+      "actions": [
+        {
+          "title": "billing_card_collection_cancel",
+          "slug": "billing_card_collection_cancel",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_card_collection_create",
+          "slug": "billing_card_collection_create",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_card_collection_reconcile",
+          "slug": "billing_card_collection_reconcile",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_card_collection_resume",
+          "slug": "billing_card_collection_resume",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_customer_provision_reconcile",
+          "slug": "billing_customer_provision_reconcile",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_payment_method_attach",
+          "slug": "billing_payment_method_attach",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_payment_method_default",
+          "slug": "billing_payment_method_default",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_payment_method_detach",
+          "slug": "billing_payment_method_detach",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_payment_operation_cancel",
+          "slug": "billing_payment_operation_cancel",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_payment_operation_resume",
+          "slug": "billing_payment_operation_resume",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_subscription_cancel",
+          "slug": "billing_subscription_cancel",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_subscription_create",
+          "slug": "billing_subscription_create",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_subscription_reconcile",
+          "slug": "billing_subscription_reconcile",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_subscription_resume",
+          "slug": "billing_subscription_resume",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_subscription_schedule_cancel",
+          "slug": "billing_subscription_schedule_cancel",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_subscription_schedule_resume",
+          "slug": "billing_subscription_schedule_resume",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_subscription_update",
+          "slug": "billing_subscription_update",
+          "subcategory": ""
+        },
+        {
+          "title": "group_membership_revoke",
+          "slug": "group_membership_revoke",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_member_remove",
+          "slug": "organization_member_remove",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_scim_filter_preview_record",
+          "slug": "organization_scim_filter_preview_record",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_scim_rotate",
+          "slug": "organization_scim_rotate",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_user_create",
+          "slug": "organization_user_create",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_backup_codes_regenerate",
+          "slug": "personal_backup_codes_regenerate",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_consent_revoke",
+          "slug": "personal_consent_revoke",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_device_authorization_revoke",
+          "slug": "personal_device_authorization_revoke",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_factor_disable",
+          "slug": "personal_factor_disable",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_passkey_remove",
+          "slug": "personal_passkey_remove",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_session_revoke",
+          "slug": "personal_session_revoke",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_sessions_revoke_all",
+          "slug": "personal_sessions_revoke_all",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_application_delete",
+          "slug": "platform_application_delete",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_application_rotate",
+          "slug": "platform_application_rotate",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_company_deactivate",
+          "slug": "platform_company_deactivate",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_company_delete_permanently",
+          "slug": "platform_company_delete_permanently",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_customer_provision_reconcile",
+          "slug": "platform_customer_provision_reconcile",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_financial_operation_cancel",
+          "slug": "platform_financial_operation_cancel",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_financial_operation_resume",
+          "slug": "platform_financial_operation_resume",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_group_delete",
+          "slug": "platform_group_delete",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_group_membership_revoke",
+          "slug": "platform_group_membership_revoke",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_invoice_billing_reschedule",
+          "slug": "platform_invoice_billing_reschedule",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_invoice_create",
+          "slug": "platform_invoice_create",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_invoice_paid",
+          "slug": "platform_invoice_paid",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_invoice_send",
+          "slug": "platform_invoice_send",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_invoice_update",
+          "slug": "platform_invoice_update",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_invoice_void",
+          "slug": "platform_invoice_void",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_protected_group_delete",
+          "slug": "platform_protected_group_delete",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_service_account_delete",
+          "slug": "platform_service_account_delete",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_service_account_rotate",
+          "slug": "platform_service_account_rotate",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_assign",
+          "slug": "platform_subscription_assign",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_cancel",
+          "slug": "platform_subscription_cancel",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_pricing_override",
+          "slug": "platform_subscription_pricing_override",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_pricing_remove",
+          "slug": "platform_subscription_pricing_remove",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_reconcile",
+          "slug": "platform_subscription_reconcile",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_resume",
+          "slug": "platform_subscription_resume",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_schedule_cancel",
+          "slug": "platform_subscription_schedule_cancel",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_schedule_resume",
+          "slug": "platform_subscription_schedule_resume",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user_activate",
+          "slug": "platform_user_activate",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user_deactivate",
+          "slug": "platform_user_deactivate",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user_delete_permanently",
+          "slug": "platform_user_delete_permanently",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user_invitation_resend",
+          "slug": "platform_user_invitation_resend",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user_passkey_remove",
+          "slug": "platform_user_passkey_remove",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user_password_recovery_send",
+          "slug": "platform_user_password_recovery_send",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user_sessions_revoke_all",
+          "slug": "platform_user_sessions_revoke_all",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_outbound_sync",
+          "slug": "scim_outbound_sync",
+          "subcategory": ""
+        },
+        {
+          "title": "supabase_import_cancel_mail",
+          "slug": "supabase_import_cancel_mail",
+          "subcategory": ""
+        },
+        {
+          "title": "supabase_import_deliver",
+          "slug": "supabase_import_deliver",
+          "subcategory": ""
+        },
+        {
+          "title": "supabase_import_execute",
+          "slug": "supabase_import_execute",
+          "subcategory": ""
+        },
+        {
+          "title": "user_consent_revoke",
+          "slug": "user_consent_revoke",
+          "subcategory": ""
+        },
+        {
+          "title": "user_mfa_reset",
+          "slug": "user_mfa_reset",
+          "subcategory": ""
+        },
+        {
+          "title": "user_session_revoke",
+          "slug": "user_session_revoke",
+          "subcategory": ""
+        }
+      ],
+      "data-sources": [
+        {
+          "title": "actor_activity",
+          "slug": "actor_activity",
+          "subcategory": ""
+        },
+        {
+          "title": "administrator_status",
+          "slug": "administrator_status",
+          "subcategory": ""
+        },
+        {
+          "title": "application",
+          "slug": "application",
+          "subcategory": ""
+        },
+        {
+          "title": "application_branding",
+          "slug": "application_branding",
+          "subcategory": ""
+        },
+        {
+          "title": "application_groups",
+          "slug": "application_groups",
+          "subcategory": ""
+        },
+        {
+          "title": "application_platform_providers",
+          "slug": "application_platform_providers",
+          "subcategory": ""
+        },
+        {
+          "title": "applications",
+          "slug": "applications",
+          "subcategory": ""
+        },
+        {
+          "title": "application_social_provider",
+          "slug": "application_social_provider",
+          "subcategory": ""
+        },
+        {
+          "title": "application_social_providers",
+          "slug": "application_social_providers",
+          "subcategory": ""
+        },
+        {
+          "title": "application_users",
+          "slug": "application_users",
+          "subcategory": ""
+        },
+        {
+          "title": "available_platform_social_providers",
+          "slug": "available_platform_social_providers",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_card_collection",
+          "slug": "billing_card_collection",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_card_collection_configuration",
+          "slug": "billing_card_collection_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_customer_provision",
+          "slug": "billing_customer_provision",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_downgrade_preview",
+          "slug": "billing_downgrade_preview",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_invoice",
+          "slug": "billing_invoice",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_invoice_configuration",
+          "slug": "billing_invoice_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_invoices",
+          "slug": "billing_invoices",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_payment_method_configuration",
+          "slug": "billing_payment_method_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_payment_methods",
+          "slug": "billing_payment_methods",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_payment_operation",
+          "slug": "billing_payment_operation",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_payment_requirement",
+          "slug": "billing_payment_requirement",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_subscription",
+          "slug": "billing_subscription",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_subscription_configuration",
+          "slug": "billing_subscription_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_subscription_operation",
+          "slug": "billing_subscription_operation",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_subscription_reconciliation",
+          "slug": "billing_subscription_reconciliation",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_subscription_schedule",
+          "slug": "billing_subscription_schedule",
+          "subcategory": ""
+        },
+        {
+          "title": "billing_usage",
+          "slug": "billing_usage",
+          "subcategory": ""
+        },
+        {
+          "title": "group",
+          "slug": "group",
+          "subcategory": ""
+        },
+        {
+          "title": "group_members",
+          "slug": "group_members",
+          "subcategory": ""
+        },
+        {
+          "title": "group_membership",
+          "slug": "group_membership",
+          "subcategory": ""
+        },
+        {
+          "title": "groups",
+          "slug": "groups",
+          "subcategory": ""
+        },
+        {
+          "title": "management_context",
+          "slug": "management_context",
+          "subcategory": ""
+        },
+        {
+          "title": "oauth_client",
+          "slug": "oauth_client",
+          "subcategory": ""
+        },
+        {
+          "title": "oauth_clients",
+          "slug": "oauth_clients",
+          "subcategory": ""
+        },
+        {
+          "title": "organization",
+          "slug": "organization",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_group_write_grants",
+          "slug": "organization_group_write_grants",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_invitation",
+          "slug": "organization_invitation",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_invitations",
+          "slug": "organization_invitations",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_invitation_target",
+          "slug": "organization_invitation_target",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_management",
+          "slug": "organization_management",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_member_management",
+          "slug": "organization_member_management",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_members",
+          "slug": "organization_members",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_read_grants",
+          "slug": "organization_read_grants",
+          "subcategory": ""
+        },
+        {
+          "title": "organizations",
+          "slug": "organizations",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_scim_activity",
+          "slug": "organization_scim_activity",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_scim_settings",
+          "slug": "organization_scim_settings",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_security_configuration",
+          "slug": "organization_security_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_user_provisioning_review",
+          "slug": "organization_user_provisioning_review",
+          "subcategory": ""
+        },
+        {
+          "title": "permission_automation",
+          "slug": "permission_automation",
+          "subcategory": ""
+        },
+        {
+          "title": "permission_automations",
+          "slug": "permission_automations",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_consents",
+          "slug": "personal_consents",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_device_authorizations",
+          "slug": "personal_device_authorizations",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_email_mfa",
+          "slug": "personal_email_mfa",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_mfa",
+          "slug": "personal_mfa",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_passkeys",
+          "slug": "personal_passkeys",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_phone_mfa",
+          "slug": "personal_phone_mfa",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_session",
+          "slug": "personal_session",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_session_revocation_review",
+          "slug": "personal_session_revocation_review",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_sessions",
+          "slug": "personal_sessions",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_application",
+          "slug": "platform_application",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_application_group",
+          "slug": "platform_application_group",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_application_groups",
+          "slug": "platform_application_groups",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_application_management",
+          "slug": "platform_application_management",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_applications",
+          "slug": "platform_applications",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_applications_export",
+          "slug": "platform_applications_export",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_audit",
+          "slug": "platform_audit",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_audit_export",
+          "slug": "platform_audit_export",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_billing_aging",
+          "slug": "platform_billing_aging",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_billing_invoice_export",
+          "slug": "platform_billing_invoice_export",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_billing_invoices",
+          "slug": "platform_billing_invoices",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_billing_revenue_export",
+          "slug": "platform_billing_revenue_export",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_billing_stats",
+          "slug": "platform_billing_stats",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_companies",
+          "slug": "platform_companies",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_company",
+          "slug": "platform_company",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_company_billing",
+          "slug": "platform_company_billing",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_company_creation_context",
+          "slug": "platform_company_creation_context",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_company_invoice_configuration",
+          "slug": "platform_company_invoice_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_company_management",
+          "slug": "platform_company_management",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_context",
+          "slug": "platform_context",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_customer_provision",
+          "slug": "platform_customer_provision",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_features",
+          "slug": "platform_features",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_financial_operation",
+          "slug": "platform_financial_operation",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_grants",
+          "slug": "platform_grants",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_group",
+          "slug": "platform_group",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_group_deletion_target",
+          "slug": "platform_group_deletion_target",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_group_membership",
+          "slug": "platform_group_membership",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_groups",
+          "slug": "platform_groups",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_invoice_billing_review",
+          "slug": "platform_invoice_billing_review",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_invoice_creation_configuration",
+          "slug": "platform_invoice_creation_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_invoice_financial_configuration",
+          "slug": "platform_invoice_financial_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_pricing_override_preview",
+          "slug": "platform_pricing_override_preview",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_protected_group_configuration",
+          "slug": "platform_protected_group_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_service_accounts",
+          "slug": "platform_service_accounts",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_sessions",
+          "slug": "platform_sessions",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_sessions_export",
+          "slug": "platform_sessions_export",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_social_provider",
+          "slug": "platform_social_provider",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_social_providers",
+          "slug": "platform_social_providers",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_statistics",
+          "slug": "platform_statistics",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_configuration",
+          "slug": "platform_subscription_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_operation",
+          "slug": "platform_subscription_operation",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_reconciliation",
+          "slug": "platform_subscription_reconciliation",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_schedule",
+          "slug": "platform_subscription_schedule",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_tier",
+          "slug": "platform_subscription_tier",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_tiers",
+          "slug": "platform_subscription_tiers",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user",
+          "slug": "platform_user",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user_groups",
+          "slug": "platform_user_groups",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user_management",
+          "slug": "platform_user_management",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user_passkeys",
+          "slug": "platform_user_passkeys",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_users",
+          "slug": "platform_users",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user_security_target",
+          "slug": "platform_user_security_target",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_users_export",
+          "slug": "platform_users_export",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_waitlist",
+          "slug": "platform_waitlist",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_waitlist_export",
+          "slug": "platform_waitlist_export",
+          "subcategory": ""
+        },
+        {
+          "title": "portal_tenant",
+          "slug": "portal_tenant",
+          "subcategory": ""
+        },
+        {
+          "title": "portal_tenant_creation_context",
+          "slug": "portal_tenant_creation_context",
+          "subcategory": ""
+        },
+        {
+          "title": "portal_tenants",
+          "slug": "portal_tenants",
+          "subcategory": ""
+        },
+        {
+          "title": "public_metadata",
+          "slug": "public_metadata",
+          "subcategory": ""
+        },
+        {
+          "title": "saml_configuration",
+          "slug": "saml_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "saml_metadata",
+          "slug": "saml_metadata",
+          "subcategory": ""
+        },
+        {
+          "title": "saml_validation",
+          "slug": "saml_validation",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_context",
+          "slug": "scim_context",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_group",
+          "slug": "scim_group",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_groups",
+          "slug": "scim_groups",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_outbound_job",
+          "slug": "scim_outbound_job",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_outbound_logs",
+          "slug": "scim_outbound_logs",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_outbound_provider",
+          "slug": "scim_outbound_provider",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_outbound_providers",
+          "slug": "scim_outbound_providers",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_outbound_validation",
+          "slug": "scim_outbound_validation",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_user",
+          "slug": "scim_user",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_users",
+          "slug": "scim_users",
+          "subcategory": ""
+        },
+        {
+          "title": "security_policy",
+          "slug": "security_policy",
+          "subcategory": ""
+        },
+        {
+          "title": "service_account",
+          "slug": "service_account",
+          "subcategory": ""
+        },
+        {
+          "title": "service_accounts",
+          "slug": "service_accounts",
+          "subcategory": ""
+        },
+        {
+          "title": "supabase_import_connect",
+          "slug": "supabase_import_connect",
+          "subcategory": ""
+        },
+        {
+          "title": "supabase_import_operation",
+          "slug": "supabase_import_operation",
+          "subcategory": ""
+        },
+        {
+          "title": "supabase_import_preview",
+          "slug": "supabase_import_preview",
+          "subcategory": ""
+        },
+        {
+          "title": "supabase_import_source",
+          "slug": "supabase_import_source",
+          "subcategory": ""
+        },
+        {
+          "title": "tenant_members",
+          "slug": "tenant_members",
+          "subcategory": ""
+        },
+        {
+          "title": "tenant_statistics",
+          "slug": "tenant_statistics",
+          "subcategory": ""
+        },
+        {
+          "title": "user",
+          "slug": "user",
+          "subcategory": ""
+        },
+        {
+          "title": "user_consents",
+          "slug": "user_consents",
+          "subcategory": ""
+        },
+        {
+          "title": "user_groups",
+          "slug": "user_groups",
+          "subcategory": ""
+        },
+        {
+          "title": "user_mfa",
+          "slug": "user_mfa",
+          "subcategory": ""
+        },
+        {
+          "title": "user_passkeys",
+          "slug": "user_passkeys",
+          "subcategory": ""
+        },
+        {
+          "title": "users",
+          "slug": "users",
+          "subcategory": ""
+        },
+        {
+          "title": "user_session_revocation_review",
+          "slug": "user_session_revocation_review",
+          "subcategory": ""
+        },
+        {
+          "title": "user_sessions",
+          "slug": "user_sessions",
+          "subcategory": ""
+        }
+      ],
+      "overview": [
+        {
+          "title": "overview",
+          "slug": "index",
+          "subcategory": ""
+        }
+      ],
+      "resources": [
+        {
+          "title": "application",
+          "slug": "application",
+          "subcategory": ""
+        },
+        {
+          "title": "application_branding",
+          "slug": "application_branding",
+          "subcategory": ""
+        },
+        {
+          "title": "application_group",
+          "slug": "application_group",
+          "subcategory": ""
+        },
+        {
+          "title": "application_platform_provider",
+          "slug": "application_platform_provider",
+          "subcategory": ""
+        },
+        {
+          "title": "application_social_provider",
+          "slug": "application_social_provider",
+          "subcategory": ""
+        },
+        {
+          "title": "application_user",
+          "slug": "application_user",
+          "subcategory": ""
+        },
+        {
+          "title": "group",
+          "slug": "group",
+          "subcategory": ""
+        },
+        {
+          "title": "group_membership",
+          "slug": "group_membership",
+          "subcategory": ""
+        },
+        {
+          "title": "oauth_client",
+          "slug": "oauth_client",
+          "subcategory": ""
+        },
+        {
+          "title": "organization",
+          "slug": "organization",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_group_write_grant",
+          "slug": "organization_group_write_grant",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_invitation",
+          "slug": "organization_invitation",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_read_grant",
+          "slug": "organization_read_grant",
+          "subcategory": ""
+        },
+        {
+          "title": "organization_security_configuration",
+          "slug": "organization_security_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "permission_automation",
+          "slug": "permission_automation",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_passkey_name",
+          "slug": "personal_passkey_name",
+          "subcategory": ""
+        },
+        {
+          "title": "personal_session_trust",
+          "slug": "personal_session_trust",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_administrator_user",
+          "slug": "platform_administrator_user",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_application_configuration",
+          "slug": "platform_application_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_application_group",
+          "slug": "platform_application_group",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_company",
+          "slug": "platform_company",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_company_configuration",
+          "slug": "platform_company_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_features",
+          "slug": "platform_features",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_grant",
+          "slug": "platform_grant",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_group_membership",
+          "slug": "platform_group_membership",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_invoice_billing",
+          "slug": "platform_invoice_billing",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_protected_group_metadata",
+          "slug": "platform_protected_group_metadata",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_social_provider",
+          "slug": "platform_social_provider",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_subscription_tier",
+          "slug": "platform_subscription_tier",
+          "subcategory": ""
+        },
+        {
+          "title": "platform_user_configuration",
+          "slug": "platform_user_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "portal_tenant",
+          "slug": "portal_tenant",
+          "subcategory": ""
+        },
+        {
+          "title": "saml_configuration",
+          "slug": "saml_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_group",
+          "slug": "scim_group",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_outbound_provider",
+          "slug": "scim_outbound_provider",
+          "subcategory": ""
+        },
+        {
+          "title": "scim_user",
+          "slug": "scim_user",
+          "subcategory": ""
+        },
+        {
+          "title": "security_policy",
+          "slug": "security_policy",
+          "subcategory": ""
+        },
+        {
+          "title": "service_account",
+          "slug": "service_account",
+          "subcategory": ""
+        },
+        {
+          "title": "service_account_application",
+          "slug": "service_account_application",
+          "subcategory": ""
+        },
+        {
+          "title": "supabase_import_source",
+          "slug": "supabase_import_source",
+          "subcategory": ""
+        },
+        {
+          "title": "user",
+          "slug": "user",
+          "subcategory": ""
+        },
+        {
+          "title": "user_invitation",
+          "slug": "user_invitation",
+          "subcategory": ""
+        }
+      ]
+    },
+    "docs_refreshed_at": "2026-11-26T18:08:33.729057"
+  },
+  "openwrt-iac/uapi": {
+    "docs": {
+      "actions": [
+        {
+          "title": "service_recover",
+          "slug": "service_recover",
+          "subcategory": ""
+        }
+      ],
+      "data-sources": [
+        {
+          "title": "authorized_key",
+          "slug": "authorized_key",
+          "subcategory": ""
+        },
+        {
+          "title": "cron_job",
+          "slug": "cron_job",
+          "subcategory": ""
+        },
+        {
+          "title": "dhcp_dnsmasq",
+          "slug": "dhcp_dnsmasq",
+          "subcategory": ""
+        },
+        {
+          "title": "dhcp_host",
+          "slug": "dhcp_host",
+          "subcategory": ""
+        },
+        {
+          "title": "dhcp_leases",
+          "slug": "dhcp_leases",
+          "subcategory": ""
+        },
+        {
+          "title": "dhcp_leases6",
+          "slug": "dhcp_leases6",
+          "subcategory": ""
+        },
+        {
+          "title": "dhcp_odhcpd",
+          "slug": "dhcp_odhcpd",
+          "subcategory": ""
+        },
+        {
+          "title": "dhcp_server",
+          "slug": "dhcp_server",
+          "subcategory": ""
+        },
+        {
+          "title": "diagnostics",
+          "slug": "diagnostics",
+          "subcategory": ""
+        },
+        {
+          "title": "dropbear_instance",
+          "slug": "dropbear_instance",
+          "subcategory": ""
+        },
+        {
+          "title": "firewall_defaults",
+          "slug": "firewall_defaults",
+          "subcategory": ""
+        },
+        {
+          "title": "firewall_forwarding",
+          "slug": "firewall_forwarding",
+          "subcategory": ""
+        },
+        {
+          "title": "firewall_nat",
+          "slug": "firewall_nat",
+          "subcategory": ""
+        },
+        {
+          "title": "firewall_redirect",
+          "slug": "firewall_redirect",
+          "subcategory": ""
+        },
+        {
+          "title": "firewall_rule",
+          "slug": "firewall_rule",
+          "subcategory": ""
+        },
+        {
+          "title": "firewall_zone",
+          "slug": "firewall_zone",
+          "subcategory": ""
+        },
+        {
+          "title": "healthz",
+          "slug": "healthz",
+          "subcategory": ""
+        },
+        {
+          "title": "lldpd_config",
+          "slug": "lldpd_config",
+          "subcategory": ""
+        },
+        {
+          "title": "mwan3_globals",
+          "slug": "mwan3_globals",
+          "subcategory": ""
+        },
+        {
+          "title": "mwan3_interface",
+          "slug": "mwan3_interface",
+          "subcategory": ""
+        },
+        {
+          "title": "mwan3_member",
+          "slug": "mwan3_member",
+          "subcategory": ""
+        },
+        {
+          "title": "mwan3_policy",
+          "slug": "mwan3_policy",
+          "subcategory": ""
+        },
+        {
+          "title": "mwan3_rule",
+          "slug": "mwan3_rule",
+          "subcategory": ""
+        },
+        {
+          "title": "network_bridge_vlan",
+          "slug": "network_bridge_vlan",
+          "subcategory": ""
+        },
+        {
+          "title": "network_device",
+          "slug": "network_device",
+          "subcategory": ""
+        },
+        {
+          "title": "network_interface",
+          "slug": "network_interface",
+          "subcategory": ""
+        },
+        {
+          "title": "network_route",
+          "slug": "network_route",
+          "subcategory": ""
+        },
+        {
+          "title": "network_rule",
+          "slug": "network_rule",
+          "subcategory": ""
+        },
+        {
+          "title": "network_wireguard_peer",
+          "slug": "network_wireguard_peer",
+          "subcategory": ""
+        },
+        {
+          "title": "package",
+          "slug": "package",
+          "subcategory": ""
+        },
+        {
+          "title": "package_feed",
+          "slug": "package_feed",
+          "subcategory": ""
+        },
+        {
+          "title": "prometheus_node_exporter_lua_config",
+          "slug": "prometheus_node_exporter_lua_config",
+          "subcategory": ""
+        },
+        {
+          "title": "snmpd_access",
+          "slug": "snmpd_access",
+          "subcategory": ""
+        },
+        {
+          "title": "snmpd_agent",
+          "slug": "snmpd_agent",
+          "subcategory": ""
+        },
+        {
+          "title": "snmpd_com2sec",
+          "slug": "snmpd_com2sec",
+          "subcategory": ""
+        },
+        {
+          "title": "snmpd_group",
+          "slug": "snmpd_group",
+          "subcategory": ""
+        },
+        {
+          "title": "snmpd_system",
+          "slug": "snmpd_system",
+          "subcategory": ""
+        },
+        {
+          "title": "sqm_queue",
+          "slug": "sqm_queue",
+          "subcategory": ""
+        },
+        {
+          "title": "system",
+          "slug": "system",
+          "subcategory": ""
+        },
+        {
+          "title": "system_timeserver",
+          "slug": "system_timeserver",
+          "subcategory": ""
+        },
+        {
+          "title": "uhttpd_cert",
+          "slug": "uhttpd_cert",
+          "subcategory": ""
+        },
+        {
+          "title": "uhttpd_instance",
+          "slug": "uhttpd_instance",
+          "subcategory": ""
+        },
+        {
+          "title": "unbound_ext",
+          "slug": "unbound_ext",
+          "subcategory": ""
+        },
+        {
+          "title": "unbound_server",
+          "slug": "unbound_server",
+          "subcategory": ""
+        },
+        {
+          "title": "unbound_srv",
+          "slug": "unbound_srv",
+          "subcategory": ""
+        },
+        {
+          "title": "usteer_config",
+          "slug": "usteer_config",
+          "subcategory": ""
+        },
+        {
+          "title": "vnstat_config",
+          "slug": "vnstat_config",
+          "subcategory": ""
+        },
+        {
+          "title": "whoami",
+          "slug": "whoami",
+          "subcategory": ""
+        },
+        {
+          "title": "wireguard_kernel_peers",
+          "slug": "wireguard_kernel_peers",
+          "subcategory": ""
+        },
+        {
+          "title": "wireless_device",
+          "slug": "wireless_device",
+          "subcategory": ""
+        },
+        {
+          "title": "wireless_interface",
+          "slug": "wireless_interface",
+          "subcategory": ""
+        }
+      ],
+      "ephemeral-resources": [
+        {
+          "title": "token",
+          "slug": "token",
+          "subcategory": ""
+        }
+      ],
+      "guides": [
+        {
+          "title": "Managing pre-existing named sections (lan, wan, br-lan)",
+          "slug": "adopting-named-sections",
+          "subcategory": "Guides"
+        },
+        {
+          "title": "Deprecations",
+          "slug": "deprecations",
+          "subcategory": "Guides"
+        },
+        {
+          "title": "Firewall rules, NAT, redirects, and forwardings",
+          "slug": "firewall-rules",
+          "subcategory": "Guides"
+        },
+        {
+          "title": "Provider moved to the openwrt-iac namespace",
+          "slug": "migrate-to-openwrt-iac",
+          "subcategory": "Guides"
+        },
+        {
+          "title": "Migrating from v1.x to v2.0",
+          "slug": "migration-v1-to-v2",
+          "subcategory": "Guides"
+        },
+        {
+          "title": "Migrating from provider 2.x to 3.0",
+          "slug": "migration-v2-to-v3",
+          "subcategory": "Guides"
+        },
+        {
+          "title": "Migrating from provider 3.x to 4.0",
+          "slug": "migration-v3-to-v4",
+          "subcategory": "Guides"
+        },
+        {
+          "title": "Referencing other resources (managed sections use their id)",
+          "slug": "referencing-resources",
+          "subcategory": "Guides"
+        }
+      ],
+      "overview": [
+        {
+          "title": "overview",
+          "slug": "index",
+          "subcategory": ""
+        }
+      ],
+      "resources": [
+        {
+          "title": "authorized_key",
+          "slug": "authorized_key",
+          "subcategory": ""
+        },
+        {
+          "title": "cron_job",
+          "slug": "cron_job",
+          "subcategory": ""
+        },
+        {
+          "title": "dhcp_dnsmasq",
+          "slug": "dhcp_dnsmasq",
+          "subcategory": ""
+        },
+        {
+          "title": "dhcp_host",
+          "slug": "dhcp_host",
+          "subcategory": ""
+        },
+        {
+          "title": "dhcp_odhcpd",
+          "slug": "dhcp_odhcpd",
+          "subcategory": ""
+        },
+        {
+          "title": "dhcp_server",
+          "slug": "dhcp_server",
+          "subcategory": ""
+        },
+        {
+          "title": "dropbear_instance",
+          "slug": "dropbear_instance",
+          "subcategory": ""
+        },
+        {
+          "title": "firewall_defaults",
+          "slug": "firewall_defaults",
+          "subcategory": ""
+        },
+        {
+          "title": "firewall_forwarding",
+          "slug": "firewall_forwarding",
+          "subcategory": ""
+        },
+        {
+          "title": "firewall_nat",
+          "slug": "firewall_nat",
+          "subcategory": ""
+        },
+        {
+          "title": "firewall_redirect",
+          "slug": "firewall_redirect",
+          "subcategory": ""
+        },
+        {
+          "title": "firewall_rule",
+          "slug": "firewall_rule",
+          "subcategory": ""
+        },
+        {
+          "title": "firewall_zone",
+          "slug": "firewall_zone",
+          "subcategory": ""
+        },
+        {
+          "title": "lldpd_config",
+          "slug": "lldpd_config",
+          "subcategory": ""
+        },
+        {
+          "title": "mwan3_globals",
+          "slug": "mwan3_globals",
+          "subcategory": ""
+        },
+        {
+          "title": "mwan3_interface",
+          "slug": "mwan3_interface",
+          "subcategory": ""
+        },
+        {
+          "title": "mwan3_member",
+          "slug": "mwan3_member",
+          "subcategory": ""
+        },
+        {
+          "title": "mwan3_policy",
+          "slug": "mwan3_policy",
+          "subcategory": ""
+        },
+        {
+          "title": "mwan3_rule",
+          "slug": "mwan3_rule",
+          "subcategory": ""
+        },
+        {
+          "title": "network_bridge_vlan",
+          "slug": "network_bridge_vlan",
+          "subcategory": ""
+        },
+        {
+          "title": "network_device",
+          "slug": "network_device",
+          "subcategory": ""
+        },
+        {
+          "title": "network_interface",
+          "slug": "network_interface",
+          "subcategory": ""
+        },
+        {
+          "title": "network_route",
+          "slug": "network_route",
+          "subcategory": ""
+        },
+        {
+          "title": "network_rule",
+          "slug": "network_rule",
+          "subcategory": ""
+        },
+        {
+          "title": "network_wireguard_peer",
+          "slug": "network_wireguard_peer",
+          "subcategory": ""
+        },
+        {
+          "title": "package",
+          "slug": "package",
+          "subcategory": ""
+        },
+        {
+          "title": "package_feed",
+          "slug": "package_feed",
+          "subcategory": ""
+        },
+        {
+          "title": "prometheus_node_exporter_lua_config",
+          "slug": "prometheus_node_exporter_lua_config",
+          "subcategory": ""
+        },
+        {
+          "title": "snmpd_access",
+          "slug": "snmpd_access",
+          "subcategory": ""
+        },
+        {
+          "title": "snmpd_agent",
+          "slug": "snmpd_agent",
+          "subcategory": ""
+        },
+        {
+          "title": "snmpd_com2sec",
+          "slug": "snmpd_com2sec",
+          "subcategory": ""
+        },
+        {
+          "title": "snmpd_group",
+          "slug": "snmpd_group",
+          "subcategory": ""
+        },
+        {
+          "title": "snmpd_system",
+          "slug": "snmpd_system",
+          "subcategory": ""
+        },
+        {
+          "title": "sqm_queue",
+          "slug": "sqm_queue",
+          "subcategory": ""
+        },
+        {
+          "title": "system",
+          "slug": "system",
+          "subcategory": ""
+        },
+        {
+          "title": "system_password",
+          "slug": "system_password",
+          "subcategory": ""
+        },
+        {
+          "title": "system_timeserver",
+          "slug": "system_timeserver",
+          "subcategory": ""
+        },
+        {
+          "title": "uhttpd_cert",
+          "slug": "uhttpd_cert",
+          "subcategory": ""
+        },
+        {
+          "title": "uhttpd_instance",
+          "slug": "uhttpd_instance",
+          "subcategory": ""
+        },
+        {
+          "title": "unbound_ext",
+          "slug": "unbound_ext",
+          "subcategory": ""
+        },
+        {
+          "title": "unbound_server",
+          "slug": "unbound_server",
+          "subcategory": ""
+        },
+        {
+          "title": "unbound_srv",
+          "slug": "unbound_srv",
+          "subcategory": ""
+        },
+        {
+          "title": "usteer_config",
+          "slug": "usteer_config",
+          "subcategory": ""
+        },
+        {
+          "title": "vnstat_config",
+          "slug": "vnstat_config",
+          "subcategory": ""
+        },
+        {
+          "title": "wireless_device",
+          "slug": "wireless_device",
+          "subcategory": ""
+        },
+        {
+          "title": "wireless_interface",
+          "slug": "wireless_interface",
+          "subcategory": ""
+        }
+      ]
+    },
+    "docs_refreshed_at": "2026-11-26T18:08:34.753760"
+  },
+  "yetlabs/yet": {
+    "docs": {
+      "actions": [
+        {
+          "title": "cloud_application_build",
+          "slug": "cloud_application_build",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_application_pod_delete",
+          "slug": "cloud_application_pod_delete",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_application_promote",
+          "slug": "cloud_application_promote",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_application_release",
+          "slug": "cloud_application_release",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_database_adopt",
+          "slug": "cloud_database_adopt",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_database_backup",
+          "slug": "cloud_database_backup",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_database_restore",
+          "slug": "cloud_database_restore",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_dns_zone_verify",
+          "slug": "cloud_dns_zone_verify",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_server_update_agent",
+          "slug": "cloud_server_update_agent",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "settings_mail_send_email",
+          "slug": "settings_mail_send_email",
+          "subcategory": "Settings"
+        }
+      ],
+      "data-sources": [
+        {
+          "title": "cloud_dns_zone",
+          "slug": "cloud_dns_zone",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_environment",
+          "slug": "cloud_environment",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_namespace",
+          "slug": "cloud_namespace",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_runtime",
+          "slug": "cloud_runtime",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_stacks",
+          "slug": "cloud_stacks",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_usage",
+          "slug": "cloud_usage",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "iam_access",
+          "slug": "iam_access",
+          "subcategory": "IAM"
+        },
+        {
+          "title": "iam_api_keys",
+          "slug": "iam_api_keys",
+          "subcategory": "IAM"
+        },
+        {
+          "title": "settings_aws_launch",
+          "slug": "settings_aws_launch",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_github_branches",
+          "slug": "settings_github_branches",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_github_repositories",
+          "slug": "settings_github_repositories",
+          "subcategory": "Settings"
+        }
+      ],
+      "overview": [
+        {
+          "title": "overview",
+          "slug": "index",
+          "subcategory": ""
+        }
+      ],
+      "resources": [
+        {
+          "title": "cloud_application",
+          "slug": "cloud_application",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_application_addon",
+          "slug": "cloud_application_addon",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_application_schedule",
+          "slug": "cloud_application_schedule",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_container",
+          "slug": "cloud_container",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_database",
+          "slug": "cloud_database",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_database_attachment",
+          "slug": "cloud_database_attachment",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_dns_record",
+          "slug": "cloud_dns_record",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_dns_zone",
+          "slug": "cloud_dns_zone",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_environment",
+          "slug": "cloud_environment",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_namespace",
+          "slug": "cloud_namespace",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_pool",
+          "slug": "cloud_pool",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_rack",
+          "slug": "cloud_rack",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_runner",
+          "slug": "cloud_runner",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_runtime",
+          "slug": "cloud_runtime",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "cloud_server",
+          "slug": "cloud_server",
+          "subcategory": "Cloud"
+        },
+        {
+          "title": "settings_apps",
+          "slug": "settings_apps",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_aws_account",
+          "slug": "settings_aws_account",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_aws_account_role",
+          "slug": "settings_aws_account_role",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_connection_github",
+          "slug": "settings_connection_github",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_domain",
+          "slug": "settings_domain",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_domain_claim",
+          "slug": "settings_domain_claim",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_logo",
+          "slug": "settings_logo",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_mail_alias",
+          "slug": "settings_mail_alias",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_mail_catch_all",
+          "slug": "settings_mail_catch_all",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_mail_list",
+          "slug": "settings_mail_list",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_mail_shared_mailbox",
+          "slug": "settings_mail_shared_mailbox",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_mail_subdomain",
+          "slug": "settings_mail_subdomain",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_person",
+          "slug": "settings_person",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_sending",
+          "slug": "settings_sending",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_sso_app",
+          "slug": "settings_sso_app",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_storage",
+          "slug": "settings_storage",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "settings_workspace",
+          "slug": "settings_workspace",
+          "subcategory": "Settings"
+        },
+        {
+          "title": "vault_grant",
+          "slug": "vault_grant",
+          "subcategory": "Vault"
+        },
+        {
+          "title": "vault_secret",
+          "slug": "vault_secret",
+          "subcategory": "Vault"
+        },
+        {
+          "title": "vault_vault",
+          "slug": "vault_vault",
+          "subcategory": "Vault"
+        }
+      ]
+    },
+    "docs_refreshed_at": "2026-11-26T18:08:53.784381"
   }
 }
