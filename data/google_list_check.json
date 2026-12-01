@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-26T18:06:23.040206",
+  "generated_at": "2026-12-01T20:38:54.222558",
   "source_repo": {
     "repo": "hashicorp/terraform-provider-google",
     "url": "https://github.com/hashicorp/terraform-provider-google.git",
-    "commit": "4cadca0cf18201c5c48d4d0319e277af07b1a3de"
+    "commit": "f6b7ab9fe2cf4a504bc0b5c4f2c4bf96640e4300"
   },
   "registration_sources": {
     "scan_root": "google",
-    "file_count": 158,
+    "file_count": 160,
     "files": [
       {
         "file": "google/services/apigee/list_apigee_addons_config.go",
@@ -195,6 +195,11 @@
         "registrations": 1
       },
       {
+        "file": "google/services/compute/list_compute_machine_image.go",
+        "type": "MMv1",
+        "registrations": 1
+      },
+      {
         "file": "google/services/compute/list_compute_network_firewall_policy.go",
         "type": "MMv1",
         "registrations": 1
@@ -231,6 +236,11 @@
       },
       {
         "file": "google/services/compute/list_compute_region_autoscaler.go",
+        "type": "MMv1",
+        "registrations": 1
+      },
+      {
+        "file": "google/services/compute/list_compute_region_backend_bucket.go",
         "type": "MMv1",
         "registrations": 1
       },
@@ -800,7 +810,7 @@
         "registrations": 1
       }
     ],
-    "sha256": "37b2513f31fa36d4422c9d517466d845898ffa483cfcf606b5605b8c739d6958",
+    "sha256": "b3c1d64b8d47f21bb1139b7cf4e18fff30be56f3bacd8770c3ccf0e6b1416646",
     "note": "Magic Modules generator emits these registrations into the provider repo. Each list resource self-registers in an init() block via registry.FrameworkListResource{...}.Register(); the provider exposes the aggregated set through registry.FrameworkListResourceFuncs(). Source-of-truth lives in GoogleCloudPlatform/magic-modules under mmv1/third_party/terraform/services/<service>/list_*.go and mmv1/third_party/terraform/registry/registry.go."
   },
   "dashboard": {
@@ -1019,6 +1029,8 @@
   },
   "source_scan_diff": {
     "source_only": [
+      "google_compute_machine_image",
+      "google_compute_region_backend_bucket",
       "google_data_pipeline_pipeline",
       "google_gkeonprem_bare_metal_admin_cluster",
       "google_gkeonprem_bare_metal_cluster",
@@ -1275,6 +1287,13 @@
         "line": 40
       },
       {
+        "name": "google_compute_machine_image",
+        "package": "Compute",
+        "constructor": "NewComputeMachineImageListResource",
+        "file": "google/services/compute/list_compute_machine_image.go",
+        "line": 40
+      },
+      {
         "name": "google_compute_network_firewall_policy",
         "package": "Compute",
         "constructor": "NewComputeNetworkFirewallPolicyListResource",
@@ -1328,6 +1347,13 @@
         "package": "Compute",
         "constructor": "NewComputeRegionAutoscalerListResource",
         "file": "google/services/compute/list_compute_region_autoscaler.go",
+        "line": 40
+      },
+      {
+        "name": "google_compute_region_backend_bucket",
+        "package": "Compute",
+        "constructor": "NewComputeRegionBackendBucketListResource",
+        "file": "google/services/compute/list_compute_region_backend_bucket.go",
         "line": 40
       },
       {
@@ -2537,7 +2563,7 @@
     "schema_identity_resources": 976,
     "schema_provider_version": "8.12.0",
     "dashboard_list_resources": 160,
-    "registered_count": 159,
+    "registered_count": 161,
     "source_scan_complete": true
   }
 }

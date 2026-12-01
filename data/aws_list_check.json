@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T18:06:12.705732",
+  "generated_at": "2026-12-01T20:38:42.858468",
   "issue": {
     "url": "https://github.com/hashicorp/terraform-provider-aws/issues/47005"
   },
@@ -10,7 +10,7 @@
   },
   "source_repo": {
     "repo": "hashicorp/terraform-provider-aws",
-    "commit": "e01f7a86e40e0217eb243b04b08aa5447469375f"
+    "commit": "c3c2d047c5dd400e0e5029a539e25c9a4bc1cfb3"
   },
   "dashboard": {
     "provider": "hashicorp/aws",
@@ -332,13 +332,13 @@
   },
   "script_results": {
     "returncode": 0,
-    "stdout_line_count": 3289,
+    "stdout_line_count": 3291,
     "stderr_line_count": 0,
     "parsed": {
       "overall": {
         "percent": 16,
-        "implemented": 288,
-        "total": 1756
+        "implemented": 290,
+        "total": 1758
       },
       "service_count": 254,
       "services": [
@@ -747,8 +747,8 @@
         {
           "service": "continuum",
           "percent": 100,
-          "implemented": 1,
-          "total": 1
+          "implemented": 2,
+          "total": 2
         },
         {
           "service": "controltower",
@@ -1778,9 +1778,9 @@
         },
         {
           "service": "timestreaminfluxdb",
-          "percent": 0,
-          "implemented": 0,
-          "total": 2
+          "percent": 33,
+          "implemented": 1,
+          "total": 3
         },
         {
           "service": "timestreamquery",
@@ -2664,9 +2664,11 @@
         },
         "continuum": {
           "all_resources": [
+            "continuum/collector.go",
             "continuum/integration.go"
           ],
           "list_resources": [
+            "continuum/collector.go",
             "continuum/integration.go"
           ]
         },
@@ -5072,10 +5074,13 @@
         },
         "timestreaminfluxdb": {
           "all_resources": [
+            "timestreaminfluxdb/db_backup.go",
             "timestreaminfluxdb/db_cluster.go",
             "timestreaminfluxdb/db_instance.go"
           ],
-          "list_resources": []
+          "list_resources": [
+            "timestreaminfluxdb/db_backup.go"
+          ]
         },
         "timestreamquery": {
           "all_resources": [
@@ -5266,11 +5271,11 @@
           "list_resources": []
         }
       },
-      "last_updated": "2026-11-26 18:06:12 UTC"
+      "last_updated": "2026-12-01 20:38:42 UTC"
     }
   },
   "service_coverage": {
-    "services_with_list": 83,
+    "services_with_list": 84,
     "top_services": [
       {
         "service": "ec2",
@@ -6160,9 +6165,11 @@
       },
       "continuum": {
         "all_resources": [
+          "continuum/collector.go",
           "continuum/integration.go"
         ],
         "list_resources": [
+          "continuum/collector.go",
           "continuum/integration.go"
         ]
       },
@@ -8568,10 +8575,13 @@
       },
       "timestreaminfluxdb": {
         "all_resources": [
+          "timestreaminfluxdb/db_backup.go",
           "timestreaminfluxdb/db_cluster.go",
           "timestreaminfluxdb/db_instance.go"
         ],
-        "list_resources": []
+        "list_resources": [
+          "timestreaminfluxdb/db_backup.go"
+        ]
       },
       "timestreamquery": {
         "all_resources": [
@@ -8769,9 +8779,9 @@
     "schema_identity_resources": 589,
     "schema_provider_version": "6.74.0",
     "dashboard_list_resources": 286,
-    "script_implemented_list": 288,
-    "script_minus_schema": 2,
-    "script_total_resources": 1756,
+    "script_implemented_list": 290,
+    "script_minus_schema": 4,
+    "script_total_resources": 1758,
     "script_percent": 16
   }
 }
