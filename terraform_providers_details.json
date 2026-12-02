@@ -14110,7 +14110,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-01T20:37:12.375641"
+    "docs_refreshed_at": "2026-12-02T02:39:18.308022"
   },
   "hashicorp/awscc": {
     "version": "1.68.0",
@@ -45121,7 +45121,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-01T20:37:12.873711"
+    "docs_refreshed_at": "2026-12-02T02:39:18.932918"
   },
   "hashicorp/azuread": {
     "version": "3.7.0",
@@ -45580,7 +45580,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-01T20:37:13.213001"
+    "docs_refreshed_at": "2026-12-02T02:39:19.360998"
   },
   "hashicorp/azurerm": {
     "version": "4.57.0",
@@ -53962,7 +53962,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-01T20:37:13.598041"
+    "docs_refreshed_at": "2026-12-02T02:39:19.870907"
   },
   "hashicorp/azurestack": {
     "version": "1.0.0",
@@ -54311,7 +54311,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-01T20:37:13.939827"
+    "docs_refreshed_at": "2026-12-02T02:39:20.300451"
   },
   "hashicorp/boundary": {
     "version": "1.5.0",
@@ -64119,7 +64119,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-01T20:37:14.356248"
+    "docs_refreshed_at": "2026-12-02T02:39:20.992495"
   },
   "hashicorp/google-beta": {
     "docs": {
@@ -73660,7 +73660,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-01T20:37:14.774261"
+    "docs_refreshed_at": "2026-12-02T02:39:21.668162"
   },
   "4ek0/neko": {
     "docs": {

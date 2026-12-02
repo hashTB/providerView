@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:38:42.858468",
+  "generated_at": "2026-12-02T02:40:33.986769",
   "issue": {
     "url": "https://github.com/hashicorp/terraform-provider-aws/issues/47005"
   },
@@ -5271,7 +5271,7 @@
           "list_resources": []
         }
       },
-      "last_updated": "2026-12-01 20:38:42 UTC"
+      "last_updated": "2026-12-02 02:40:33 UTC"
     }
   },
   "service_coverage": {
