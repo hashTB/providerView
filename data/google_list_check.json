@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T02:40:45.317380",
+  "generated_at": "2026-12-04T08:28:30.226679",
   "source_repo": {
     "repo": "hashicorp/terraform-provider-google",
     "url": "https://github.com/hashicorp/terraform-provider-google.git",
-    "commit": "134a0774546e7c2671aefdc455dfc0dc3fd1553a"
+    "commit": "a98039d1fe12f1bffde43cd510facdc12a754096"
   },
   "registration_sources": {
     "scan_root": "google",
-    "file_count": 162,
+    "file_count": 166,
     "files": [
       {
         "file": "google/services/apigee/list_apigee_addons_config.go",
@@ -75,6 +75,11 @@
         "registrations": 1
       },
       {
+        "file": "google/services/bigquery/iam_bigquery_table.go",
+        "type": "MMv1",
+        "registrations": 1
+      },
+      {
         "file": "google/services/bigquery/list_bigquery_dataset.go",
         "type": "MMv1",
         "registrations": 1
@@ -87,6 +92,11 @@
       {
         "file": "google/services/bigquery/list_google_bigquery_table.go",
         "type": "Handwritten",
+        "registrations": 1
+      },
+      {
+        "file": "google/services/bigquerydatapolicy/iam_bigquery_datapolicy_data_policy.go",
+        "type": "MMv1",
         "registrations": 1
       },
       {
@@ -520,6 +530,11 @@
         "registrations": 1
       },
       {
+        "file": "google/services/memcache/list_memcache_instance.go",
+        "type": "MMv1",
+        "registrations": 1
+      },
+      {
         "file": "google/services/migrationcenter/list_migration_center_assets_export_job.go",
         "type": "MMv1",
         "registrations": 1
@@ -818,9 +833,14 @@
         "file": "google/services/vertexai/list_vertex_ai_tensorboard.go",
         "type": "MMv1",
         "registrations": 1
+      },
+      {
+        "file": "google/services/workflows/list_workflows_workflow.go",
+        "type": "MMv1",
+        "registrations": 1
       }
     ],
-    "sha256": "f0663f20f36e92899d61055575c6e15033024c7bbafa9e18c42f676718c18bda",
+    "sha256": "74a52b00b341c4880b2833b5cc534d8b77d90ad95fa91f42ee21c7cf05e8fcf5",
     "note": "Magic Modules generator emits these registrations into the provider repo. Each list resource self-registers in an init() block via registry.FrameworkListResource{...}.Register(); the provider exposes the aggregated set through registry.FrameworkListResourceFuncs(). Source-of-truth lives in GoogleCloudPlatform/magic-modules under mmv1/third_party/terraform/services/<service>/list_*.go and mmv1/third_party/terraform/registry/registry.go."
   },
   "dashboard": {
@@ -830,7 +850,7 @@
   "provider_schema": {
     "provider": "hashicorp/google",
     "version": "8.12.0",
-    "terraform_version": "1.17.2",
+    "terraform_version": "1.17.3",
     "counts": {
       "resources": 1423,
       "data_sources": 476,
@@ -999,7 +1019,7 @@
   "beta_provider_schema": {
     "provider": "hashicorp/google-beta",
     "version": "8.12.0",
-    "terraform_version": "1.17.2",
+    "terraform_version": "1.17.3",
     "counts": {
       "resources": 1531,
       "data_sources": 505,
@@ -1039,6 +1059,8 @@
   },
   "source_scan_diff": {
     "source_only": [
+      "google_bigquery_datapolicy_data_policy_iam_member",
+      "google_bigquery_table_iam_member",
       "google_compute_machine_image",
       "google_compute_network_firewall_policy_packet_mirroring_rule",
       "google_compute_region_backend_bucket",
@@ -1047,7 +1069,9 @@
       "google_gkeonprem_bare_metal_admin_cluster",
       "google_gkeonprem_bare_metal_cluster",
       "google_gkeonprem_vmware_admin_cluster",
-      "google_gkeonprem_vmware_cluster"
+      "google_gkeonprem_vmware_cluster",
+      "google_memcache_instance",
+      "google_workflows_workflow"
     ],
     "not_in_source_scan": []
   },
@@ -1138,6 +1162,13 @@
         "line": 40
       },
       {
+        "name": "google_bigquery_table_iam_member",
+        "package": "BigQuery",
+        "constructor": "NewBigQueryTableIamMemberListResource",
+        "file": "google/services/bigquery/iam_bigquery_table.go",
+        "line": 55
+      },
+      {
         "name": "google_bigquery_dataset",
         "package": "BigQuery",
         "constructor": "NewBigQueryDatasetListResource",
@@ -1150,6 +1181,13 @@
         "constructor": "NewBigQueryDatasetAccessListResource",
         "file": "google/services/bigquery/list_bigquery_dataset_access.go",
         "line": 40
+      },
+      {
+        "name": "google_bigquery_datapolicy_data_policy_iam_member",
+        "package": "BigqueryDatapolicy",
+        "constructor": "NewBigqueryDatapolicyDataPolicyIamMemberListResource",
+        "file": "google/services/bigquerydatapolicy/iam_bigquery_datapolicy_data_policy.go",
+        "line": 55
       },
       {
         "name": "google_cloud_run_service",
@@ -1733,6 +1771,13 @@
         "line": 40
       },
       {
+        "name": "google_memcache_instance",
+        "package": "Memcache",
+        "constructor": "NewMemcacheInstanceListResource",
+        "file": "google/services/memcache/list_memcache_instance.go",
+        "line": 40
+      },
+      {
         "name": "google_migration_center_assets_export_job",
         "package": "MigrationCenter",
         "constructor": "NewMigrationCenterAssetsExportJobListResource",
@@ -2066,6 +2111,13 @@
         "package": "VertexAI",
         "constructor": "NewVertexAITensorboardListResource",
         "file": "google/services/vertexai/list_vertex_ai_tensorboard.go",
+        "line": 40
+      },
+      {
+        "name": "google_workflows_workflow",
+        "package": "Workflows",
+        "constructor": "NewWorkflowsWorkflowListResource",
+        "file": "google/services/workflows/list_workflows_workflow.go",
         "line": 40
       }
     ],
@@ -2589,7 +2641,7 @@
     "schema_identity_resources": 976,
     "schema_provider_version": "8.12.0",
     "dashboard_list_resources": 160,
-    "registered_count": 163,
+    "registered_count": 167,
     "source_scan_complete": true
   }
 }

@@ -3462,6 +3462,11 @@
           "subcategory": "CloudWatch Synthetics"
         },
         {
+          "title": "timestreaminfluxdb_db_backups",
+          "slug": "timestreaminfluxdb_db_backups",
+          "subcategory": "Timestream for InfluxDB"
+        },
+        {
           "title": "timestreamwrite_database",
           "slug": "timestreamwrite_database",
           "subcategory": "Timestream Write"
@@ -4180,6 +4185,16 @@
           "subcategory": "Config"
         },
         {
+          "title": "continuum_collector",
+          "slug": "continuum_collector",
+          "subcategory": "Continuum"
+        },
+        {
+          "title": "continuum_integration",
+          "slug": "continuum_integration",
+          "subcategory": "Continuum"
+        },
+        {
           "title": "db_instance",
           "slug": "db_instance",
           "subcategory": "RDS (Relational Database)"
@@ -4278,6 +4293,11 @@
           "title": "dynamodb_table_item",
           "slug": "dynamodb_table_item",
           "subcategory": "DynamoDB"
+        },
+        {
+          "title": "ebs_encryption_by_default",
+          "slug": "ebs_encryption_by_default",
+          "subcategory": "EBS (EC2)"
         },
         {
           "title": "ebs_volume",
@@ -4403,6 +4423,11 @@
           "title": "elb",
           "slug": "elb",
           "subcategory": "ELB Classic"
+        },
+        {
+          "title": "eventbridgev2_event_bus",
+          "slug": "eventbridgev2_event_bus",
+          "subcategory": "EventBridge V2"
         },
         {
           "title": "fis_safety_lever_state",
@@ -5208,6 +5233,11 @@
           "title": "subnet",
           "slug": "subnet",
           "subcategory": "VPC (Virtual Private Cloud)"
+        },
+        {
+          "title": "timestreaminfluxdb_db_backup",
+          "slug": "timestreaminfluxdb_db_backup",
+          "subcategory": "Timestream for InfluxDB"
         },
         {
           "title": "volume_attachment",
@@ -7279,6 +7309,16 @@
           "subcategory": "Connect"
         },
         {
+          "title": "continuum_collector",
+          "slug": "continuum_collector",
+          "subcategory": "Continuum"
+        },
+        {
+          "title": "continuum_integration",
+          "slug": "continuum_integration",
+          "subcategory": "Continuum"
+        },
+        {
           "title": "controltower_baseline",
           "slug": "controltower_baseline",
           "subcategory": "Control Tower"
@@ -8722,6 +8762,11 @@
           "title": "emr_studio_session_mapping",
           "slug": "emr_studio_session_mapping",
           "subcategory": "EMR"
+        },
+        {
+          "title": "eventbridgev2_event_bus",
+          "slug": "eventbridgev2_event_bus",
+          "subcategory": "EventBridge V2"
         },
         {
           "title": "evidently_feature",
@@ -13284,6 +13329,11 @@
           "subcategory": "CloudWatch Synthetics"
         },
         {
+          "title": "timestreaminfluxdb_db_backup",
+          "slug": "timestreaminfluxdb_db_backup",
+          "subcategory": "Timestream for InfluxDB"
+        },
+        {
           "title": "timestreaminfluxdb_db_cluster",
           "slug": "timestreaminfluxdb_db_cluster",
           "subcategory": "Timestream for InfluxDB"
@@ -14110,7 +14160,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:39:18.308022"
+    "docs_refreshed_at": "2026-12-04T08:27:05.510246"
   },
   "hashicorp/awscc": {
     "version": "1.68.0",
@@ -14249,6 +14299,61 @@
         {
           "title": "amplify_domains",
           "slug": "amplify_domains",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_app",
+          "slug": "amplifygen3_app",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_apps",
+          "slug": "amplifygen3_apps",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_domain_association",
+          "slug": "amplifygen3_domain_association",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_domain_associations",
+          "slug": "amplifygen3_domain_associations",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_environment",
+          "slug": "amplifygen3_environment",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_integration_configuration",
+          "slug": "amplifygen3_integration_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_integration_configurations",
+          "slug": "amplifygen3_integration_configurations",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_integration_connection",
+          "slug": "amplifygen3_integration_connection",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_integration_connections",
+          "slug": "amplifygen3_integration_connections",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_network_connector",
+          "slug": "amplifygen3_network_connector",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_network_connectors",
+          "slug": "amplifygen3_network_connectors",
           "subcategory": ""
         },
         {
@@ -15129,6 +15234,16 @@
         {
           "title": "arczonalshift_zonal_autoshift_configurations",
           "slug": "arczonalshift_zonal_autoshift_configurations",
+          "subcategory": ""
+        },
+        {
+          "title": "assurance_environment",
+          "slug": "assurance_environment",
+          "subcategory": ""
+        },
+        {
+          "title": "assurance_environments",
+          "slug": "assurance_environments",
           "subcategory": ""
         },
         {
@@ -16377,6 +16492,21 @@
           "subcategory": ""
         },
         {
+          "title": "cloudextensions_profile",
+          "slug": "cloudextensions_profile",
+          "subcategory": ""
+        },
+        {
+          "title": "cloudextensions_profile_entry",
+          "slug": "cloudextensions_profile_entry",
+          "subcategory": ""
+        },
+        {
+          "title": "cloudextensions_profiles",
+          "slug": "cloudextensions_profiles",
+          "subcategory": ""
+        },
+        {
           "title": "cloudformation_change_set",
           "slug": "cloudformation_change_set",
           "subcategory": ""
@@ -16864,6 +16994,16 @@
         {
           "title": "cloudwatch_domains",
           "slug": "cloudwatch_domains",
+          "subcategory": ""
+        },
+        {
+          "title": "cloudwatch_experiment",
+          "slug": "cloudwatch_experiment",
+          "subcategory": ""
+        },
+        {
+          "title": "cloudwatch_experiments",
+          "slug": "cloudwatch_experiments",
           "subcategory": ""
         },
         {
@@ -17689,6 +17829,21 @@
         {
           "title": "controltower_landing_zones",
           "slug": "controltower_landing_zones",
+          "subcategory": ""
+        },
+        {
+          "title": "credentialbroker_credential_provider",
+          "slug": "credentialbroker_credential_provider",
+          "subcategory": ""
+        },
+        {
+          "title": "credentialbroker_credential_provider_pool",
+          "slug": "credentialbroker_credential_provider_pool",
+          "subcategory": ""
+        },
+        {
+          "title": "credentialbroker_credential_provider_pools",
+          "slug": "credentialbroker_credential_provider_pools",
           "subcategory": ""
         },
         {
@@ -19832,6 +19987,16 @@
           "subcategory": ""
         },
         {
+          "title": "ecr_public_premium_repositories",
+          "slug": "ecr_public_premium_repositories",
+          "subcategory": ""
+        },
+        {
+          "title": "ecr_public_premium_repository",
+          "slug": "ecr_public_premium_repository",
+          "subcategory": ""
+        },
+        {
           "title": "ecr_public_repositories",
           "slug": "ecr_public_repositories",
           "subcategory": ""
@@ -20244,6 +20409,21 @@
         {
           "title": "elasticloadbalancing_load_balancers",
           "slug": "elasticloadbalancing_load_balancers",
+          "subcategory": ""
+        },
+        {
+          "title": "elasticloadbalancingproxy_certificate_association",
+          "slug": "elasticloadbalancingproxy_certificate_association",
+          "subcategory": ""
+        },
+        {
+          "title": "elasticloadbalancingproxy_proxies",
+          "slug": "elasticloadbalancingproxy_proxies",
+          "subcategory": ""
+        },
+        {
+          "title": "elasticloadbalancingproxy_proxy",
+          "slug": "elasticloadbalancingproxy_proxy",
           "subcategory": ""
         },
         {
@@ -24592,6 +24772,26 @@
           "subcategory": ""
         },
         {
+          "title": "networkmanager_sse_connect",
+          "slug": "networkmanager_sse_connect",
+          "subcategory": ""
+        },
+        {
+          "title": "networkmanager_sse_connects",
+          "slug": "networkmanager_sse_connects",
+          "subcategory": ""
+        },
+        {
+          "title": "networkmanager_sse_connect_transit_gateway_attachment",
+          "slug": "networkmanager_sse_connect_transit_gateway_attachment",
+          "subcategory": ""
+        },
+        {
+          "title": "networkmanager_sse_connect_transit_gateway_attachments",
+          "slug": "networkmanager_sse_connect_transit_gateway_attachments",
+          "subcategory": ""
+        },
+        {
           "title": "networkmanager_transit_gateway_peering",
           "slug": "networkmanager_transit_gateway_peering",
           "subcategory": ""
@@ -26062,6 +26262,16 @@
           "subcategory": ""
         },
         {
+          "title": "redshiftserverless_express_configuration",
+          "slug": "redshiftserverless_express_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "redshiftserverless_express_configurations",
+          "slug": "redshiftserverless_express_configurations",
+          "subcategory": ""
+        },
+        {
           "title": "redshiftserverless_namespace",
           "slug": "redshiftserverless_namespace",
           "subcategory": ""
@@ -27004,6 +27214,16 @@
         {
           "title": "s3tables_namespace",
           "slug": "s3tables_namespace",
+          "subcategory": ""
+        },
+        {
+          "title": "s3tables_storage_lens",
+          "slug": "s3tables_storage_lens",
+          "subcategory": ""
+        },
+        {
+          "title": "s3tables_storage_lenses",
+          "slug": "s3tables_storage_lenses",
           "subcategory": ""
         },
         {
@@ -29716,6 +29936,31 @@
           "subcategory": ""
         },
         {
+          "title": "amplifygen3_app",
+          "slug": "amplifygen3_app",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_domain_association",
+          "slug": "amplifygen3_domain_association",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_integration_configuration",
+          "slug": "amplifygen3_integration_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_integration_connection",
+          "slug": "amplifygen3_integration_connection",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_network_connector",
+          "slug": "amplifygen3_network_connector",
+          "subcategory": ""
+        },
+        {
           "title": "apigateway_api_key",
           "slug": "apigateway_api_key",
           "subcategory": ""
@@ -30018,6 +30263,11 @@
         {
           "title": "arczonalshift_zonal_autoshift_configuration",
           "slug": "arczonalshift_zonal_autoshift_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "assurance_environment",
+          "slug": "assurance_environment",
           "subcategory": ""
         },
         {
@@ -30561,6 +30811,11 @@
           "subcategory": ""
         },
         {
+          "title": "cloudextensions_profile",
+          "slug": "cloudextensions_profile",
+          "subcategory": ""
+        },
+        {
           "title": "cloudformation_generated_template",
           "slug": "cloudformation_generated_template",
           "subcategory": ""
@@ -30778,6 +31033,11 @@
         {
           "title": "cloudwatch_domain_for_organization",
           "slug": "cloudwatch_domain_for_organization",
+          "subcategory": ""
+        },
+        {
+          "title": "cloudwatch_experiment",
+          "slug": "cloudwatch_experiment",
           "subcategory": ""
         },
         {
@@ -31053,6 +31313,11 @@
         {
           "title": "controltower_landing_zone",
           "slug": "controltower_landing_zone",
+          "subcategory": ""
+        },
+        {
+          "title": "credentialbroker_credential_provider_pool",
+          "slug": "credentialbroker_credential_provider_pool",
           "subcategory": ""
         },
         {
@@ -31986,6 +32251,11 @@
           "subcategory": ""
         },
         {
+          "title": "ecr_public_premium_repository",
+          "slug": "ecr_public_premium_repository",
+          "subcategory": ""
+        },
+        {
           "title": "ecr_public_repository",
           "slug": "ecr_public_repository",
           "subcategory": ""
@@ -32163,6 +32433,11 @@
         {
           "title": "elasticloadbalancing_load_balancer",
           "slug": "elasticloadbalancing_load_balancer",
+          "subcategory": ""
+        },
+        {
+          "title": "elasticloadbalancingproxy_proxy",
+          "slug": "elasticloadbalancingproxy_proxy",
           "subcategory": ""
         },
         {
@@ -34091,6 +34366,16 @@
           "subcategory": ""
         },
         {
+          "title": "networkmanager_sse_connect",
+          "slug": "networkmanager_sse_connect",
+          "subcategory": ""
+        },
+        {
+          "title": "networkmanager_sse_connect_transit_gateway_attachment",
+          "slug": "networkmanager_sse_connect_transit_gateway_attachment",
+          "subcategory": ""
+        },
+        {
           "title": "networkmanager_transit_gateway_peering",
           "slug": "networkmanager_transit_gateway_peering",
           "subcategory": ""
@@ -34721,6 +35006,11 @@
           "subcategory": ""
         },
         {
+          "title": "redshiftserverless_express_configuration",
+          "slug": "redshiftserverless_express_configuration",
+          "subcategory": ""
+        },
+        {
           "title": "redshiftserverless_namespace",
           "slug": "redshiftserverless_namespace",
           "subcategory": ""
@@ -35118,6 +35408,11 @@
         {
           "title": "s3_storage_lens_group",
           "slug": "s3_storage_lens_group",
+          "subcategory": ""
+        },
+        {
+          "title": "s3tables_storage_lens",
+          "slug": "s3tables_storage_lens",
           "subcategory": ""
         },
         {
@@ -36360,6 +36655,36 @@
           "subcategory": ""
         },
         {
+          "title": "amplifygen3_app",
+          "slug": "amplifygen3_app",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_domain_association",
+          "slug": "amplifygen3_domain_association",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_environment",
+          "slug": "amplifygen3_environment",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_integration_configuration",
+          "slug": "amplifygen3_integration_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_integration_connection",
+          "slug": "amplifygen3_integration_connection",
+          "subcategory": ""
+        },
+        {
+          "title": "amplifygen3_network_connector",
+          "slug": "amplifygen3_network_connector",
+          "subcategory": ""
+        },
+        {
           "title": "amplify_webhook",
           "slug": "amplify_webhook",
           "subcategory": ""
@@ -36932,6 +37257,11 @@
         {
           "title": "arczonalshift_zonal_autoshift_configuration",
           "slug": "arczonalshift_zonal_autoshift_configuration",
+          "subcategory": ""
+        },
+        {
+          "title": "assurance_environment",
+          "slug": "assurance_environment",
           "subcategory": ""
         },
         {
@@ -37640,6 +37970,16 @@
           "subcategory": ""
         },
         {
+          "title": "cloudextensions_profile",
+          "slug": "cloudextensions_profile",
+          "subcategory": ""
+        },
+        {
+          "title": "cloudextensions_profile_entry",
+          "slug": "cloudextensions_profile_entry",
+          "subcategory": ""
+        },
+        {
           "title": "cloudformation_change_set",
           "slug": "cloudformation_change_set",
           "subcategory": ""
@@ -37892,6 +38232,11 @@
         {
           "title": "cloudwatch_domain_for_organization",
           "slug": "cloudwatch_domain_for_organization",
+          "subcategory": ""
+        },
+        {
+          "title": "cloudwatch_experiment",
+          "slug": "cloudwatch_experiment",
           "subcategory": ""
         },
         {
@@ -38437,6 +38782,16 @@
         {
           "title": "controltower_landing_zone",
           "slug": "controltower_landing_zone",
+          "subcategory": ""
+        },
+        {
+          "title": "credentialbroker_credential_provider",
+          "slug": "credentialbroker_credential_provider",
+          "subcategory": ""
+        },
+        {
+          "title": "credentialbroker_credential_provider_pool",
+          "slug": "credentialbroker_credential_provider_pool",
           "subcategory": ""
         },
         {
@@ -39645,6 +40000,11 @@
           "subcategory": ""
         },
         {
+          "title": "ecr_public_premium_repository",
+          "slug": "ecr_public_premium_repository",
+          "subcategory": ""
+        },
+        {
           "title": "ecr_public_repository",
           "slug": "ecr_public_repository",
           "subcategory": ""
@@ -39877,6 +40237,16 @@
         {
           "title": "elasticloadbalancing_load_balancer",
           "slug": "elasticloadbalancing_load_balancer",
+          "subcategory": ""
+        },
+        {
+          "title": "elasticloadbalancingproxy_certificate_association",
+          "slug": "elasticloadbalancingproxy_certificate_association",
+          "subcategory": ""
+        },
+        {
+          "title": "elasticloadbalancingproxy_proxy",
+          "slug": "elasticloadbalancingproxy_proxy",
           "subcategory": ""
         },
         {
@@ -42240,6 +42610,16 @@
           "subcategory": ""
         },
         {
+          "title": "networkmanager_sse_connect",
+          "slug": "networkmanager_sse_connect",
+          "subcategory": ""
+        },
+        {
+          "title": "networkmanager_sse_connect_transit_gateway_attachment",
+          "slug": "networkmanager_sse_connect_transit_gateway_attachment",
+          "subcategory": ""
+        },
+        {
           "title": "networkmanager_transit_gateway_peering",
           "slug": "networkmanager_transit_gateway_peering",
           "subcategory": ""
@@ -43075,6 +43455,11 @@
           "subcategory": ""
         },
         {
+          "title": "redshiftserverless_express_configuration",
+          "slug": "redshiftserverless_express_configuration",
+          "subcategory": ""
+        },
+        {
           "title": "redshiftserverless_namespace",
           "slug": "redshiftserverless_namespace",
           "subcategory": ""
@@ -43617,6 +44002,11 @@
         {
           "title": "s3tables_namespace",
           "slug": "s3tables_namespace",
+          "subcategory": ""
+        },
+        {
+          "title": "s3tables_storage_lens",
+          "slug": "s3tables_storage_lens",
           "subcategory": ""
         },
         {
@@ -45121,7 +45511,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:39:18.932918"
+    "docs_refreshed_at": "2026-12-04T08:27:06.209508"
   },
   "hashicorp/azuread": {
     "version": "3.7.0",
@@ -45580,7 +45970,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:39:19.360998"
+    "docs_refreshed_at": "2026-12-04T08:27:06.612697"
   },
   "hashicorp/azurerm": {
     "version": "4.57.0",
@@ -46622,6 +47012,11 @@
           "title": "logic_app_workflow",
           "slug": "logic_app_workflow",
           "subcategory": "Logic App"
+        },
+        {
+          "title": "machine_learning_registry",
+          "slug": "machine_learning_registry",
+          "subcategory": "Machine Learning"
         },
         {
           "title": "machine_learning_workspace",
@@ -47985,6 +48380,11 @@
           "title": "log_analytics_workspace",
           "slug": "log_analytics_workspace",
           "subcategory": "Log Analytics"
+        },
+        {
+          "title": "machine_learning_registry",
+          "slug": "machine_learning_registry",
+          "subcategory": "Machine Learning"
         },
         {
           "title": "monitor_action_group",
@@ -51226,6 +51626,11 @@
           "subcategory": "Machine Learning"
         },
         {
+          "title": "machine_learning_registry",
+          "slug": "machine_learning_registry",
+          "subcategory": "Machine Learning"
+        },
+        {
           "title": "machine_learning_synapse_spark",
           "slug": "machine_learning_synapse_spark",
           "subcategory": "Machine Learning"
@@ -53962,7 +54367,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:39:19.870907"
+    "docs_refreshed_at": "2026-12-04T08:27:07.136122"
   },
   "hashicorp/azurestack": {
     "version": "1.0.0",
@@ -54311,7 +54716,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:39:20.300451"
+    "docs_refreshed_at": "2026-12-04T08:27:07.536222"
   },
   "hashicorp/boundary": {
     "version": "1.5.0",
@@ -64119,7 +64524,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:39:20.992495"
+    "docs_refreshed_at": "2026-12-04T08:27:08.103868"
   },
   "hashicorp/google-beta": {
     "docs": {
@@ -73660,7 +74065,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:39:21.668162"
+    "docs_refreshed_at": "2026-12-04T08:27:08.633420"
   },
   "4ek0/neko": {
     "docs": {

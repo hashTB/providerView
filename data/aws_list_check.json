@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:40:33.986769",
+  "generated_at": "2026-12-04T08:28:17.803649",
   "issue": {
     "url": "https://github.com/hashicorp/terraform-provider-aws/issues/47005"
   },
@@ -10,22 +10,22 @@
   },
   "source_repo": {
     "repo": "hashicorp/terraform-provider-aws",
-    "commit": "c3c2d047c5dd400e0e5029a539e25c9a4bc1cfb3"
+    "commit": "266240e5c04f7c04ea9f15905207b30ab581683b"
   },
   "dashboard": {
     "provider": "hashicorp/aws",
-    "list_resources": 286
+    "list_resources": 291
   },
   "provider_schema": {
     "provider": "hashicorp/aws",
-    "version": "6.74.0",
-    "terraform_version": "1.17.2",
+    "version": "6.75.0",
+    "terraform_version": "1.17.3",
     "counts": {
-      "resources": 1771,
-      "data_sources": 689,
+      "resources": 1775,
+      "data_sources": 690,
       "ephemeral_resources": 11,
-      "list_resources": 286,
-      "identity_resources": 589,
+      "list_resources": 291,
+      "identity_resources": 594,
       "actions": 12
     },
     "list_resources": [
@@ -97,6 +97,8 @@
       "aws_codepipeline",
       "aws_config_config_rule",
       "aws_config_remediation_configuration",
+      "aws_continuum_collector",
+      "aws_continuum_integration",
       "aws_db_instance",
       "aws_db_parameter_group",
       "aws_db_subnet_group",
@@ -117,6 +119,7 @@
       "aws_dynamodb_global_secondary_index",
       "aws_dynamodb_table",
       "aws_dynamodb_table_item",
+      "aws_ebs_encryption_by_default",
       "aws_ebs_volume",
       "aws_ec2_network_insights_access_scope",
       "aws_ec2_secondary_network",
@@ -141,6 +144,7 @@
       "aws_eks_cluster",
       "aws_eks_node_group",
       "aws_elb",
+      "aws_eventbridgev2_event_bus",
       "aws_fis_safety_lever_state",
       "aws_flow_log",
       "aws_glue_catalog",
@@ -302,6 +306,7 @@
       "aws_ssoadmin_managed_policy_attachment",
       "aws_ssoadmin_region",
       "aws_subnet",
+      "aws_timestreaminfluxdb_db_backup",
       "aws_volume_attachment",
       "aws_vpc",
       "aws_vpc_endpoint",
@@ -318,8 +323,8 @@
     ]
   },
   "registry_comparison": {
-    "registry_pages": 286,
-    "exact_pages": 285,
+    "registry_pages": 291,
+    "exact_pages": 290,
     "combined_pages": {},
     "other_provider_pages": [],
     "unexplained_registry_pages": [
@@ -5271,7 +5276,7 @@
           "list_resources": []
         }
       },
-      "last_updated": "2026-12-02 02:40:33 UTC"
+      "last_updated": "2026-12-04 08:28:17 UTC"
     }
   },
   "service_coverage": {
@@ -8775,12 +8780,12 @@
   },
   "validation": {
     "matches": false,
-    "schema_list_resources": 286,
-    "schema_identity_resources": 589,
-    "schema_provider_version": "6.74.0",
-    "dashboard_list_resources": 286,
+    "schema_list_resources": 291,
+    "schema_identity_resources": 594,
+    "schema_provider_version": "6.75.0",
+    "dashboard_list_resources": 291,
     "script_implemented_list": 290,
-    "script_minus_schema": 4,
+    "script_minus_schema": -1,
     "script_total_resources": 1758,
     "script_percent": 16
   }
