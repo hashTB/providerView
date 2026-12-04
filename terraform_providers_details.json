@@ -86,7 +86,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:36.772648"
+    "docs_refreshed_at": "2026-12-04T08:30:19.939022"
   },
   "hashicorp/ad": {
     "version": "0.5.0",
@@ -74112,7 +74112,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:20.075907"
+    "docs_refreshed_at": "2026-12-04T08:29:58.827073"
   },
   "Azure/azapi": {
     "docs": {
@@ -77748,7 +77748,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:21.083746"
+    "docs_refreshed_at": "2026-12-04T08:30:00.177969"
   },
   "CiscoDevNet/iosxe": {
     "docs": {
@@ -79658,7 +79658,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:22.087726"
+    "docs_refreshed_at": "2026-12-04T08:30:01.434526"
   },
   "CiscoDevNet/nxos": {
     "docs": {
@@ -80328,7 +80328,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:22.772175"
+    "docs_refreshed_at": "2026-12-04T08:30:03.070984"
   },
   "CleverCloud/clevercloud": {
     "docs": {
@@ -80611,7 +80611,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:23.104043"
+    "docs_refreshed_at": "2026-12-04T08:30:03.513981"
   },
   "DanielMSchmidt/wait": {
     "docs": {
@@ -80630,7 +80630,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:23.430231"
+    "docs_refreshed_at": "2026-12-04T08:30:03.945293"
   },
   "FlowerWitch/hashicups": {
     "docs": {
@@ -80677,7 +80677,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:25.718223"
+    "docs_refreshed_at": "2026-12-04T08:30:06.744938"
   },
   "Jamf-Concepts/jamfplatform": {
     "docs": {
@@ -82451,7 +82451,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:28.086090"
+    "docs_refreshed_at": "2026-12-04T08:30:09.421425"
   },
   "MScottBlake/iru": {
     "docs": {
@@ -86180,7 +86180,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:31.377428"
+    "docs_refreshed_at": "2026-12-04T08:30:13.435043"
   },
   "PaloAltoNetworks/panos": {
     "docs": {
@@ -87529,7 +87529,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:31.716100"
+    "docs_refreshed_at": "2026-12-04T08:30:13.855124"
   },
   "SAP/btp": {
     "docs": {
@@ -88266,7 +88266,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:32.730650"
+    "docs_refreshed_at": "2026-12-04T08:30:15.081689"
   },
   "SAP/scc": {
     "docs": {
@@ -88521,7 +88521,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:33.401316"
+    "docs_refreshed_at": "2026-12-04T08:30:15.874425"
   },
   "Skybound1/skybound": {
     "docs": {
@@ -88568,7 +88568,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:33.732327"
+    "docs_refreshed_at": "2026-12-04T08:30:16.263360"
   },
   "Sokren/aap": {
     "docs": {
@@ -88651,7 +88651,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:34.063454"
+    "docs_refreshed_at": "2026-12-04T08:30:16.658110"
   },
   "TechXploreLabs/opsy": {
     "docs": {
@@ -88706,7 +88706,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:34.393182"
+    "docs_refreshed_at": "2026-12-04T08:30:17.057333"
   },
   "adampie/ctf": {
     "docs": {
@@ -88753,7 +88753,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:35.696853"
+    "docs_refreshed_at": "2026-12-04T08:30:18.674918"
   },
   "ansible/ansible": {
     "docs": {
@@ -88823,7 +88823,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:37.096389"
+    "docs_refreshed_at": "2026-12-04T08:30:20.332541"
   },
   "aslafy-z/ansible": {
     "docs": {
@@ -88871,7 +88871,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:37.759137"
+    "docs_refreshed_at": "2026-12-04T08:30:21.144602"
   },
   "austinvalle/bufo": {
     "docs": {
@@ -88897,7 +88897,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:38.083418"
+    "docs_refreshed_at": "2026-12-04T08:30:21.541168"
   },
   "brad-jones/denobridge": {
     "docs": {
@@ -88954,7 +88954,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:39.401486"
+    "docs_refreshed_at": "2026-12-04T08:30:23.126498"
   },
   "cdsre/capellaextras": {
     "docs": {
@@ -88980,7 +88980,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:40.396232"
+    "docs_refreshed_at": "2026-12-04T08:30:24.341962"
   },
   "cysp/braze": {
     "docs": {
@@ -89036,7 +89036,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:42.727059"
+    "docs_refreshed_at": "2026-12-04T08:30:27.207362"
   },
   "cysp/contentful": {
     "docs": {
@@ -89150,6 +89150,11 @@
         }
       ],
       "guides": [
+        {
+          "title": "Authenticate as an installed app",
+          "slug": "app-authentication",
+          "subcategory": ""
+        },
         {
           "title": "App Definition array items",
           "slug": "app-definition-items",
@@ -89343,7 +89348,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:43.075066"
+    "docs_refreshed_at": "2026-12-04T08:30:27.633829"
   },
   "dbanck/concept": {
     "docs": {
@@ -89379,7 +89384,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:45.050565"
+    "docs_refreshed_at": "2026-12-04T08:30:30.098228"
   },
   "deploymenttheory/microsoft365": {
     "docs": {
@@ -91118,7 +91123,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:45.748171"
+    "docs_refreshed_at": "2026-12-04T08:30:30.947180"
   },
   "drewmullen/aap": {
     "docs": {
@@ -91226,7 +91231,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:47.387862"
+    "docs_refreshed_at": "2026-12-04T08:30:32.927611"
   },
   "fox-md/foxcon": {
     "docs": {
@@ -91291,7 +91296,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:51.575454"
+    "docs_refreshed_at": "2026-12-04T08:30:38.064049"
   },
   "hashi-demo-lab/bcm": {
     "docs": {
@@ -91394,7 +91399,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:53.234446"
+    "docs_refreshed_at": "2026-12-04T08:30:40.048273"
   },
   "hashicorp/local": {
     "docs": {
@@ -91456,7 +91461,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:54.221281"
+    "docs_refreshed_at": "2026-12-04T08:30:41.234723"
   },
   "jackkleeman/azurerm": {
     "docs": {
@@ -99127,7 +99132,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:56.944710"
+    "docs_refreshed_at": "2026-12-04T08:30:44.571528"
   },
   "jeremmfr/junos": {
     "docs": {
@@ -99960,7 +99965,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:58.314366"
+    "docs_refreshed_at": "2026-12-04T08:30:46.220561"
   },
   "kreemer/loadmaster": {
     "docs": {
@@ -100098,7 +100103,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:01.333972"
+    "docs_refreshed_at": "2026-12-04T08:30:49.860847"
   },
   "magodo/restful": {
     "docs": {
@@ -100157,7 +100162,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:03.324638"
+    "docs_refreshed_at": "2026-12-04T08:30:52.746859"
   },
   "marshallford/ansible": {
     "docs": {
@@ -100209,7 +100214,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:04.391286"
+    "docs_refreshed_at": "2026-12-04T08:30:54.092420"
   },
   "mittwald/mittwald": {
     "docs": {
@@ -100366,7 +100371,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:05.721423"
+    "docs_refreshed_at": "2026-12-04T08:30:56.582855"
   },
   "neilmartin83/axm": {
     "docs": {
@@ -100564,7 +100569,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:06.712561"
+    "docs_refreshed_at": "2026-12-04T08:30:57.801726"
   },
   "olacin-dd/olacin-wiz": {
     "docs": {
@@ -100611,7 +100616,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:08.692119"
+    "docs_refreshed_at": "2026-12-04T08:31:00.952441"
   },
   "scaleway/scaleway": {
     "docs": {
@@ -102722,7 +102727,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:17.136069"
+    "docs_refreshed_at": "2026-12-04T08:31:12.808873"
   },
   "soffensive/soff": {
     "docs": {
@@ -102769,7 +102774,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:20.112772"
+    "docs_refreshed_at": "2026-12-04T08:31:16.546226"
   },
   "thrashr888/registry": {
     "docs": {
@@ -102876,7 +102881,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:22.538952"
+    "docs_refreshed_at": "2026-12-04T08:31:19.407304"
   },
   "tinkerbell-community/kubectl": {
     "docs": {
@@ -103310,6 +103315,11 @@
           "subcategory": ""
         },
         {
+          "title": "wan_sla",
+          "slug": "wan_sla",
+          "subcategory": ""
+        },
+        {
           "title": "wireguard_peer",
           "slug": "wireguard_peer",
           "subcategory": ""
@@ -103321,7 +103331,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:23.853187"
+    "docs_refreshed_at": "2026-12-04T08:31:21.043827"
   },
   "waldur/waldur": {
     "docs": {
@@ -103731,7 +103741,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:26.476014"
+    "docs_refreshed_at": "2026-12-04T08:31:24.699063"
   },
   "Jamf-Concepts/jamfprotect": {
     "docs": {
@@ -104036,7 +104046,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:28.415735"
+    "docs_refreshed_at": "2026-12-04T08:30:09.824790"
   },
   "hashicorp-oss/kubectl": {
     "docs": {
@@ -104091,7 +104101,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:53.888554"
+    "docs_refreshed_at": "2026-12-04T08:30:40.854505"
   },
   "timofurrer/desec": {
     "docs": {
@@ -104250,7 +104260,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:22.866558"
+    "docs_refreshed_at": "2026-12-04T08:31:19.808449"
   },
   "vidurb/profilarr": {
     "docs": {
@@ -104333,7 +104343,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:25.813581"
+    "docs_refreshed_at": "2026-12-04T08:31:23.453772"
   },
   "Forcepoint-NSP/fp-ngfw-smc": {
     "docs": {
@@ -107548,7 +107558,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:26.054052"
+    "docs_refreshed_at": "2026-12-04T08:30:07.184837"
   },
   "kenchan0130/neon": {
     "docs": {
@@ -107843,7 +107853,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:59.971387"
+    "docs_refreshed_at": "2026-12-04T08:30:48.277507"
   },
   "marshallford/pfsense": {
     "docs": {
@@ -107961,7 +107971,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:04.727034"
+    "docs_refreshed_at": "2026-12-04T08:30:54.487745"
   },
   "Jamf-Concepts/jamfschool": {
     "docs": {
@@ -108131,7 +108141,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:28.740088"
+    "docs_refreshed_at": "2026-12-04T08:30:10.229381"
   },
   "branchgrove/debian": {
     "docs": {
@@ -108246,7 +108256,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:39.730198"
+    "docs_refreshed_at": "2026-12-04T08:30:23.538810"
   },
   "fivetran/fivetran": {
     "docs": {
@@ -108726,7 +108736,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:51.247201"
+    "docs_refreshed_at": "2026-12-04T08:30:37.666281"
   },
   "hashicorp/tfe": {
     "docs": {
@@ -109411,7 +109421,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:54.570006"
+    "docs_refreshed_at": "2026-12-04T08:30:41.675498"
   },
   "juju/juju": {
     "docs": {
@@ -109686,7 +109696,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:58.970882"
+    "docs_refreshed_at": "2026-12-04T08:30:47.063105"
   },
   "LaurentLesle/rest": {
     "docs": {
@@ -109787,7 +109797,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:30.053891"
+    "docs_refreshed_at": "2026-12-04T08:30:11.834119"
   },
   "cloudfoundry/cloudfoundry": {
     "docs": {
@@ -110230,7 +110240,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:41.403102"
+    "docs_refreshed_at": "2026-12-04T08:30:25.602736"
   },
   "kreuzwerker/docker": {
     "docs": {
@@ -110378,7 +110388,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:01.670519"
+    "docs_refreshed_at": "2026-12-04T08:30:50.255917"
   },
   "radeksimko/test": {
     "docs": {
@@ -110425,7 +110435,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:13.368623"
+    "docs_refreshed_at": "2026-12-04T08:31:07.948865"
   },
   "sebastianfs82/komodo": {
     "docs": {
@@ -110818,7 +110828,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:17.463988"
+    "docs_refreshed_at": "2026-12-04T08:31:13.262965"
   },
   "svilendotorg/unifi": {
     "docs": {
@@ -111043,7 +111053,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:21.440282"
+    "docs_refreshed_at": "2026-12-04T08:31:18.133583"
   },
   "lcp-llp/veeambackup": {
     "docs": {
@@ -111276,7 +111286,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:02.667560"
+    "docs_refreshed_at": "2026-12-04T08:30:51.942157"
   },
   "hetznercloud/hcloud": {
     "docs": {
@@ -111351,6 +111361,36 @@
         {
           "title": "images",
           "slug": "images",
+          "subcategory": ""
+        },
+        {
+          "title": "inference_model",
+          "slug": "inference_model",
+          "subcategory": ""
+        },
+        {
+          "title": "inference_models",
+          "slug": "inference_models",
+          "subcategory": ""
+        },
+        {
+          "title": "inference_token",
+          "slug": "inference_token",
+          "subcategory": ""
+        },
+        {
+          "title": "inference_tokens",
+          "slug": "inference_tokens",
+          "subcategory": ""
+        },
+        {
+          "title": "inference_token_type",
+          "slug": "inference_token_type",
+          "subcategory": ""
+        },
+        {
+          "title": "inference_token_types",
+          "slug": "inference_token_types",
           "subcategory": ""
         },
         {
@@ -111577,6 +111617,11 @@
           "subcategory": ""
         },
         {
+          "title": "inference_token",
+          "slug": "inference_token",
+          "subcategory": ""
+        },
+        {
           "title": "load_balancer",
           "slug": "load_balancer",
           "subcategory": ""
@@ -111698,7 +111743,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:54.901370"
+    "docs_refreshed_at": "2026-12-04T08:30:42.080615"
   },
   "ja-guerrero/iru": {
     "docs": {
@@ -112167,7 +112212,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:56.563865"
+    "docs_refreshed_at": "2026-12-04T08:30:44.096978"
   },
   "public-cloud-wl/aws": {
     "docs": {
@@ -124133,7 +124178,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:12.712442"
+    "docs_refreshed_at": "2026-12-04T08:31:07.108706"
   },
   "rubrikinc/polaris": {
     "docs": {
@@ -124403,6 +124448,11 @@
         {
           "title": "Upgrade Guide: v1.12.0",
           "slug": "upgrade_guide_v1.12.0",
+          "subcategory": ""
+        },
+        {
+          "title": "Upgrade Guide: v1.13.0",
+          "slug": "upgrade_guide_v1.13.0",
           "subcategory": ""
         },
         {
@@ -124718,7 +124768,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:15.720657"
+    "docs_refreshed_at": "2026-12-04T08:31:11.072142"
   },
   "rubrikinc/rubrik": {
     "docs": {
@@ -124791,6 +124841,11 @@
         {
           "title": "azure_key_manager",
           "slug": "azure_key_manager",
+          "subcategory": ""
+        },
+        {
+          "title": "azure_management_group_hierarchy",
+          "slug": "azure_management_group_hierarchy",
           "subcategory": ""
         },
         {
@@ -124978,6 +125033,11 @@
         {
           "title": "Upgrade Guide: v1.12.0",
           "slug": "upgrade_guide_v1.12.0",
+          "subcategory": ""
+        },
+        {
+          "title": "Upgrade Guide: v1.13.0",
+          "slug": "upgrade_guide_v1.13.0",
           "subcategory": ""
         },
         {
@@ -125187,6 +125247,11 @@
           "subcategory": ""
         },
         {
+          "title": "azure_management_group",
+          "slug": "azure_management_group",
+          "subcategory": ""
+        },
+        {
           "title": "azure_private_container_registry",
           "slug": "azure_private_container_registry",
           "subcategory": ""
@@ -125348,7 +125413,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:16.051318"
+    "docs_refreshed_at": "2026-12-04T08:31:11.479561"
   },
   "dmalch/genealogy": {
     "docs": {
@@ -125411,7 +125476,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:46.408891"
+    "docs_refreshed_at": "2026-12-04T08:30:31.741772"
   },
   "Vivicta-SC/ocp": {
     "docs": {
@@ -125494,7 +125559,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:35.043066"
+    "docs_refreshed_at": "2026-12-04T08:30:17.875256"
   },
   "compunet-cloud/azurefilesacl": {
     "docs": {
@@ -125525,7 +125590,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:42.069397"
+    "docs_refreshed_at": "2026-12-04T08:30:26.411203"
   },
   "day0-sandbox/azavd": {
     "docs": {
@@ -125556,7 +125621,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:44.396636"
+    "docs_refreshed_at": "2026-12-04T08:30:29.298398"
   },
   "day0-sandbox/azurefilesacl": {
     "docs": {
@@ -125587,7 +125652,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:44.724985"
+    "docs_refreshed_at": "2026-12-04T08:30:29.698201"
   },
   "fianulabs/fianu": {
     "docs": {
@@ -125750,7 +125815,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:50.916283"
+    "docs_refreshed_at": "2026-12-04T08:30:37.248049"
   },
   "nomatronio/nomatron": {
     "docs": {
@@ -125990,7 +126055,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:07.369022"
+    "docs_refreshed_at": "2026-12-04T08:30:59.257879"
   },
   "PaloAltoNetworks/scm": {
     "docs": {
@@ -128203,7 +128268,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:32.067884"
+    "docs_refreshed_at": "2026-12-04T08:30:14.280688"
   },
   "gringolito/ansible": {
     "docs": {
@@ -128273,7 +128338,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:52.570559"
+    "docs_refreshed_at": "2026-12-04T08:30:39.264832"
   },
   "pexip/infinity": {
     "docs": {
@@ -128683,7 +128748,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:10.985179"
+    "docs_refreshed_at": "2026-12-04T08:31:04.448168"
   },
   "we-work-in-the-cloud/nullcloud": {
     "docs": {
@@ -128818,7 +128883,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:26.809229"
+    "docs_refreshed_at": "2026-12-04T08:31:25.101945"
   },
   "elastic/elasticstack": {
     "docs": {
@@ -129675,7 +129740,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:48.399615"
+    "docs_refreshed_at": "2026-12-04T08:30:34.165208"
   },
   "WebedMJ/azureactions": {
     "docs": {
@@ -129704,7 +129769,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:35.369627"
+    "docs_refreshed_at": "2026-12-04T08:30:18.277068"
   },
   "public-cloud-wl/google": {
     "docs": {
@@ -137921,7 +137986,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:20.408109"
+    "docs_refreshed_at": "2026-12-04T08:29:59.228699"
   },
   "cloudcenmax/cloudcenmax": {
     "docs": {
@@ -137974,7 +138039,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:40.726808"
+    "docs_refreshed_at": "2026-12-04T08:30:24.736574"
   },
   "ionos-cloud/ionoscloud": {
     "docs": {
@@ -138964,7 +139029,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:55.896808"
+    "docs_refreshed_at": "2026-12-04T08:30:43.300455"
   },
   "536tech/daytona": {
     "docs": {
@@ -140370,7 +140435,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:33.066308"
+    "docs_refreshed_at": "2026-12-04T08:30:15.479692"
   },
   "gringolito/zabbix": {
     "docs": {
@@ -140573,7 +140638,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:52.902444"
+    "docs_refreshed_at": "2026-12-04T08:30:39.658376"
   },
   "samiracho/glitchtip": {
     "docs": {
@@ -140711,7 +140776,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:16.799028"
+    "docs_refreshed_at": "2026-12-04T08:31:12.390564"
   },
   "DrFaust92/airflow": {
     "docs": {
@@ -140819,7 +140884,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:23.755949"
+    "docs_refreshed_at": "2026-12-04T08:30:04.351368"
   },
   "jarneson33/komodo": {
     "docs": {
@@ -141242,7 +141307,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:57.968415"
+    "docs_refreshed_at": "2026-12-04T08:30:45.807152"
   },
   "kakaoenterprise/kakaocloud": {
     "docs": {
@@ -141897,7 +141962,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:59.633880"
+    "docs_refreshed_at": "2026-12-04T08:30:47.877846"
   },
   "IBM-Cloud/ibm": {
     "docs": {
@@ -149272,7 +149337,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:26.769407"
+    "docs_refreshed_at": "2026-12-04T08:30:08.041915"
   },
   "damhau/scm": {
     "docs": {
@@ -151485,7 +151550,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:43.410964"
+    "docs_refreshed_at": "2026-12-04T08:30:28.057898"
   },
   "jamesbraid/unifi": {
     "docs": {
@@ -151920,7 +151985,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:57.276687"
+    "docs_refreshed_at": "2026-12-04T08:30:44.968510"
   },
   "nicole-ashley/matomo": {
     "docs": {
@@ -152343,7 +152408,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:07.036584"
+    "docs_refreshed_at": "2026-12-04T08:30:58.776528"
   },
   "sky-cloak/skycloak": {
     "docs": {
@@ -152476,6 +152541,11 @@
           "subcategory": ""
         },
         {
+          "title": "project",
+          "slug": "project",
+          "subcategory": ""
+        },
+        {
           "title": "realm_group_members",
           "slug": "realm_group_members",
           "subcategory": ""
@@ -152518,6 +152588,18 @@
         {
           "title": "webhook_subscriptions",
           "slug": "webhook_subscriptions",
+          "subcategory": ""
+        },
+        {
+          "title": "workspace_api_key",
+          "slug": "workspace_api_key",
+          "subcategory": ""
+        }
+      ],
+      "ephemeral-resources": [
+        {
+          "title": "workspace_api_key",
+          "slug": "workspace_api_key",
           "subcategory": ""
         }
       ],
@@ -152640,6 +152722,11 @@
           "subcategory": ""
         },
         {
+          "title": "project",
+          "slug": "project",
+          "subcategory": ""
+        },
+        {
           "title": "realm",
           "slug": "realm",
           "subcategory": ""
@@ -152698,10 +152785,15 @@
           "title": "webhook_subscription",
           "slug": "webhook_subscription",
           "subcategory": ""
+        },
+        {
+          "title": "workspace_api_key",
+          "slug": "workspace_api_key",
+          "subcategory": ""
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:18.462333"
+    "docs_refreshed_at": "2026-12-04T08:31:14.483420"
   },
   "FelGel/mongodb": {
     "docs": {
@@ -152757,7 +152849,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:25.064815"
+    "docs_refreshed_at": "2026-12-04T08:30:05.956907"
   },
   "kmaris/nerdctl": {
     "docs": {
@@ -152902,7 +152994,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:00.630827"
+    "docs_refreshed_at": "2026-12-04T08:30:49.070363"
   },
   "kosli-dev/kosli": {
     "docs": {
@@ -153055,7 +153147,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:00.967809"
+    "docs_refreshed_at": "2026-12-04T08:30:49.474703"
   },
   "DrFaust92/mapbox": {
     "docs": {
@@ -153088,7 +153180,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:24.408555"
+    "docs_refreshed_at": "2026-12-04T08:30:05.162999"
   },
   "devops-rob/terracurl": {
     "docs": {
@@ -153160,7 +153252,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:46.078995"
+    "docs_refreshed_at": "2026-12-04T08:30:31.343573"
   },
   "gitpod-io/ona": {
     "docs": {
@@ -153567,7 +153659,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:52.243380"
+    "docs_refreshed_at": "2026-12-04T08:30:38.867861"
   },
   "ioplane/powerdns": {
     "docs": {
@@ -153734,7 +153826,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:56.232319"
+    "docs_refreshed_at": "2026-12-04T08:30:43.699562"
   },
   "stripe/stripe": {
     "docs": {
@@ -154087,7 +154179,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:21.114821"
+    "docs_refreshed_at": "2026-12-04T08:31:17.739400"
   },
   "terraform-ibm/powerhmc": {
     "docs": {
@@ -154187,7 +154279,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:22.167683"
+    "docs_refreshed_at": "2026-12-04T08:31:19.017686"
   },
   "andrefaria24/sailpoint-isc": {
     "docs": {
@@ -154400,7 +154492,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:36.443426"
+    "docs_refreshed_at": "2026-12-04T08:30:19.553207"
   },
   "comradesharf/hostinger": {
     "docs": {
@@ -154590,7 +154682,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:42.396516"
+    "docs_refreshed_at": "2026-12-04T08:30:26.814259"
   },
   "latitudesh/latitudesh": {
     "docs": {
@@ -154872,7 +154964,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:02.330169"
+    "docs_refreshed_at": "2026-12-04T08:30:51.542302"
   },
   "vhco-pro/stackweaver": {
     "docs": {
@@ -155342,7 +155434,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:25.488083"
+    "docs_refreshed_at": "2026-12-04T08:31:23.047373"
   },
   "vivantel/paddle": {
     "docs": {
@@ -155509,7 +155601,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:26.146060"
+    "docs_refreshed_at": "2026-12-04T08:31:23.894792"
   },
   "BunnyWay/bunnynet": {
     "docs": {
@@ -155717,7 +155809,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:21.414175"
+    "docs_refreshed_at": "2026-12-04T08:30:00.598797"
   },
   "JUSTINWMYLES/spacetraders": {
     "docs": {
@@ -156052,7 +156144,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:27.744248"
+    "docs_refreshed_at": "2026-12-04T08:30:08.986491"
   },
   "clumio-code/clumio": {
     "docs": {
@@ -156287,7 +156379,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:41.735295"
+    "docs_refreshed_at": "2026-12-04T08:30:26.020035"
   },
   "davidsonjon/identitynow": {
     "docs": {
@@ -156585,7 +156677,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:44.071751"
+    "docs_refreshed_at": "2026-12-04T08:30:28.893276"
   },
   "michaelkosir/utils": {
     "docs": {
@@ -156604,7 +156696,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:05.058422"
+    "docs_refreshed_at": "2026-12-04T08:30:55.164836"
   },
   "mwalser/iothub": {
     "docs": {
@@ -156788,7 +156880,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:06.381083"
+    "docs_refreshed_at": "2026-12-04T08:30:57.403506"
   },
   "JUSTINWMYLES/gigavuecore": {
     "docs": {
@@ -162817,7 +162909,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:27.138286"
+    "docs_refreshed_at": "2026-12-04T08:30:08.583149"
   },
   "dash0hq/dash0": {
     "docs": {
@@ -162947,7 +163039,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:43.739828"
+    "docs_refreshed_at": "2026-12-04T08:30:28.456585"
   },
   "gocommunity-io/dockerd": {
     "docs": {
@@ -163151,7 +163243,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:01.994709"
+    "docs_refreshed_at": "2026-12-04T08:30:51.137760"
   },
   "securitls/securitls": {
     "docs": {
@@ -163207,7 +163299,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:17.796693"
+    "docs_refreshed_at": "2026-12-04T08:31:13.669697"
   },
   "smallstep/step-ca-pro": {
     "docs": {
@@ -163243,7 +163335,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:18.786841"
+    "docs_refreshed_at": "2026-12-04T08:31:14.932535"
   },
   "f5-sales-demo/xcsh": {
     "docs": {
@@ -170435,7 +170527,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:49.921109"
+    "docs_refreshed_at": "2026-12-04T08:30:35.983411"
   },
   "CMDennis/easydns": {
     "docs": {
@@ -170645,7 +170737,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:21.743522"
+    "docs_refreshed_at": "2026-12-04T08:30:00.989992"
   },
   "svanrossem/hcloud": {
     "docs": {
@@ -171647,7 +171739,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:19.748309"
+    "docs_refreshed_at": "2026-12-04T08:29:58.427669"
   },
   "Luiggi33/dummybar": {
     "docs": {
@@ -171694,7 +171786,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:30.711364"
+    "docs_refreshed_at": "2026-12-04T08:30:12.625564"
   },
   "Luiggi33/dummyfoo": {
     "docs": {
@@ -171741,7 +171833,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:31.041709"
+    "docs_refreshed_at": "2026-12-04T08:30:13.017074"
   },
   "emqx/emqxcloud": {
     "docs": {
@@ -171834,7 +171926,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:49.378469"
+    "docs_refreshed_at": "2026-12-04T08:30:35.347773"
   },
   "fastly/fastly-beta": {
     "docs": {
@@ -173206,7 +173298,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:50.588032"
+    "docs_refreshed_at": "2026-12-04T08:30:36.852301"
   },
   "jamf/jamfplatform": {
     "docs": {
@@ -175210,7 +175302,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:57.631531"
+    "docs_refreshed_at": "2026-12-04T08:30:45.403946"
   },
   "kreuzwenker/docker": {
     "docs": {
@@ -175384,7 +175476,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:10.656802"
+    "docs_refreshed_at": "2026-12-04T08:31:04.045452"
   },
   "tencentcloudstack/tencentcloud": {
     "docs": {
@@ -176425,6 +176517,11 @@
           "title": "cos_vector_indexes",
           "slug": "cos_vector_indexes",
           "subcategory": "Cloud Object Storage(COS)"
+        },
+        {
+          "title": "csip_check_view_risks",
+          "slug": "csip_check_view_risks",
+          "subcategory": "CSIP"
         },
         {
           "title": "css_backup_stream",
@@ -187229,7 +187326,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:21.837687"
+    "docs_refreshed_at": "2026-12-04T08:31:18.623231"
   },
   "TwilightCoders/truenas": {
     "docs": {
@@ -187791,7 +187888,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:34.721877"
+    "docs_refreshed_at": "2026-12-04T08:30:17.462606"
   },
   "rapid7/rapid7": {
     "docs": {
@@ -187907,7 +188004,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:13.699716"
+    "docs_refreshed_at": "2026-12-04T08:31:08.653922"
   },
   "CiscoDevNet/meraki": {
     "docs": {
@@ -190247,7 +190344,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:22.427804"
+    "docs_refreshed_at": "2026-12-04T08:30:02.023740"
   },
   "EyevinnOSC/osc": {
     "docs": {
@@ -191192,7 +191289,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:24.735485"
+    "docs_refreshed_at": "2026-12-04T08:30:05.559835"
   },
   "freefair/semaphore-ex": {
     "docs": {
@@ -192167,7 +192264,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:51.910110"
+    "docs_refreshed_at": "2026-12-04T08:30:38.468271"
   },
   "markddavidoff/unifi": {
     "docs": {
@@ -192522,7 +192619,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:04.056548"
+    "docs_refreshed_at": "2026-12-04T08:30:53.693004"
   },
   "redpanda-data/redpanda": {
     "docs": {
@@ -192685,7 +192782,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:14.036627"
+    "docs_refreshed_at": "2026-12-04T08:31:09.060192"
   },
   "truenas/truenas": {
     "docs": {
@@ -194162,7 +194259,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:23.201153"
+    "docs_refreshed_at": "2026-12-04T08:31:20.222480"
   },
   "blechschmidt/sysutils": {
     "docs": {
@@ -194481,7 +194578,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:39.070640"
+    "docs_refreshed_at": "2026-12-04T08:30:22.731289"
   },
   "devs-ibee/ibee": {
     "docs": {
@@ -194946,11 +195043,31 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:49.046295"
+    "docs_refreshed_at": "2026-12-04T08:30:34.948587"
   },
   "lettermint/lettermint": {
     "docs": {
       "actions": [
+        {
+          "title": "activate_domain_dkim_upgrade",
+          "slug": "activate_domain_dkim_upgrade",
+          "subcategory": ""
+        },
+        {
+          "title": "cancel_domain_dkim_upgrade",
+          "slug": "cancel_domain_dkim_upgrade",
+          "subcategory": ""
+        },
+        {
+          "title": "rotate_domain_dkim_key",
+          "slug": "rotate_domain_dkim_key",
+          "subcategory": ""
+        },
+        {
+          "title": "start_domain_dkim_upgrade",
+          "slug": "start_domain_dkim_upgrade",
+          "subcategory": ""
+        },
         {
           "title": "verify_domain_dns",
           "slug": "verify_domain_dns",
@@ -194959,6 +195076,11 @@
         {
           "title": "verify_domain_dns_record",
           "slug": "verify_domain_dns_record",
+          "subcategory": ""
+        },
+        {
+          "title": "verify_project_tracking_domain",
+          "slug": "verify_project_tracking_domain",
           "subcategory": ""
         },
         {
@@ -194984,6 +195106,11 @@
           "subcategory": ""
         },
         {
+          "title": "project_api_tokens",
+          "slug": "project_api_tokens",
+          "subcategory": ""
+        },
+        {
           "title": "projects",
           "slug": "projects",
           "subcategory": ""
@@ -194994,6 +195121,11 @@
           "subcategory": ""
         },
         {
+          "title": "route_inbound_rules",
+          "slug": "route_inbound_rules",
+          "subcategory": ""
+        },
+        {
           "title": "routes",
           "slug": "routes",
           "subcategory": ""
@@ -195001,6 +195133,26 @@
         {
           "title": "team",
           "slug": "team",
+          "subcategory": ""
+        },
+        {
+          "title": "team_api_tokens",
+          "slug": "team_api_tokens",
+          "subcategory": ""
+        },
+        {
+          "title": "team_invites",
+          "slug": "team_invites",
+          "subcategory": ""
+        },
+        {
+          "title": "team_members",
+          "slug": "team_members",
+          "subcategory": ""
+        },
+        {
+          "title": "team_roles",
+          "slug": "team_roles",
           "subcategory": ""
         },
         {
@@ -195024,6 +195176,11 @@
           "title": "Release process",
           "slug": "releasing",
           "subcategory": ""
+        },
+        {
+          "title": "Custom tracking domain setup",
+          "slug": "tracking-domain",
+          "subcategory": ""
         }
       ],
       "overview": [
@@ -195045,8 +195202,43 @@
           "subcategory": ""
         },
         {
+          "title": "project_api_token",
+          "slug": "project_api_token",
+          "subcategory": ""
+        },
+        {
+          "title": "project_tracking_domain",
+          "slug": "project_tracking_domain",
+          "subcategory": ""
+        },
+        {
           "title": "route",
           "slug": "route",
+          "subcategory": ""
+        },
+        {
+          "title": "route_inbound_rule",
+          "slug": "route_inbound_rule",
+          "subcategory": ""
+        },
+        {
+          "title": "team_api_token",
+          "slug": "team_api_token",
+          "subcategory": ""
+        },
+        {
+          "title": "team_invite",
+          "slug": "team_invite",
+          "subcategory": ""
+        },
+        {
+          "title": "team_member",
+          "slug": "team_member",
+          "subcategory": ""
+        },
+        {
+          "title": "team_role",
+          "slug": "team_role",
           "subcategory": ""
         },
         {
@@ -195056,7 +195248,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:02.998930"
+    "docs_refreshed_at": "2026-12-04T08:30:52.339752"
   },
   "turfbuild/kubewait": {
     "docs": {
@@ -195075,7 +195267,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:23.525386"
+    "docs_refreshed_at": "2026-12-04T08:31:20.618253"
   },
   "armitageee/kafka": {
     "docs": {
@@ -195125,6 +195317,11 @@
         {
           "title": "AWS MSK Integration Guide",
           "slug": "aws-msk-integration",
+          "subcategory": ""
+        },
+        {
+          "title": "Migrating from Mongey/kafka",
+          "slug": "migrating-from-mongey",
           "subcategory": ""
         },
         {
@@ -195205,7 +195402,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:37.430413"
+    "docs_refreshed_at": "2026-12-04T08:30:20.737995"
   },
   "kestra-io/kestra": {
     "docs": {
@@ -195480,7 +195677,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:00.301094"
+    "docs_refreshed_at": "2026-12-04T08:30:48.671679"
   },
   "northpolesec/nps": {
     "docs": {
@@ -195641,7 +195838,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:07.697202"
+    "docs_refreshed_at": "2026-12-04T08:30:59.650919"
   },
   "ringdas/das": {
     "docs": {
@@ -196376,7 +196573,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:15.381283"
+    "docs_refreshed_at": "2026-12-04T08:31:10.671616"
   },
   "aliyun/alicloud": {
     "docs": {
@@ -206830,7 +207027,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:36.116347"
+    "docs_refreshed_at": "2026-12-04T08:30:19.160702"
   },
   "denisyfrolov/unifi": {
     "docs": {
@@ -207185,7 +207382,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:45.383117"
+    "docs_refreshed_at": "2026-12-04T08:30:30.506588"
   },
   "faradayio/faraday": {
     "docs": {
@@ -207331,7 +207528,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:50.253231"
+    "docs_refreshed_at": "2026-12-04T08:30:36.427860"
   },
   "infobloxopen/infoblox": {
     "docs": {
@@ -209243,7 +209440,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:58.641624"
+    "docs_refreshed_at": "2026-12-04T08:30:46.673167"
   },
   "platform9/pcd": {
     "docs": {
@@ -209833,7 +210030,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:11.644465"
+    "docs_refreshed_at": "2026-12-04T08:31:05.787364"
   },
   "rfdrew/homarr": {
     "docs": {
@@ -209983,7 +210180,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:14.368388"
+    "docs_refreshed_at": "2026-12-04T08:31:09.468261"
   },
   "dmcphearson/iru": {
     "docs": {
@@ -210173,7 +210370,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:46.735632"
+    "docs_refreshed_at": "2026-12-04T08:30:32.142151"
   },
   "implemaab/s4communication": {
     "docs": {
@@ -210261,7 +210458,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:55.556177"
+    "docs_refreshed_at": "2026-12-04T08:30:42.872409"
   },
   "usespotlightai/spotlight": {
     "docs": {
@@ -210426,7 +210623,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:24.177991"
+    "docs_refreshed_at": "2026-12-04T08:31:21.428404"
   },
   "HuberyChen1/cdnpro": {
     "docs": {
@@ -210509,7 +210706,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:26.380421"
+    "docs_refreshed_at": "2026-12-04T08:30:07.583918"
   },
   "dodopayments/dodopayments": {
     "docs": {
@@ -210778,7 +210975,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:47.062544"
+    "docs_refreshed_at": "2026-12-04T08:30:32.539474"
   },
   "hashicorp-dev-advocates/pathfinder": {
     "docs": {
@@ -210841,7 +211038,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:53.561975"
+    "docs_refreshed_at": "2026-12-04T08:30:40.454504"
   },
   "k0rdent/k0rdent": {
     "docs": {
@@ -211190,7 +211387,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:59.299212"
+    "docs_refreshed_at": "2026-12-04T08:30:47.474684"
   },
   "ottramst/vaultwarden": {
     "docs": {
@@ -211395,7 +211592,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:10.331876"
+    "docs_refreshed_at": "2026-12-04T08:31:03.646563"
   },
   "pflege-de-labs/shopify": {
     "docs": {
@@ -211715,7 +211912,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:11.313015"
+    "docs_refreshed_at": "2026-12-04T08:31:04.849367"
   },
   "pushsecurity/pushsecurity": {
     "docs": {
@@ -211990,7 +212187,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:13.039524"
+    "docs_refreshed_at": "2026-12-04T08:31:07.505375"
   },
   "rfdrew/kopia": {
     "docs": {
@@ -212097,7 +212294,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:14.695111"
+    "docs_refreshed_at": "2026-12-04T08:31:09.871441"
   },
   "smoketurner/discord": {
     "docs": {
@@ -212743,7 +212940,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:19.449108"
+    "docs_refreshed_at": "2026-12-04T08:31:15.748066"
   },
   "varnish/varnish": {
     "docs": {
@@ -212816,7 +213013,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:24.500298"
+    "docs_refreshed_at": "2026-12-04T08:31:21.843176"
   },
   "workplace-as-code/msexchangeonline": {
     "docs": {
@@ -213696,7 +213893,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:27.145297"
+    "docs_refreshed_at": "2026-12-04T08:31:25.507614"
   },
   "workplace-as-code/msexchangeserver": {
     "docs": {
@@ -214471,7 +214668,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:27.488263"
+    "docs_refreshed_at": "2026-12-04T08:31:25.953889"
   },
   "workplace-as-code/msteams": {
     "docs": {
@@ -214841,7 +215038,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:27.818857"
+    "docs_refreshed_at": "2026-12-04T08:31:26.351041"
   },
   "pubg/arcane": {
     "docs": {
@@ -214906,7 +215103,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:12.304988"
+    "docs_refreshed_at": "2026-12-04T08:31:06.609321"
   },
   "smoketurner/apple": {
     "docs": {
@@ -216169,7 +216366,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:19.120991"
+    "docs_refreshed_at": "2026-12-04T08:31:15.341191"
   },
   "sntns/nemo": {
     "docs": {
@@ -216229,7 +216426,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:19.787263"
+    "docs_refreshed_at": "2026-12-04T08:31:16.144159"
   },
   "JerryBalmer1/docker": {
     "docs": {
@@ -216960,7 +217157,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:29.070584"
+    "docs_refreshed_at": "2026-12-04T08:30:10.638433"
   },
   "JerryBalmer1/gns3": {
     "docs": {
@@ -217082,7 +217279,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:29.397243"
+    "docs_refreshed_at": "2026-12-04T08:30:11.038552"
   },
   "Labbs/linux": {
     "docs": {
@@ -217265,7 +217462,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:29.724367"
+    "docs_refreshed_at": "2026-12-04T08:30:11.441802"
   },
   "cloudflare/cloudflare": {
     "docs": {
@@ -221260,7 +221457,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:41.074183"
+    "docs_refreshed_at": "2026-12-04T08:30:25.193319"
   },
   "dwhoban/op": {
     "docs": {
@@ -221435,7 +221632,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:47.715136"
+    "docs_refreshed_at": "2026-12-04T08:30:33.333466"
   },
   "hornc-greedy/netcup": {
     "docs": {
@@ -221862,7 +222059,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:55.229168"
+    "docs_refreshed_at": "2026-12-04T08:30:42.483116"
   },
   "mileweb/cdnpro": {
     "docs": {
@@ -221945,7 +222142,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:05.389333"
+    "docs_refreshed_at": "2026-12-04T08:30:56.178246"
   },
   "onetsolutions-net/onetsolutions": {
     "docs": {
@@ -222263,7 +222460,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:09.020382"
+    "docs_refreshed_at": "2026-12-04T08:31:01.390535"
   },
   "siimrebane/waldur": {
     "docs": {
@@ -222673,7 +222870,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:18.130484"
+    "docs_refreshed_at": "2026-12-04T08:31:14.074076"
   },
   "strettch-cloud/strettchcloud": {
     "docs": {
@@ -222736,7 +222933,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:20.769779"
+    "docs_refreshed_at": "2026-12-04T08:31:17.334812"
   },
   "vercel/vercel": {
     "docs": {
@@ -222952,6 +223149,11 @@
           "subcategory": ""
         },
         {
+          "title": "project_static_ips",
+          "slug": "project_static_ips",
+          "subcategory": ""
+        },
+        {
           "title": "shareable_link",
           "slug": "shareable_link",
           "subcategory": ""
@@ -222979,6 +223181,13 @@
         {
           "title": "vcr_repository",
           "slug": "vcr_repository",
+          "subcategory": ""
+        }
+      ],
+      "guides": [
+        {
+          "title": "Adopt existing Vercel projects",
+          "slug": "adopt-existing-projects",
           "subcategory": ""
         }
       ],
@@ -223323,6 +223532,11 @@
           "subcategory": ""
         },
         {
+          "title": "project_static_ips",
+          "slug": "project_static_ips",
+          "subcategory": ""
+        },
+        {
           "title": "project_tracing",
           "slug": "project_tracing",
           "subcategory": ""
@@ -223389,7 +223603,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:24.831447"
+    "docs_refreshed_at": "2026-12-04T08:31:22.241267"
   },
   "PureStorage-OpenConnect/everpure-azure": {
     "docs": {
@@ -223568,7 +223782,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:32.397561"
+    "docs_refreshed_at": "2026-12-04T08:30:14.675541"
   },
   "bedis-elacheche/convoy": {
     "docs": {
@@ -223663,7 +223877,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:38.742411"
+    "docs_refreshed_at": "2026-12-04T08:30:22.334364"
   },
   "camunda-community-hub/camunda": {
     "docs": {
@@ -223828,7 +224042,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:40.065368"
+    "docs_refreshed_at": "2026-12-04T08:30:23.939117"
   },
   "dwhoban/pve": {
     "docs": {
@@ -225030,7 +225244,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:48.058610"
+    "docs_refreshed_at": "2026-12-04T08:30:33.746223"
   },
   "majkel-hyggio/awscognito": {
     "docs": {
@@ -237741,7 +237955,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:03.730541"
+    "docs_refreshed_at": "2026-12-04T08:30:53.256751"
   },
   "muratcanozdemir/sonarqube": {
     "docs": {
@@ -238160,7 +238374,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:06.056113"
+    "docs_refreshed_at": "2026-12-04T08:30:57.002000"
   },
   "novec-tech-io/harbour": {
     "docs": {
@@ -238203,7 +238417,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:08.023716"
+    "docs_refreshed_at": "2026-12-04T08:31:00.140580"
   },
   "ottramst/defectdojo": {
     "docs": {
@@ -238463,7 +238677,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:10.001051"
+    "docs_refreshed_at": "2026-12-04T08:31:03.241827"
   },
   "rfdrew/pbs": {
     "docs": {
@@ -239155,7 +239369,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:15.023503"
+    "docs_refreshed_at": "2026-12-04T08:31:10.272972"
   },
   "saikumarmadagoni/googlecustom": {
     "docs": {
@@ -248661,7 +248875,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:16.476625"
+    "docs_refreshed_at": "2026-12-04T08:31:11.999105"
   },
   "verge-io/vergeio": {
     "docs": {
@@ -249130,7 +249344,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:25.161912"
+    "docs_refreshed_at": "2026-12-04T08:31:22.647411"
   },
   "Axual/axual": {
     "docs": {
@@ -249450,7 +249664,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:20.736086"
+    "docs_refreshed_at": "2026-12-04T08:29:59.635275"
   },
   "DrFaust92/confluent-schema-registry": {
     "docs": {
@@ -249483,7 +249697,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:24.081184"
+    "docs_refreshed_at": "2026-12-04T08:30:04.752195"
   },
   "baffinbay/threat-protection": {
     "docs": {
@@ -249616,7 +249830,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:38.410690"
+    "docs_refreshed_at": "2026-12-04T08:30:21.933172"
   },
   "oauth42/oauth42": {
     "docs": {
@@ -250924,7 +251138,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:08.360278"
+    "docs_refreshed_at": "2026-12-04T08:31:00.558115"
   },
   "openwrt-iac/uapi": {
     "docs": {
@@ -251501,7 +251715,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:09.350487"
+    "docs_refreshed_at": "2026-12-04T08:31:02.442869"
   },
   "yetlabs/yet": {
     "docs": {
@@ -251799,7 +252013,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:28.148751"
+    "docs_refreshed_at": "2026-12-04T08:31:26.775474"
   },
   "Feng-Brasil/dokploy": {
     "docs": {
@@ -252097,7 +252311,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:25.392350"
+    "docs_refreshed_at": "2026-12-04T08:30:06.350843"
   },
   "Lightfld/lightfield": {
     "docs": {
@@ -252220,7 +252434,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:30.380694"
+    "docs_refreshed_at": "2026-12-04T08:30:12.229862"
   },
   "elephant-evergreen/glinet": {
     "docs": {
@@ -252588,7 +252802,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:42:48.723202"
+    "docs_refreshed_at": "2026-12-04T08:30:34.557139"
   },
   "orion-belt-dev/orionbelt": {
     "docs": {
@@ -252676,7 +252890,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:09.675708"
+    "docs_refreshed_at": "2026-12-04T08:31:02.849132"
   },
   "portainer/portainer": {
     "docs": {
@@ -254430,7 +254644,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:11.978544"
+    "docs_refreshed_at": "2026-12-04T08:31:06.214968"
   },
   "spacelift-io/spacelift": {
     "docs": {
@@ -255083,7 +255297,7 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:20.441995"
+    "docs_refreshed_at": "2026-12-04T08:31:16.950480"
   },
   "zjleblanc/aap": {
     "docs": {
@@ -255166,6 +255380,2791 @@
         }
       ]
     },
-    "docs_refreshed_at": "2026-12-02T02:43:28.481506"
+    "docs_refreshed_at": "2026-12-04T08:31:27.187065"
+  },
+  "netboxlabs/netbox": {
+    "docs": {
+      "data-sources": [
+        {
+          "title": "aggregate",
+          "slug": "aggregate",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "aggregates",
+          "slug": "aggregates",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "asn",
+          "slug": "asn",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "asn_range",
+          "slug": "asn_range",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "asn_ranges",
+          "slug": "asn_ranges",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "asns",
+          "slug": "asns",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "bookmark",
+          "slug": "bookmark",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "bookmarks",
+          "slug": "bookmarks",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "cable",
+          "slug": "cable",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cable_bundle",
+          "slug": "cable_bundle",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cable_bundles",
+          "slug": "cable_bundles",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cables",
+          "slug": "cables",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cable_termination",
+          "slug": "cable_termination",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cable_terminations",
+          "slug": "cable_terminations",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "circuit",
+          "slug": "circuit",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_group",
+          "slug": "circuit_group",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_group_assignment",
+          "slug": "circuit_group_assignment",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_group_assignments",
+          "slug": "circuit_group_assignments",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_groups",
+          "slug": "circuit_groups",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuits",
+          "slug": "circuits",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_termination",
+          "slug": "circuit_termination",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_terminations",
+          "slug": "circuit_terminations",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_type",
+          "slug": "circuit_type",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_types",
+          "slug": "circuit_types",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "cluster",
+          "slug": "cluster",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "cluster_group",
+          "slug": "cluster_group",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "cluster_groups",
+          "slug": "cluster_groups",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "clusters",
+          "slug": "clusters",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "cluster_type",
+          "slug": "cluster_type",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "cluster_types",
+          "slug": "cluster_types",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "config_context",
+          "slug": "config_context",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "config_context_profile",
+          "slug": "config_context_profile",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "config_context_profiles",
+          "slug": "config_context_profiles",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "config_contexts",
+          "slug": "config_contexts",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "config_template",
+          "slug": "config_template",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "config_templates",
+          "slug": "config_templates",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "console_port",
+          "slug": "console_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_ports",
+          "slug": "console_ports",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_port_template",
+          "slug": "console_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_port_templates",
+          "slug": "console_port_templates",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_server_port",
+          "slug": "console_server_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_server_ports",
+          "slug": "console_server_ports",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_server_port_template",
+          "slug": "console_server_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_server_port_templates",
+          "slug": "console_server_port_templates",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "contact",
+          "slug": "contact",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contact_assignment",
+          "slug": "contact_assignment",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contact_assignments",
+          "slug": "contact_assignments",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contact_group",
+          "slug": "contact_group",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contact_groups",
+          "slug": "contact_groups",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contact_role",
+          "slug": "contact_role",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contact_roles",
+          "slug": "contact_roles",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contacts",
+          "slug": "contacts",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "cooling_feed",
+          "slug": "cooling_feed",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_feeds",
+          "slug": "cooling_feeds",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_intake",
+          "slug": "cooling_intake",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_intakes",
+          "slug": "cooling_intakes",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_intake_template",
+          "slug": "cooling_intake_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_intake_templates",
+          "slug": "cooling_intake_templates",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_outflow",
+          "slug": "cooling_outflow",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_outflows",
+          "slug": "cooling_outflows",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_outflow_template",
+          "slug": "cooling_outflow_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_outflow_templates",
+          "slug": "cooling_outflow_templates",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_source",
+          "slug": "cooling_source",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_sources",
+          "slug": "cooling_sources",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "custom_field",
+          "slug": "custom_field",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "custom_field_choice_set",
+          "slug": "custom_field_choice_set",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "custom_field_choice_sets",
+          "slug": "custom_field_choice_sets",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "custom_fields",
+          "slug": "custom_fields",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "custom_link",
+          "slug": "custom_link",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "custom_links",
+          "slug": "custom_links",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "data_file",
+          "slug": "data_file",
+          "subcategory": "Core"
+        },
+        {
+          "title": "data_files",
+          "slug": "data_files",
+          "subcategory": "Core"
+        },
+        {
+          "title": "data_source",
+          "slug": "data_source",
+          "subcategory": "Core"
+        },
+        {
+          "title": "data_sources",
+          "slug": "data_sources",
+          "subcategory": "Core"
+        },
+        {
+          "title": "device",
+          "slug": "device",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_bay",
+          "slug": "device_bay",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_bays",
+          "slug": "device_bays",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_bay_template",
+          "slug": "device_bay_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_bay_templates",
+          "slug": "device_bay_templates",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_interface",
+          "slug": "device_interface",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_interfaces",
+          "slug": "device_interfaces",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_role",
+          "slug": "device_role",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_roles",
+          "slug": "device_roles",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "devices",
+          "slug": "devices",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_type",
+          "slug": "device_type",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_types",
+          "slug": "device_types",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "event_rule",
+          "slug": "event_rule",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "event_rules",
+          "slug": "event_rules",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "export_template",
+          "slug": "export_template",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "export_templates",
+          "slug": "export_templates",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "fhrp_group",
+          "slug": "fhrp_group",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "fhrp_group_assignment",
+          "slug": "fhrp_group_assignment",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "fhrp_group_assignments",
+          "slug": "fhrp_group_assignments",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "fhrp_groups",
+          "slug": "fhrp_groups",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "front_port",
+          "slug": "front_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "front_ports",
+          "slug": "front_ports",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "front_port_template",
+          "slug": "front_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "front_port_templates",
+          "slug": "front_port_templates",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "group",
+          "slug": "group",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "groups",
+          "slug": "groups",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "ike_policies",
+          "slug": "ike_policies",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ike_policy",
+          "slug": "ike_policy",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ike_proposal",
+          "slug": "ike_proposal",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ike_proposals",
+          "slug": "ike_proposals",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "image_attachment",
+          "slug": "image_attachment",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "image_attachments",
+          "slug": "image_attachments",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "interface_template",
+          "slug": "interface_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "interface_templates",
+          "slug": "interface_templates",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "inventory_item",
+          "slug": "inventory_item",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "inventory_item_role",
+          "slug": "inventory_item_role",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "inventory_item_roles",
+          "slug": "inventory_item_roles",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "inventory_items",
+          "slug": "inventory_items",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "inventory_item_template",
+          "slug": "inventory_item_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "inventory_item_templates",
+          "slug": "inventory_item_templates",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "ip_address",
+          "slug": "ip_address",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "ip_addresses",
+          "slug": "ip_addresses",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "ip_range",
+          "slug": "ip_range",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "ip_ranges",
+          "slug": "ip_ranges",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "ipsec_policies",
+          "slug": "ipsec_policies",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ipsec_policy",
+          "slug": "ipsec_policy",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ipsec_profile",
+          "slug": "ipsec_profile",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ipsec_profiles",
+          "slug": "ipsec_profiles",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ipsec_proposal",
+          "slug": "ipsec_proposal",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ipsec_proposals",
+          "slug": "ipsec_proposals",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "job",
+          "slug": "job",
+          "subcategory": "Core"
+        },
+        {
+          "title": "jobs",
+          "slug": "jobs",
+          "subcategory": "Core"
+        },
+        {
+          "title": "journal_entries",
+          "slug": "journal_entries",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "journal_entry",
+          "slug": "journal_entry",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "l2vpn",
+          "slug": "l2vpn",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "l2vpns",
+          "slug": "l2vpns",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "l2vpn_termination",
+          "slug": "l2vpn_termination",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "l2vpn_terminations",
+          "slug": "l2vpn_terminations",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "location",
+          "slug": "location",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "locations",
+          "slug": "locations",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "mac_address",
+          "slug": "mac_address",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "mac_addresses",
+          "slug": "mac_addresses",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "manufacturer",
+          "slug": "manufacturer",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "manufacturers",
+          "slug": "manufacturers",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module",
+          "slug": "module",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_bay",
+          "slug": "module_bay",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_bays",
+          "slug": "module_bays",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_bay_template",
+          "slug": "module_bay_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_bay_templates",
+          "slug": "module_bay_templates",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_bay_type",
+          "slug": "module_bay_type",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_bay_types",
+          "slug": "module_bay_types",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "modules",
+          "slug": "modules",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_type",
+          "slug": "module_type",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_type_profile",
+          "slug": "module_type_profile",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_type_profiles",
+          "slug": "module_type_profiles",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_types",
+          "slug": "module_types",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "notification",
+          "slug": "notification",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "notification_group",
+          "slug": "notification_group",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "notification_groups",
+          "slug": "notification_groups",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "notifications",
+          "slug": "notifications",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "object_change",
+          "slug": "object_change",
+          "subcategory": "Core"
+        },
+        {
+          "title": "object_changes",
+          "slug": "object_changes",
+          "subcategory": "Core"
+        },
+        {
+          "title": "owner",
+          "slug": "owner",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "owner_group",
+          "slug": "owner_group",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "owner_groups",
+          "slug": "owner_groups",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "owners",
+          "slug": "owners",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "permission",
+          "slug": "permission",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "permissions",
+          "slug": "permissions",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "platform",
+          "slug": "platform",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "platforms",
+          "slug": "platforms",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_feed",
+          "slug": "power_feed",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_feeds",
+          "slug": "power_feeds",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_outlet",
+          "slug": "power_outlet",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_outlets",
+          "slug": "power_outlets",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_outlet_template",
+          "slug": "power_outlet_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_outlet_templates",
+          "slug": "power_outlet_templates",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_panel",
+          "slug": "power_panel",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_panels",
+          "slug": "power_panels",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_port",
+          "slug": "power_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_ports",
+          "slug": "power_ports",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_port_template",
+          "slug": "power_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_port_templates",
+          "slug": "power_port_templates",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "prefix",
+          "slug": "prefix",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "prefixes",
+          "slug": "prefixes",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "provider",
+          "slug": "provider",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "provider_account",
+          "slug": "provider_account",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "provider_accounts",
+          "slug": "provider_accounts",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "provider_network",
+          "slug": "provider_network",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "provider_networks",
+          "slug": "provider_networks",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "providers",
+          "slug": "providers",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "rack",
+          "slug": "rack",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_group",
+          "slug": "rack_group",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_groups",
+          "slug": "rack_groups",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_reservation",
+          "slug": "rack_reservation",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_reservations",
+          "slug": "rack_reservations",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_role",
+          "slug": "rack_role",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_roles",
+          "slug": "rack_roles",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "racks",
+          "slug": "racks",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_type",
+          "slug": "rack_type",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_types",
+          "slug": "rack_types",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rear_port",
+          "slug": "rear_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rear_ports",
+          "slug": "rear_ports",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rear_port_template",
+          "slug": "rear_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rear_port_templates",
+          "slug": "rear_port_templates",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "region",
+          "slug": "region",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "regions",
+          "slug": "regions",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rir",
+          "slug": "rir",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "rirs",
+          "slug": "rirs",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "role",
+          "slug": "role",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "roles",
+          "slug": "roles",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "route_target",
+          "slug": "route_target",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "route_targets",
+          "slug": "route_targets",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "saved_filter",
+          "slug": "saved_filter",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "saved_filters",
+          "slug": "saved_filters",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "script",
+          "slug": "script",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "scripts",
+          "slug": "scripts",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "service",
+          "slug": "service",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "services",
+          "slug": "services",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "service_template",
+          "slug": "service_template",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "service_templates",
+          "slug": "service_templates",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "site",
+          "slug": "site",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "site_group",
+          "slug": "site_group",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "site_groups",
+          "slug": "site_groups",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "sites",
+          "slug": "sites",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "subscription",
+          "slug": "subscription",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "subscriptions",
+          "slug": "subscriptions",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "table_config",
+          "slug": "table_config",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "table_configs",
+          "slug": "table_configs",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "tag",
+          "slug": "tag",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "tagged_object",
+          "slug": "tagged_object",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "tagged_objects",
+          "slug": "tagged_objects",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "tags",
+          "slug": "tags",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "tenant",
+          "slug": "tenant",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "tenant_group",
+          "slug": "tenant_group",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "tenant_groups",
+          "slug": "tenant_groups",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "tenants",
+          "slug": "tenants",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "token",
+          "slug": "token",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "tokens",
+          "slug": "tokens",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "tunnel",
+          "slug": "tunnel",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "tunnel_group",
+          "slug": "tunnel_group",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "tunnel_groups",
+          "slug": "tunnel_groups",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "tunnels",
+          "slug": "tunnels",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "tunnel_termination",
+          "slug": "tunnel_termination",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "tunnel_terminations",
+          "slug": "tunnel_terminations",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "user",
+          "slug": "user",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "users",
+          "slug": "users",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "virtual_chassis",
+          "slug": "virtual_chassis",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "virtual_chassis_list",
+          "slug": "virtual_chassis_list",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "virtual_circuit",
+          "slug": "virtual_circuit",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "virtual_circuits",
+          "slug": "virtual_circuits",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "virtual_circuit_termination",
+          "slug": "virtual_circuit_termination",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "virtual_circuit_terminations",
+          "slug": "virtual_circuit_terminations",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "virtual_circuit_type",
+          "slug": "virtual_circuit_type",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "virtual_circuit_types",
+          "slug": "virtual_circuit_types",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "virtual_device_context",
+          "slug": "virtual_device_context",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "virtual_device_contexts",
+          "slug": "virtual_device_contexts",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "virtual_disk",
+          "slug": "virtual_disk",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_disks",
+          "slug": "virtual_disks",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine",
+          "slug": "virtual_machine",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine_interface",
+          "slug": "virtual_machine_interface",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine_interfaces",
+          "slug": "virtual_machine_interfaces",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machines",
+          "slug": "virtual_machines",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine_type",
+          "slug": "virtual_machine_type",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine_types",
+          "slug": "virtual_machine_types",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "vlan",
+          "slug": "vlan",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlan_group",
+          "slug": "vlan_group",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlan_groups",
+          "slug": "vlan_groups",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlans",
+          "slug": "vlans",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlan_translation_policies",
+          "slug": "vlan_translation_policies",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlan_translation_policy",
+          "slug": "vlan_translation_policy",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlan_translation_rule",
+          "slug": "vlan_translation_rule",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlan_translation_rules",
+          "slug": "vlan_translation_rules",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vrf",
+          "slug": "vrf",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vrfs",
+          "slug": "vrfs",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "webhook",
+          "slug": "webhook",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "webhooks",
+          "slug": "webhooks",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "wireless_lan",
+          "slug": "wireless_lan",
+          "subcategory": "Wireless"
+        },
+        {
+          "title": "wireless_lan_group",
+          "slug": "wireless_lan_group",
+          "subcategory": "Wireless"
+        },
+        {
+          "title": "wireless_lan_groups",
+          "slug": "wireless_lan_groups",
+          "subcategory": "Wireless"
+        },
+        {
+          "title": "wireless_lans",
+          "slug": "wireless_lans",
+          "subcategory": "Wireless"
+        },
+        {
+          "title": "wireless_link",
+          "slug": "wireless_link",
+          "subcategory": "Wireless"
+        },
+        {
+          "title": "wireless_links",
+          "slug": "wireless_links",
+          "subcategory": "Wireless"
+        }
+      ],
+      "guides": [
+        {
+          "title": "API tokens",
+          "slug": "api-tokens",
+          "subcategory": ""
+        },
+        {
+          "title": "Known NetBox issues",
+          "slug": "known-netbox-issues",
+          "subcategory": ""
+        },
+        {
+          "title": "Migrating from e-breuninger/netbox",
+          "slug": "migrating-from-e-breuninger",
+          "subcategory": ""
+        }
+      ],
+      "list-resources": [
+        {
+          "title": "aggregate",
+          "slug": "aggregate",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "asn",
+          "slug": "asn",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "asn_range",
+          "slug": "asn_range",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "bookmark",
+          "slug": "bookmark",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "cable",
+          "slug": "cable",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cable_bundle",
+          "slug": "cable_bundle",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "circuit",
+          "slug": "circuit",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_group",
+          "slug": "circuit_group",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_group_assignment",
+          "slug": "circuit_group_assignment",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_termination",
+          "slug": "circuit_termination",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_type",
+          "slug": "circuit_type",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "cluster",
+          "slug": "cluster",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "cluster_group",
+          "slug": "cluster_group",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "cluster_type",
+          "slug": "cluster_type",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "config_context",
+          "slug": "config_context",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "config_context_profile",
+          "slug": "config_context_profile",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "config_template",
+          "slug": "config_template",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "console_port",
+          "slug": "console_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_port_template",
+          "slug": "console_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_server_port",
+          "slug": "console_server_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_server_port_template",
+          "slug": "console_server_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "contact",
+          "slug": "contact",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contact_assignment",
+          "slug": "contact_assignment",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contact_group",
+          "slug": "contact_group",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contact_role",
+          "slug": "contact_role",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "cooling_feed",
+          "slug": "cooling_feed",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_intake",
+          "slug": "cooling_intake",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_intake_template",
+          "slug": "cooling_intake_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_outflow",
+          "slug": "cooling_outflow",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_outflow_template",
+          "slug": "cooling_outflow_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_source",
+          "slug": "cooling_source",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "custom_field",
+          "slug": "custom_field",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "custom_field_choice_set",
+          "slug": "custom_field_choice_set",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "custom_link",
+          "slug": "custom_link",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "data_source",
+          "slug": "data_source",
+          "subcategory": "Core"
+        },
+        {
+          "title": "device",
+          "slug": "device",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_bay",
+          "slug": "device_bay",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_bay_template",
+          "slug": "device_bay_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_interface",
+          "slug": "device_interface",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_role",
+          "slug": "device_role",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_type",
+          "slug": "device_type",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "event_rule",
+          "slug": "event_rule",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "export_template",
+          "slug": "export_template",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "fhrp_group",
+          "slug": "fhrp_group",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "fhrp_group_assignment",
+          "slug": "fhrp_group_assignment",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "front_port",
+          "slug": "front_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "front_port_template",
+          "slug": "front_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "group",
+          "slug": "group",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "ike_policy",
+          "slug": "ike_policy",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ike_proposal",
+          "slug": "ike_proposal",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "image_attachment",
+          "slug": "image_attachment",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "interface_template",
+          "slug": "interface_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "inventory_item",
+          "slug": "inventory_item",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "inventory_item_role",
+          "slug": "inventory_item_role",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "inventory_item_template",
+          "slug": "inventory_item_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "ip_address",
+          "slug": "ip_address",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "ip_range",
+          "slug": "ip_range",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "ipsec_policy",
+          "slug": "ipsec_policy",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ipsec_profile",
+          "slug": "ipsec_profile",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ipsec_proposal",
+          "slug": "ipsec_proposal",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "journal_entry",
+          "slug": "journal_entry",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "l2vpn",
+          "slug": "l2vpn",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "l2vpn_termination",
+          "slug": "l2vpn_termination",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "location",
+          "slug": "location",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "mac_address",
+          "slug": "mac_address",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "manufacturer",
+          "slug": "manufacturer",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module",
+          "slug": "module",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_bay",
+          "slug": "module_bay",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_bay_template",
+          "slug": "module_bay_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_bay_type",
+          "slug": "module_bay_type",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_type",
+          "slug": "module_type",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_type_profile",
+          "slug": "module_type_profile",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "notification",
+          "slug": "notification",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "notification_group",
+          "slug": "notification_group",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "owner",
+          "slug": "owner",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "owner_group",
+          "slug": "owner_group",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "permission",
+          "slug": "permission",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "platform",
+          "slug": "platform",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_feed",
+          "slug": "power_feed",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_outlet",
+          "slug": "power_outlet",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_outlet_template",
+          "slug": "power_outlet_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_panel",
+          "slug": "power_panel",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_port",
+          "slug": "power_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_port_template",
+          "slug": "power_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "prefix",
+          "slug": "prefix",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "provider",
+          "slug": "provider",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "provider_account",
+          "slug": "provider_account",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "provider_network",
+          "slug": "provider_network",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "rack",
+          "slug": "rack",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_group",
+          "slug": "rack_group",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_reservation",
+          "slug": "rack_reservation",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_role",
+          "slug": "rack_role",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_type",
+          "slug": "rack_type",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rear_port",
+          "slug": "rear_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rear_port_template",
+          "slug": "rear_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "region",
+          "slug": "region",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rir",
+          "slug": "rir",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "role",
+          "slug": "role",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "route_target",
+          "slug": "route_target",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "saved_filter",
+          "slug": "saved_filter",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "service",
+          "slug": "service",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "service_template",
+          "slug": "service_template",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "site",
+          "slug": "site",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "site_group",
+          "slug": "site_group",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "subscription",
+          "slug": "subscription",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "table_config",
+          "slug": "table_config",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "tag",
+          "slug": "tag",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "tenant",
+          "slug": "tenant",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "tenant_group",
+          "slug": "tenant_group",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "token",
+          "slug": "token",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "tunnel",
+          "slug": "tunnel",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "tunnel_group",
+          "slug": "tunnel_group",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "tunnel_termination",
+          "slug": "tunnel_termination",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "user",
+          "slug": "user",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "virtual_chassis",
+          "slug": "virtual_chassis",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "virtual_circuit",
+          "slug": "virtual_circuit",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "virtual_circuit_termination",
+          "slug": "virtual_circuit_termination",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "virtual_circuit_type",
+          "slug": "virtual_circuit_type",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "virtual_device_context",
+          "slug": "virtual_device_context",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "virtual_disk",
+          "slug": "virtual_disk",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine",
+          "slug": "virtual_machine",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine_interface",
+          "slug": "virtual_machine_interface",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine_type",
+          "slug": "virtual_machine_type",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "vlan",
+          "slug": "vlan",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlan_group",
+          "slug": "vlan_group",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlan_translation_policy",
+          "slug": "vlan_translation_policy",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlan_translation_rule",
+          "slug": "vlan_translation_rule",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vrf",
+          "slug": "vrf",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "webhook",
+          "slug": "webhook",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "wireless_lan",
+          "slug": "wireless_lan",
+          "subcategory": "Wireless"
+        },
+        {
+          "title": "wireless_lan_group",
+          "slug": "wireless_lan_group",
+          "subcategory": "Wireless"
+        },
+        {
+          "title": "wireless_link",
+          "slug": "wireless_link",
+          "subcategory": "Wireless"
+        }
+      ],
+      "overview": [
+        {
+          "title": "overview",
+          "slug": "index",
+          "subcategory": ""
+        }
+      ],
+      "resources": [
+        {
+          "title": "aggregate",
+          "slug": "aggregate",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "asn",
+          "slug": "asn",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "asn_range",
+          "slug": "asn_range",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "bookmark",
+          "slug": "bookmark",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "cable",
+          "slug": "cable",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cable_bundle",
+          "slug": "cable_bundle",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "circuit",
+          "slug": "circuit",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_group",
+          "slug": "circuit_group",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_group_assignment",
+          "slug": "circuit_group_assignment",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_termination",
+          "slug": "circuit_termination",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "circuit_type",
+          "slug": "circuit_type",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "cluster",
+          "slug": "cluster",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "cluster_group",
+          "slug": "cluster_group",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "cluster_type",
+          "slug": "cluster_type",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "config_context",
+          "slug": "config_context",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "config_context_profile",
+          "slug": "config_context_profile",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "config_template",
+          "slug": "config_template",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "console_port",
+          "slug": "console_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_port_template",
+          "slug": "console_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_server_port",
+          "slug": "console_server_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "console_server_port_template",
+          "slug": "console_server_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "contact",
+          "slug": "contact",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contact_assignment",
+          "slug": "contact_assignment",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contact_group",
+          "slug": "contact_group",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "contact_role",
+          "slug": "contact_role",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "cooling_feed",
+          "slug": "cooling_feed",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_intake",
+          "slug": "cooling_intake",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_intake_template",
+          "slug": "cooling_intake_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_outflow",
+          "slug": "cooling_outflow",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_outflow_template",
+          "slug": "cooling_outflow_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "cooling_source",
+          "slug": "cooling_source",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "custom_field",
+          "slug": "custom_field",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "custom_field_choice_set",
+          "slug": "custom_field_choice_set",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "custom_link",
+          "slug": "custom_link",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "data_source",
+          "slug": "data_source",
+          "subcategory": "Core"
+        },
+        {
+          "title": "device",
+          "slug": "device",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_bay",
+          "slug": "device_bay",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_bay_template",
+          "slug": "device_bay_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_interface",
+          "slug": "device_interface",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_interface_primary_mac_address",
+          "slug": "device_interface_primary_mac_address",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_oob_ip",
+          "slug": "device_oob_ip",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_primary_ip4",
+          "slug": "device_primary_ip4",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_primary_ip6",
+          "slug": "device_primary_ip6",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_role",
+          "slug": "device_role",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "device_type",
+          "slug": "device_type",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "event_rule",
+          "slug": "event_rule",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "export_template",
+          "slug": "export_template",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "fhrp_group",
+          "slug": "fhrp_group",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "fhrp_group_assignment",
+          "slug": "fhrp_group_assignment",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "front_port",
+          "slug": "front_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "front_port_template",
+          "slug": "front_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "group",
+          "slug": "group",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "ike_policy",
+          "slug": "ike_policy",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ike_proposal",
+          "slug": "ike_proposal",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "image_attachment",
+          "slug": "image_attachment",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "interface_template",
+          "slug": "interface_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "inventory_item",
+          "slug": "inventory_item",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "inventory_item_role",
+          "slug": "inventory_item_role",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "inventory_item_template",
+          "slug": "inventory_item_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "ip_address",
+          "slug": "ip_address",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "ip_range",
+          "slug": "ip_range",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "ipsec_policy",
+          "slug": "ipsec_policy",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ipsec_profile",
+          "slug": "ipsec_profile",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "ipsec_proposal",
+          "slug": "ipsec_proposal",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "journal_entry",
+          "slug": "journal_entry",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "l2vpn",
+          "slug": "l2vpn",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "l2vpn_termination",
+          "slug": "l2vpn_termination",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "location",
+          "slug": "location",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "mac_address",
+          "slug": "mac_address",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "manufacturer",
+          "slug": "manufacturer",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module",
+          "slug": "module",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_bay",
+          "slug": "module_bay",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_bay_template",
+          "slug": "module_bay_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_bay_type",
+          "slug": "module_bay_type",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_type",
+          "slug": "module_type",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "module_type_profile",
+          "slug": "module_type_profile",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "notification",
+          "slug": "notification",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "notification_group",
+          "slug": "notification_group",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "owner",
+          "slug": "owner",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "owner_group",
+          "slug": "owner_group",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "permission",
+          "slug": "permission",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "platform",
+          "slug": "platform",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_feed",
+          "slug": "power_feed",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_outlet",
+          "slug": "power_outlet",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_outlet_template",
+          "slug": "power_outlet_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_panel",
+          "slug": "power_panel",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_port",
+          "slug": "power_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "power_port_template",
+          "slug": "power_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "prefix",
+          "slug": "prefix",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "provider",
+          "slug": "provider",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "provider_account",
+          "slug": "provider_account",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "provider_network",
+          "slug": "provider_network",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "rack",
+          "slug": "rack",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_group",
+          "slug": "rack_group",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_reservation",
+          "slug": "rack_reservation",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_role",
+          "slug": "rack_role",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rack_type",
+          "slug": "rack_type",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rear_port",
+          "slug": "rear_port",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rear_port_template",
+          "slug": "rear_port_template",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "region",
+          "slug": "region",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "rir",
+          "slug": "rir",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "role",
+          "slug": "role",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "route_target",
+          "slug": "route_target",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "saved_filter",
+          "slug": "saved_filter",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "service",
+          "slug": "service",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "service_template",
+          "slug": "service_template",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "site",
+          "slug": "site",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "site_group",
+          "slug": "site_group",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "subscription",
+          "slug": "subscription",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "table_config",
+          "slug": "table_config",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "tag",
+          "slug": "tag",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "tenant",
+          "slug": "tenant",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "tenant_group",
+          "slug": "tenant_group",
+          "subcategory": "Tenancy"
+        },
+        {
+          "title": "token",
+          "slug": "token",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "tunnel",
+          "slug": "tunnel",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "tunnel_group",
+          "slug": "tunnel_group",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "tunnel_termination",
+          "slug": "tunnel_termination",
+          "subcategory": "VPN"
+        },
+        {
+          "title": "user",
+          "slug": "user",
+          "subcategory": "Users and permissions"
+        },
+        {
+          "title": "virtual_chassis",
+          "slug": "virtual_chassis",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "virtual_chassis_master",
+          "slug": "virtual_chassis_master",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "virtual_circuit",
+          "slug": "virtual_circuit",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "virtual_circuit_termination",
+          "slug": "virtual_circuit_termination",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "virtual_circuit_type",
+          "slug": "virtual_circuit_type",
+          "subcategory": "Circuits"
+        },
+        {
+          "title": "virtual_device_context",
+          "slug": "virtual_device_context",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "virtual_device_context_primary_ip4",
+          "slug": "virtual_device_context_primary_ip4",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "virtual_device_context_primary_ip6",
+          "slug": "virtual_device_context_primary_ip6",
+          "subcategory": "DCIM"
+        },
+        {
+          "title": "virtual_disk",
+          "slug": "virtual_disk",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine",
+          "slug": "virtual_machine",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine_interface",
+          "slug": "virtual_machine_interface",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine_interface_primary_mac_address",
+          "slug": "virtual_machine_interface_primary_mac_address",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine_primary_ip4",
+          "slug": "virtual_machine_primary_ip4",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine_primary_ip6",
+          "slug": "virtual_machine_primary_ip6",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "virtual_machine_type",
+          "slug": "virtual_machine_type",
+          "subcategory": "Virtualization"
+        },
+        {
+          "title": "vlan",
+          "slug": "vlan",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlan_group",
+          "slug": "vlan_group",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlan_translation_policy",
+          "slug": "vlan_translation_policy",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vlan_translation_rule",
+          "slug": "vlan_translation_rule",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "vrf",
+          "slug": "vrf",
+          "subcategory": "IPAM"
+        },
+        {
+          "title": "webhook",
+          "slug": "webhook",
+          "subcategory": "Customization and extras"
+        },
+        {
+          "title": "wireless_lan",
+          "slug": "wireless_lan",
+          "subcategory": "Wireless"
+        },
+        {
+          "title": "wireless_lan_group",
+          "slug": "wireless_lan_group",
+          "subcategory": "Wireless"
+        },
+        {
+          "title": "wireless_link",
+          "slug": "wireless_link",
+          "subcategory": "Wireless"
+        }
+      ]
+    },
+    "docs_refreshed_at": "2026-12-04T08:30:58.287604"
   }
 }
