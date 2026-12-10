@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T08:28:30.226679",
+  "generated_at": "2026-12-10T23:28:35.980862",
   "source_repo": {
     "repo": "hashicorp/terraform-provider-google",
     "url": "https://github.com/hashicorp/terraform-provider-google.git",
-    "commit": "a98039d1fe12f1bffde43cd510facdc12a754096"
+    "commit": "c5e3011e73616de2c67c35080c95150892f4bd0e"
   },
   "registration_sources": {
     "scan_root": "google",
-    "file_count": 166,
+    "file_count": 167,
     "files": [
       {
         "file": "google/services/apigee/list_apigee_addons_config.go",
@@ -835,12 +835,17 @@
         "registrations": 1
       },
       {
+        "file": "google/services/vmmigration/list_vmmigration_group.go",
+        "type": "MMv1",
+        "registrations": 1
+      },
+      {
         "file": "google/services/workflows/list_workflows_workflow.go",
         "type": "MMv1",
         "registrations": 1
       }
     ],
-    "sha256": "74a52b00b341c4880b2833b5cc534d8b77d90ad95fa91f42ee21c7cf05e8fcf5",
+    "sha256": "16f881ca47f62864432b97f04f6dd8d144f68c3bb253b8f5d5b94ba042768a88",
     "note": "Magic Modules generator emits these registrations into the provider repo. Each list resource self-registers in an init() block via registry.FrameworkListResource{...}.Register(); the provider exposes the aggregated set through registry.FrameworkListResourceFuncs(). Source-of-truth lives in GoogleCloudPlatform/magic-modules under mmv1/third_party/terraform/services/<service>/list_*.go and mmv1/third_party/terraform/registry/registry.go."
   },
   "dashboard": {
@@ -1071,6 +1076,7 @@
       "google_gkeonprem_vmware_admin_cluster",
       "google_gkeonprem_vmware_cluster",
       "google_memcache_instance",
+      "google_vmmigration_group",
       "google_workflows_workflow"
     ],
     "not_in_source_scan": []
@@ -2114,6 +2120,13 @@
         "line": 40
       },
       {
+        "name": "google_vmmigration_group",
+        "package": "Vmmigration",
+        "constructor": "NewVmmigrationGroupListResource",
+        "file": "google/services/vmmigration/list_vmmigration_group.go",
+        "line": 40
+      },
+      {
         "name": "google_workflows_workflow",
         "package": "Workflows",
         "constructor": "NewWorkflowsWorkflowListResource",
@@ -2641,7 +2654,7 @@
     "schema_identity_resources": 976,
     "schema_provider_version": "8.12.0",
     "dashboard_list_resources": 160,
-    "registered_count": 167,
+    "registered_count": 168,
     "source_scan_complete": true
   }
 }
