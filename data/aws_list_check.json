@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:28:24.552739",
+  "generated_at": "2026-12-17T13:43:58.135569",
   "issue": {
     "url": "https://github.com/hashicorp/terraform-provider-aws/issues/47005"
   },
@@ -10,7 +10,7 @@
   },
   "source_repo": {
     "repo": "hashicorp/terraform-provider-aws",
-    "commit": "559778358da1df73f67f15994d323ccb9c6db830"
+    "commit": "406c6bcb52b940c9af488c926fe2a7ad2a65bb14"
   },
   "dashboard": {
     "provider": "hashicorp/aws",
@@ -5276,7 +5276,7 @@
           "list_resources": []
         }
       },
-      "last_updated": "2026-12-10 23:28:24 UTC"
+      "last_updated": "2026-12-17 13:43:58 UTC"
     }
   },
   "service_coverage": {

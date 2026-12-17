@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:57:42.760909",
+  "generated_at": "2026-12-17T13:44:39.919606",
   "families": {
     "Azure": {
       "count": 5,
@@ -9,11 +9,11 @@
       "mux_pct": 20.0,
       "sdk_v1_pct": 0.0,
       "archived_count": 1,
-      "avg_repo_age_years": 6.84,
-      "pr_total": 257,
-      "pr_internal_pct": 68.5,
-      "pr_cloud_vendor_pct": 7.4,
-      "pr_community_pct": 24.1
+      "avg_repo_age_years": 6.85,
+      "pr_total": 249,
+      "pr_internal_pct": 67.5,
+      "pr_cloud_vendor_pct": 7.2,
+      "pr_community_pct": 25.3
     },
     "AWS": {
       "count": 2,
@@ -23,11 +23,11 @@
       "mux_pct": 50.0,
       "sdk_v1_pct": 0.0,
       "archived_count": 0,
-      "avg_repo_age_years": 7.59,
-      "pr_total": 96,
-      "pr_internal_pct": 40.6,
-      "pr_cloud_vendor_pct": 13.5,
-      "pr_community_pct": 45.8
+      "avg_repo_age_years": 7.6,
+      "pr_total": 102,
+      "pr_internal_pct": 44.1,
+      "pr_cloud_vendor_pct": 12.7,
+      "pr_community_pct": 43.1
     },
     "GCP": {
       "count": 2,
@@ -39,9 +39,9 @@
       "archived_count": 0,
       "avg_repo_age_years": 8.88,
       "pr_total": 197,
-      "pr_internal_pct": 0.0,
+      "pr_internal_pct": 1.0,
       "pr_cloud_vendor_pct": 0.0,
-      "pr_community_pct": 100.0
+      "pr_community_pct": 99.0
     }
   },
   "rows": [
@@ -60,19 +60,99 @@
       "source": "https://github.com/hashicorp/terraform-provider-azurerm",
       "repo": "hashicorp/terraform-provider-azurerm",
       "repo_created_at": "2017-06-05T20:53:54Z",
-      "repo_pushed_at": "2026-12-11T23:43:59Z",
+      "repo_pushed_at": "2026-12-17T11:51:21Z",
       "repo_archived": false,
-      "repo_stars": 4985,
-      "repo_open_issues": 3103,
-      "repo_age_years": 9.52,
+      "repo_stars": 4982,
+      "repo_open_issues": 3110,
+      "repo_age_years": 9.53,
       "pr_window_days": 180,
-      "pr_merged_total": 67,
-      "pr_internal": 53,
+      "pr_merged_total": 60,
+      "pr_internal": 45,
       "pr_cloud_vendor": 2,
-      "pr_community": 12,
+      "pr_community": 13,
       "pr_sampled_closed": 100,
       "pr_fetch_error": "",
       "merged_prs": [
+        {
+          "number": 34199,
+          "title": "`make validate-examples` fails because three IoT Hub examples depend on Azure/naming/azurerm module which has been taken down",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34199",
+          "author_login": "gerrytan",
+          "author_company": "@microsoft",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-17T11:51:21Z"
+        },
+        {
+          "number": 34174,
+          "title": "`make deadcode` - Update to `@bash` as `deadcode.sh` uses Bash-only syntax",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34174",
+          "author_login": "QixiaLu",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-16T16:09:15Z"
+        },
+        {
+          "number": 34007,
+          "title": "`azurerm_kubernetes_cluster` - default `load_balancer_profile.idle_timeout_in_minutes` to 30 during read when omitted by api",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34007",
+          "author_login": "LingyuTang",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-15T21:42:37Z"
+        },
+        {
+          "number": 34116,
+          "title": "4.0 upgrade guide - document cpu_cfs_quota_enabled default change",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34116",
+          "author_login": "ketu98",
+          "author_company": "",
+          "author_association": "CONTRIBUTOR",
+          "bucket": "community",
+          "merged_at": "2026-12-15T20:24:32Z"
+        },
+        {
+          "number": 34100,
+          "title": "Add a ruleset limiting who can push branches here",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34100",
+          "author_login": "katbyte",
+          "author_company": "@hashicorp",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-15T16:23:00Z"
+        },
+        {
+          "number": 34165,
+          "title": "`dependencies`: Upgrade Go to `1.26.12` and update golang.org/x/net to `v0.64.0`",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34165",
+          "author_login": "catriona-m",
+          "author_company": "",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-15T15:23:57Z"
+        },
+        {
+          "number": 34173,
+          "title": "`azurerm_key_vault_managed_hardware_security_module` - fix schema description capitalization (AZS016)",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34173",
+          "author_login": "gerrytan",
+          "author_company": "@microsoft",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-15T15:09:15Z"
+        },
+        {
+          "number": 34178,
+          "title": "workflows: remove changelog workflows that require insecure triggers/access",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34178",
+          "author_login": "sreallymatt",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-14T15:03:55Z"
+        },
         {
           "number": 34147,
           "title": "`ci` - decouple PR results reporting from test build configurations",
@@ -592,156 +672,6 @@
           "author_association": "MEMBER",
           "bucket": "internal",
           "merged_at": "2026-11-02T16:42:58Z"
-        },
-        {
-          "number": 34040,
-          "title": "`refactor` - `machinelearning`, `maintenance`, `managedapplications`, `manageddevopspools`, `managedhsm`, and `managedidentity`",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34040",
-          "author_login": "jackofallops",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T22:32:41Z"
-        },
-        {
-          "number": 34043,
-          "title": "azproviderlint: turn on `AZT012` and fix what it found",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34043",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T22:13:32Z"
-        },
-        {
-          "number": 34028,
-          "title": "appgateway, chaosstudio, cosmos, legacy, web, workloads - add documentation descriptions to schemas",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34028",
-          "author_login": "sreallymatt",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T21:44:35Z"
-        },
-        {
-          "number": 34042,
-          "title": "azproviderlint: turn on `AZP008` and fix what it found",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34042",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T21:30:08Z"
-        },
-        {
-          "number": 34011,
-          "title": "`chore` - filter Go test packages to skip empty test binaries",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34011",
-          "author_login": "jackofallops",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T20:44:09Z"
-        },
-        {
-          "number": 34041,
-          "title": "`tests` - leave the symbol table out of test binaries",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34041",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T18:27:33Z"
-        },
-        {
-          "number": 34035,
-          "title": "azproviderlint: update to `v0.19.0` and move the client import check into it",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34035",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T17:30:07Z"
-        },
-        {
-          "number": 34031,
-          "title": "`clients` - import each service's client package under one name",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34031",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T22:05:13Z"
-        },
-        {
-          "number": 33927,
-          "title": "`dependencies` - update go-azure-sdk to `v0.20261120.1084759`",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/33927",
-          "author_login": "jackofallops",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T21:07:29Z"
-        },
-        {
-          "number": 34033,
-          "title": "`acceptance` - tests look clients up the same way resources do",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34033",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T20:09:52Z"
-        },
-        {
-          "number": 34032,
-          "title": "`timeouts` - take `meta`, so resources stop fetching the stop context",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34032",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T19:52:13Z"
-        },
-        {
-          "number": 34026,
-          "title": "streamanalytics, synapse - add documentation descriptions to schemas",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34026",
-          "author_login": "sreallymatt",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T19:23:47Z"
-        },
-        {
-          "number": 34034,
-          "title": "`azurerm_machine_learning_registry` - fix the build on main",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34034",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T19:19:56Z"
-        },
-        {
-          "number": 32613,
-          "title": "New Resource - `azurerm_machine_learning_registry`",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/32613",
-          "author_login": "QixiaLu",
-          "author_company": "",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T18:23:32Z"
-        },
-        {
-          "number": 34029,
-          "title": "`clients` - fix the guides and tidy up after the client accessor change",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34029",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T18:10:03Z"
         }
       ],
       "has_framework": true,
@@ -766,19 +696,29 @@
       "source": "https://github.com/Azure/terraform-provider-azapi",
       "repo": "Azure/terraform-provider-azapi",
       "repo_created_at": "2021-09-22T06:52:12Z",
-      "repo_pushed_at": "2026-12-09T00:54:11Z",
+      "repo_pushed_at": "2026-12-17T07:25:49Z",
       "repo_archived": false,
       "repo_stars": 247,
-      "repo_open_issues": 79,
-      "repo_age_years": 5.22,
+      "repo_open_issues": 81,
+      "repo_age_years": 5.23,
       "pr_window_days": 180,
-      "pr_merged_total": 76,
-      "pr_internal": 59,
-      "pr_cloud_vendor": 6,
+      "pr_merged_total": 74,
+      "pr_internal": 58,
+      "pr_cloud_vendor": 5,
       "pr_community": 11,
       "pr_sampled_closed": 100,
       "pr_fetch_error": "",
       "merged_prs": [
+        {
+          "number": 1296,
+          "title": "Update default code owner",
+          "html_url": "https://github.com/Azure/terraform-provider-azapi/pull/1296",
+          "author_login": "gerrytan",
+          "author_company": "@microsoft",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-16T05:46:28Z"
+        },
         {
           "number": 1292,
           "title": "New action: azapi_data_plane_resource_action",
@@ -1508,36 +1448,6 @@
           "author_association": "CONTRIBUTOR",
           "bucket": "community",
           "merged_at": "2026-07-08T02:45:11Z"
-        },
-        {
-          "number": 1153,
-          "title": "Update acceptance test setup docs",
-          "html_url": "https://github.com/Azure/terraform-provider-azapi/pull/1153",
-          "author_login": "gerrytan",
-          "author_company": "@microsoft",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-07-06T04:23:45Z"
-        },
-        {
-          "number": 1131,
-          "title": "chore: add CODEOWNERS with @gerrytan as default reviewer",
-          "html_url": "https://github.com/Azure/terraform-provider-azapi/pull/1131",
-          "author_login": "stemaMSFT",
-          "author_company": "Microsoft",
-          "author_association": "CONTRIBUTOR",
-          "bucket": "cloud-vendor",
-          "merged_at": "2026-07-02T04:15:46Z"
-        },
-        {
-          "number": 1151,
-          "title": "fix: Support PFX modern encryption for client_certificate auth",
-          "html_url": "https://github.com/Azure/terraform-provider-azapi/pull/1151",
-          "author_login": "gerrytan",
-          "author_company": "@microsoft",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-07-02T03:43:05Z"
         }
       ],
       "has_framework": true,
@@ -1562,19 +1472,39 @@
       "source": "https://github.com/hashicorp/terraform-provider-azuread",
       "repo": "hashicorp/terraform-provider-azuread",
       "repo_created_at": "2019-01-08T16:35:14Z",
-      "repo_pushed_at": "2026-12-11T16:15:17Z",
+      "repo_pushed_at": "2026-12-16T01:03:17Z",
       "repo_archived": false,
       "repo_stars": 489,
-      "repo_open_issues": 405,
-      "repo_age_years": 7.93,
+      "repo_open_issues": 408,
+      "repo_age_years": 7.94,
       "pr_window_days": 180,
-      "pr_merged_total": 50,
-      "pr_internal": 29,
+      "pr_merged_total": 52,
+      "pr_internal": 31,
       "pr_cloud_vendor": 0,
       "pr_community": 21,
       "pr_sampled_closed": 100,
       "pr_fetch_error": "",
       "merged_prs": [
+        {
+          "number": 2007,
+          "title": "ci: match azurerm's workflows, linting, tooling and TeamCity",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azuread/pull/2007",
+          "author_login": "katbyte",
+          "author_company": "@hashicorp",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-16T01:01:02Z"
+        },
+        {
+          "number": 1980,
+          "title": "Documentation - replace hand-written documentation with generated",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azuread/pull/1980",
+          "author_login": "sreallymatt",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-15T19:44:12Z"
+        },
         {
           "number": 2003,
           "title": "`ci` - fix paths for `provider-tests` to prevent unneeded runs",
@@ -2098,14 +2028,14 @@
       "source": "https://github.com/microsoft/terraform-provider-fabric",
       "repo": "microsoft/terraform-provider-fabric",
       "repo_created_at": "2023-11-20T17:35:32Z",
-      "repo_pushed_at": "2026-12-11T01:12:40Z",
+      "repo_pushed_at": "2026-12-14T01:18:02Z",
       "repo_archived": false,
       "repo_stars": 131,
       "repo_open_issues": 48,
-      "repo_age_years": 3.06,
+      "repo_age_years": 3.07,
       "pr_window_days": 180,
-      "pr_merged_total": 64,
-      "pr_internal": 35,
+      "pr_merged_total": 63,
+      "pr_internal": 34,
       "pr_cloud_vendor": 11,
       "pr_community": 18,
       "pr_sampled_closed": 100,
@@ -2740,16 +2670,6 @@
           "author_association": "CONTRIBUTOR",
           "bucket": "community",
           "merged_at": "2026-08-12T16:59:54Z"
-        },
-        {
-          "number": 1067,
-          "title": "feat(gateway): add StreamingVirtualNetwork support and member autoscaling",
-          "html_url": "https://github.com/microsoft/terraform-provider-fabric/pull/1067",
-          "author_login": "OrBaubergMicrosoft",
-          "author_company": "",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-08-12T12:07:45Z"
         }
       ],
       "has_framework": true,
@@ -2778,7 +2698,7 @@
       "repo_archived": true,
       "repo_stars": 40,
       "repo_open_issues": 39,
-      "repo_age_years": 8.49,
+      "repo_age_years": 8.5,
       "pr_window_days": 180,
       "pr_merged_total": 0,
       "pr_internal": 0,
@@ -2809,29 +2729,19 @@
       "source": "https://github.com/hashicorp/terraform-provider-aws",
       "repo": "hashicorp/terraform-provider-aws",
       "repo_created_at": "2017-06-05T20:37:52Z",
-      "repo_pushed_at": "2026-12-12T22:17:32Z",
+      "repo_pushed_at": "2026-12-17T13:14:10Z",
       "repo_archived": false,
-      "repo_stars": 11176,
-      "repo_open_issues": 4300,
-      "repo_age_years": 9.52,
+      "repo_stars": 11181,
+      "repo_open_issues": 4380,
+      "repo_age_years": 9.53,
       "pr_window_days": 180,
-      "pr_merged_total": 75,
-      "pr_internal": 37,
+      "pr_merged_total": 81,
+      "pr_internal": 43,
       "pr_cloud_vendor": 13,
       "pr_community": 25,
       "pr_sampled_closed": 100,
       "pr_fetch_error": "",
       "merged_prs": [
-        {
-          "number": 51592,
-          "title": "`skaff`: Iterator returns pointer instead of copying struct",
-          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51592",
-          "author_login": "gdavison",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-11T20:26:10Z"
-        },
         {
           "number": 51801,
           "title": "resource/aws_comprehend_entity_recognizer: Adds rate limiting to Create and Delete",
@@ -2853,6 +2763,96 @@
           "merged_at": "2026-12-11T16:48:58Z"
         },
         {
+          "number": 51672,
+          "title": "tools/injectr: prepare for codegen integration",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51672",
+          "author_login": "jar-b",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-14T15:57:48Z"
+        },
+        {
+          "number": 51651,
+          "title": "tools/injectr: centralize logging",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51651",
+          "author_login": "jar-b",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-14T15:57:47Z"
+        },
+        {
+          "number": 51588,
+          "title": "tools/injectr: adjust flag names",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51588",
+          "author_login": "jar-b",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-14T15:57:46Z"
+        },
+        {
+          "number": 51897,
+          "title": "`aws-sdk-go-v2` updates (Release 2026-12-15)",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51897",
+          "author_login": "ewbankkit",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-16T18:34:07Z"
+        },
+        {
+          "number": 51891,
+          "title": "Sweepers: Prevent failures in unsupported regions",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51891",
+          "author_login": "gdavison",
+          "author_company": "@hashicorp",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-16T16:22:14Z"
+        },
+        {
+          "number": 51880,
+          "title": "`aws-sdk-go-v2` updates (Release 2026-12-14)",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51880",
+          "author_login": "ewbankkit",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-15T18:39:25Z"
+        },
+        {
+          "number": 51587,
+          "title": "tools/injectr: add make target, install with tools",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51587",
+          "author_login": "jar-b",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-14T15:57:45Z"
+        },
+        {
+          "number": 51712,
+          "title": "Build with Go v1.27.5",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51712",
+          "author_login": "ewbankkit",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-14T15:18:43Z"
+        },
+        {
+          "number": 51592,
+          "title": "`skaff`: Iterator returns pointer instead of copying struct",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51592",
+          "author_login": "gdavison",
+          "author_company": "@hashicorp",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-11T20:26:10Z"
+        },
+        {
           "number": 51675,
           "title": "Sweepers: `aws_comprehend_document_classifier`, `aws_comprehend_entity_recognizer`",
           "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51675",
@@ -2861,16 +2861,6 @@
           "author_association": "COLLABORATOR",
           "bucket": "internal",
           "merged_at": "2026-12-11T16:48:57Z"
-        },
-        {
-          "number": 50385,
-          "title": "r/aws_cloudwatchomni_space: Add new resource",
-          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/50385",
-          "author_login": "bonclay7",
-          "author_company": "@aws",
-          "author_association": "CONTRIBUTOR",
-          "bucket": "cloud-vendor",
-          "merged_at": "2026-10-14T16:31:10Z"
         },
         {
           "number": 51693,
@@ -2911,6 +2901,16 @@
           "author_association": "CONTRIBUTOR",
           "bucket": "cloud-vendor",
           "merged_at": "2026-12-07T10:11:06Z"
+        },
+        {
+          "number": 50385,
+          "title": "r/aws_cloudwatchomni_space: Add new resource",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/50385",
+          "author_login": "bonclay7",
+          "author_company": "@aws",
+          "author_association": "CONTRIBUTOR",
+          "bucket": "cloud-vendor",
+          "merged_at": "2026-10-14T16:31:10Z"
         },
         {
           "number": 50210,
@@ -3453,6 +3453,16 @@
           "merged_at": "2026-11-25T21:13:15Z"
         },
         {
+          "number": 51238,
+          "title": "\ud83e\udd16\ud83e\udd16\ud83e\udd16 Fix generated tag waiters and changelog fragment checks",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51238",
+          "author_login": "sakshichitnis27",
+          "author_company": "",
+          "author_association": "CONTRIBUTOR",
+          "bucket": "community",
+          "merged_at": "2026-11-24T13:48:02Z"
+        },
+        {
           "number": 51355,
           "title": "r/aws_s3_object: treat zero event hold duration as absent in RawConfig",
           "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51355",
@@ -3541,36 +3551,6 @@
           "author_association": "COLLABORATOR",
           "bucket": "internal",
           "merged_at": "2026-12-02T07:49:28Z"
-        },
-        {
-          "number": 51184,
-          "title": "Technical debt: Use `gosec` linter to check for weak algorithms",
-          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51184",
-          "author_login": "ewbankkit",
-          "author_company": "",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-03T21:30:15Z"
-        },
-        {
-          "number": 51553,
-          "title": ".ci: allow IAM Permissions H2 headings",
-          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51553",
-          "author_login": "jar-b",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-12-03T21:17:29Z"
-        },
-        {
-          "number": 50119,
-          "title": "r/aws_network_interface: Add connection_tracking_specification \ud83e\udd16\ud83e\udd16\ud83e\udd16",
-          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/50119",
-          "author_login": "lyoung-confluent",
-          "author_company": "",
-          "author_association": "CONTRIBUTOR",
-          "bucket": "community",
-          "merged_at": "2026-10-06T18:41:26Z"
         }
       ],
       "has_framework": true,
@@ -3595,11 +3575,11 @@
       "source": "https://github.com/hashicorp/terraform-provider-awscc",
       "repo": "hashicorp/terraform-provider-awscc",
       "repo_created_at": "2021-04-15T16:00:50Z",
-      "repo_pushed_at": "2026-12-11T05:15:24Z",
+      "repo_pushed_at": "2026-12-17T05:13:27Z",
       "repo_archived": false,
-      "repo_stars": 316,
-      "repo_open_issues": 430,
-      "repo_age_years": 5.66,
+      "repo_stars": 317,
+      "repo_open_issues": 436,
+      "repo_age_years": 5.67,
       "pr_window_days": 180,
       "pr_merged_total": 21,
       "pr_internal": 2,
@@ -3841,19 +3821,29 @@
       "source": "https://github.com/hashicorp/terraform-provider-google",
       "repo": "hashicorp/terraform-provider-google",
       "repo_created_at": "2017-06-05T20:54:02Z",
-      "repo_pushed_at": "2026-12-08T14:44:41Z",
+      "repo_pushed_at": "2026-12-17T00:35:47Z",
       "repo_archived": false,
-      "repo_stars": 2679,
-      "repo_open_issues": 2348,
-      "repo_age_years": 9.52,
+      "repo_stars": 2680,
+      "repo_open_issues": 2346,
+      "repo_age_years": 9.53,
       "pr_window_days": 180,
       "pr_merged_total": 97,
-      "pr_internal": 0,
+      "pr_internal": 1,
       "pr_cloud_vendor": 0,
-      "pr_community": 97,
+      "pr_community": 96,
       "pr_sampled_closed": 100,
       "pr_fetch_error": "",
       "merged_prs": [
+        {
+          "number": 31046,
+          "title": "ci: remove redundant PR reviewer and MM notice workflows",
+          "html_url": "https://github.com/hashicorp/terraform-provider-google/pull/31046",
+          "author_login": "BBBmau",
+          "author_company": "@hashicorp",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-17T00:35:47Z"
+        },
         {
           "number": 31028,
           "title": "vertexai: add google_vertex_ai_publisher_model_config data source (beta)",
@@ -4813,16 +4803,6 @@
           "author_association": "CONTRIBUTOR",
           "bucket": "community",
           "merged_at": "2026-12-01T23:42:50Z"
-        },
-        {
-          "number": 30916,
-          "title": "ces: add sensitive_words_exemptions to google_ces_guardrail",
-          "html_url": "https://github.com/hashicorp/terraform-provider-google/pull/30916",
-          "author_login": "modular-magician",
-          "author_company": "",
-          "author_association": "CONTRIBUTOR",
-          "bucket": "community",
-          "merged_at": "2026-12-01T23:40:12Z"
         }
       ],
       "has_framework": true,
@@ -4847,19 +4827,29 @@
       "source": "https://github.com/hashicorp/terraform-provider-google-beta",
       "repo": "hashicorp/terraform-provider-google-beta",
       "repo_created_at": "2018-09-20T17:28:45Z",
-      "repo_pushed_at": "2026-12-08T15:29:25Z",
+      "repo_pushed_at": "2026-12-17T00:35:50Z",
       "repo_archived": false,
       "repo_stars": 319,
       "repo_open_issues": 8,
-      "repo_age_years": 8.23,
+      "repo_age_years": 8.24,
       "pr_window_days": 180,
       "pr_merged_total": 100,
-      "pr_internal": 0,
+      "pr_internal": 1,
       "pr_cloud_vendor": 0,
-      "pr_community": 100,
+      "pr_community": 99,
       "pr_sampled_closed": 100,
       "pr_fetch_error": "",
       "merged_prs": [
+        {
+          "number": 14100,
+          "title": "ci: remove redundant PR reviewer and MM notice workflows",
+          "html_url": "https://github.com/hashicorp/terraform-provider-google-beta/pull/14100",
+          "author_login": "BBBmau",
+          "author_company": "@hashicorp",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-17T00:35:50Z"
+        },
         {
           "number": 14098,
           "title": "vertexai: add google_vertex_ai_publisher_model_config data source (beta)",
@@ -5849,16 +5839,6 @@
           "author_association": "CONTRIBUTOR",
           "bucket": "community",
           "merged_at": "2026-12-01T23:29:16Z"
-        },
-        {
-          "number": 13999,
-          "title": "compute: promote skip_guest_os_shutdown to GA",
-          "html_url": "https://github.com/hashicorp/terraform-provider-google-beta/pull/13999",
-          "author_login": "modular-magician",
-          "author_company": "",
-          "author_association": "CONTRIBUTOR",
-          "bucket": "community",
-          "merged_at": "2026-12-01T23:26:29Z"
         }
       ],
       "has_framework": true,
@@ -5875,17 +5855,17 @@
         {
           "provider": "azure/azapi",
           "repo": "Azure/terraform-provider-azapi",
-          "total": 76,
-          "internal": 59,
-          "cloud_vendor": 6,
+          "total": 74,
+          "internal": 58,
+          "cloud_vendor": 5,
           "community": 11,
           "status": "ok"
         },
         {
           "provider": "hashicorp/azuread",
           "repo": "hashicorp/terraform-provider-azuread",
-          "total": 50,
-          "internal": 29,
+          "total": 52,
+          "internal": 31,
           "cloud_vendor": 0,
           "community": 21,
           "status": "ok"
@@ -5893,10 +5873,10 @@
         {
           "provider": "hashicorp/azurerm",
           "repo": "hashicorp/terraform-provider-azurerm",
-          "total": 67,
-          "internal": 53,
+          "total": 60,
+          "internal": 45,
           "cloud_vendor": 2,
-          "community": 12,
+          "community": 13,
           "status": "ok"
         },
         {
@@ -5911,8 +5891,8 @@
         {
           "provider": "microsoft/fabric",
           "repo": "microsoft/terraform-provider-fabric",
-          "total": 64,
-          "internal": 35,
+          "total": 63,
+          "internal": 34,
           "cloud_vendor": 11,
           "community": 18,
           "status": "ok"
@@ -5922,8 +5902,8 @@
         {
           "provider": "hashicorp/aws",
           "repo": "hashicorp/terraform-provider-aws",
-          "total": 75,
-          "internal": 37,
+          "total": 81,
+          "internal": 43,
           "cloud_vendor": 13,
           "community": 25,
           "status": "ok"
@@ -5943,24 +5923,156 @@
           "provider": "hashicorp/google",
           "repo": "hashicorp/terraform-provider-google",
           "total": 97,
-          "internal": 0,
+          "internal": 1,
           "cloud_vendor": 0,
-          "community": 97,
+          "community": 96,
           "status": "ok"
         },
         {
           "provider": "hashicorp/google-beta",
           "repo": "hashicorp/terraform-provider-google-beta",
           "total": 100,
-          "internal": 0,
+          "internal": 1,
           "cloud_vendor": 0,
-          "community": 100,
+          "community": 99,
           "status": "ok"
         }
       ]
     },
     "merged_timeline": {
       "Azure": [
+        {
+          "provider": "hashicorp/azurerm",
+          "repo": "hashicorp/terraform-provider-azurerm",
+          "number": 34199,
+          "title": "`make validate-examples` fails because three IoT Hub examples depend on Azure/naming/azurerm module which has been taken down",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34199",
+          "author_login": "gerrytan",
+          "author_company": "@microsoft",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-17T11:51:21Z"
+        },
+        {
+          "provider": "hashicorp/azurerm",
+          "repo": "hashicorp/terraform-provider-azurerm",
+          "number": 34174,
+          "title": "`make deadcode` - Update to `@bash` as `deadcode.sh` uses Bash-only syntax",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34174",
+          "author_login": "QixiaLu",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-16T16:09:15Z"
+        },
+        {
+          "provider": "azure/azapi",
+          "repo": "Azure/terraform-provider-azapi",
+          "number": 1296,
+          "title": "Update default code owner",
+          "html_url": "https://github.com/Azure/terraform-provider-azapi/pull/1296",
+          "author_login": "gerrytan",
+          "author_company": "@microsoft",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-16T05:46:28Z"
+        },
+        {
+          "provider": "hashicorp/azuread",
+          "repo": "hashicorp/terraform-provider-azuread",
+          "number": 2007,
+          "title": "ci: match azurerm's workflows, linting, tooling and TeamCity",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azuread/pull/2007",
+          "author_login": "katbyte",
+          "author_company": "@hashicorp",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-16T01:01:02Z"
+        },
+        {
+          "provider": "hashicorp/azurerm",
+          "repo": "hashicorp/terraform-provider-azurerm",
+          "number": 34007,
+          "title": "`azurerm_kubernetes_cluster` - default `load_balancer_profile.idle_timeout_in_minutes` to 30 during read when omitted by api",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34007",
+          "author_login": "LingyuTang",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-15T21:42:37Z"
+        },
+        {
+          "provider": "hashicorp/azurerm",
+          "repo": "hashicorp/terraform-provider-azurerm",
+          "number": 34116,
+          "title": "4.0 upgrade guide - document cpu_cfs_quota_enabled default change",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34116",
+          "author_login": "ketu98",
+          "author_company": "",
+          "author_association": "CONTRIBUTOR",
+          "bucket": "community",
+          "merged_at": "2026-12-15T20:24:32Z"
+        },
+        {
+          "provider": "hashicorp/azuread",
+          "repo": "hashicorp/terraform-provider-azuread",
+          "number": 1980,
+          "title": "Documentation - replace hand-written documentation with generated",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azuread/pull/1980",
+          "author_login": "sreallymatt",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-15T19:44:12Z"
+        },
+        {
+          "provider": "hashicorp/azurerm",
+          "repo": "hashicorp/terraform-provider-azurerm",
+          "number": 34100,
+          "title": "Add a ruleset limiting who can push branches here",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34100",
+          "author_login": "katbyte",
+          "author_company": "@hashicorp",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-15T16:23:00Z"
+        },
+        {
+          "provider": "hashicorp/azurerm",
+          "repo": "hashicorp/terraform-provider-azurerm",
+          "number": 34165,
+          "title": "`dependencies`: Upgrade Go to `1.26.12` and update golang.org/x/net to `v0.64.0`",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34165",
+          "author_login": "catriona-m",
+          "author_company": "",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-15T15:23:57Z"
+        },
+        {
+          "provider": "hashicorp/azurerm",
+          "repo": "hashicorp/terraform-provider-azurerm",
+          "number": 34173,
+          "title": "`azurerm_key_vault_managed_hardware_security_module` - fix schema description capitalization (AZS016)",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34173",
+          "author_login": "gerrytan",
+          "author_company": "@microsoft",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-15T15:09:15Z"
+        },
+        {
+          "provider": "hashicorp/azurerm",
+          "repo": "hashicorp/terraform-provider-azurerm",
+          "number": 34178,
+          "title": "workflows: remove changelog workflows that require insecure triggers/access",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34178",
+          "author_login": "sreallymatt",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-14T15:03:55Z"
+        },
         {
           "provider": "hashicorp/azurerm",
           "repo": "hashicorp/terraform-provider-azurerm",
@@ -6586,90 +6698,6 @@
           "merged_at": "2026-12-03T08:11:58Z"
         },
         {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34040,
-          "title": "`refactor` - `machinelearning`, `maintenance`, `managedapplications`, `manageddevopspools`, `managedhsm`, and `managedidentity`",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34040",
-          "author_login": "jackofallops",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T22:32:41Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34043,
-          "title": "azproviderlint: turn on `AZT012` and fix what it found",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34043",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T22:13:32Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34028,
-          "title": "appgateway, chaosstudio, cosmos, legacy, web, workloads - add documentation descriptions to schemas",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34028",
-          "author_login": "sreallymatt",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T21:44:35Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34042,
-          "title": "azproviderlint: turn on `AZP008` and fix what it found",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34042",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T21:30:08Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34011,
-          "title": "`chore` - filter Go test packages to skip empty test binaries",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34011",
-          "author_login": "jackofallops",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T20:44:09Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34041,
-          "title": "`tests` - leave the symbol table out of test binaries",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34041",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T18:27:33Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34035,
-          "title": "azproviderlint: update to `v0.19.0` and move the client import check into it",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34035",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-01T17:30:07Z"
-        },
-        {
           "provider": "microsoft/fabric",
           "repo": "microsoft/terraform-provider-fabric",
           "number": 1190,
@@ -6680,102 +6708,6 @@
           "author_association": "COLLABORATOR",
           "bucket": "internal",
           "merged_at": "2026-12-01T11:09:03Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34031,
-          "title": "`clients` - import each service's client package under one name",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34031",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T22:05:13Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 33927,
-          "title": "`dependencies` - update go-azure-sdk to `v0.20261120.1084759`",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/33927",
-          "author_login": "jackofallops",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T21:07:29Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34033,
-          "title": "`acceptance` - tests look clients up the same way resources do",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34033",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T20:09:52Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34032,
-          "title": "`timeouts` - take `meta`, so resources stop fetching the stop context",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34032",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T19:52:13Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34026,
-          "title": "streamanalytics, synapse - add documentation descriptions to schemas",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34026",
-          "author_login": "sreallymatt",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T19:23:47Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34034,
-          "title": "`azurerm_machine_learning_registry` - fix the build on main",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34034",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T19:19:56Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 32613,
-          "title": "New Resource - `azurerm_machine_learning_registry`",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/32613",
-          "author_login": "QixiaLu",
-          "author_company": "",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T18:23:32Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 34029,
-          "title": "`clients` - fix the guides and tidy up after the client accessor change",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34029",
-          "author_login": "katbyte",
-          "author_company": "@hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-11-30T18:10:03Z"
         },
         {
           "provider": "microsoft/fabric",
@@ -8360,9 +8292,153 @@
           "author_association": "COLLABORATOR",
           "bucket": "internal",
           "merged_at": "2026-08-30T09:08:13Z"
+        },
+        {
+          "provider": "azure/azapi",
+          "repo": "Azure/terraform-provider-azapi",
+          "number": 1222,
+          "title": "Fix typos in 2.0 upgrade guide",
+          "html_url": "https://github.com/Azure/terraform-provider-azapi/pull/1222",
+          "author_login": "GeertvanHorrik",
+          "author_company": "",
+          "author_association": "CONTRIBUTOR",
+          "bucket": "community",
+          "merged_at": "2026-08-28T03:52:01Z"
+        },
+        {
+          "provider": "microsoft/fabric",
+          "repo": "microsoft/terraform-provider-fabric",
+          "number": 1094,
+          "title": "feat(paginated_report): add resource and singular data source",
+          "html_url": "https://github.com/microsoft/terraform-provider-fabric/pull/1094",
+          "author_login": "VsabGit",
+          "author_company": "Microsoft",
+          "author_association": "CONTRIBUTOR",
+          "bucket": "cloud-vendor",
+          "merged_at": "2026-08-27T11:41:58Z"
+        },
+        {
+          "provider": "microsoft/fabric",
+          "repo": "microsoft/terraform-provider-fabric",
+          "number": 1086,
+          "title": "ci(deps): bump the all group across 1 directory with 5 updates",
+          "html_url": "https://github.com/microsoft/terraform-provider-fabric/pull/1086",
+          "author_login": "dependabot[bot]",
+          "author_company": "",
+          "author_association": "CONTRIBUTOR",
+          "bucket": "community",
+          "merged_at": "2026-08-27T10:45:57Z"
+        },
+        {
+          "provider": "microsoft/fabric",
+          "repo": "microsoft/terraform-provider-fabric",
+          "number": 1093,
+          "title": "chore(lint): support golangci-lint v2.13",
+          "html_url": "https://github.com/microsoft/terraform-provider-fabric/pull/1093",
+          "author_login": "VsabGit",
+          "author_company": "Microsoft",
+          "author_association": "CONTRIBUTOR",
+          "bucket": "cloud-vendor",
+          "merged_at": "2026-08-26T17:36:29Z"
         }
       ],
       "AWS": [
+        {
+          "provider": "hashicorp/aws",
+          "repo": "hashicorp/terraform-provider-aws",
+          "number": 51897,
+          "title": "`aws-sdk-go-v2` updates (Release 2026-12-15)",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51897",
+          "author_login": "ewbankkit",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-16T18:34:07Z"
+        },
+        {
+          "provider": "hashicorp/aws",
+          "repo": "hashicorp/terraform-provider-aws",
+          "number": 51891,
+          "title": "Sweepers: Prevent failures in unsupported regions",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51891",
+          "author_login": "gdavison",
+          "author_company": "@hashicorp",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-16T16:22:14Z"
+        },
+        {
+          "provider": "hashicorp/aws",
+          "repo": "hashicorp/terraform-provider-aws",
+          "number": 51880,
+          "title": "`aws-sdk-go-v2` updates (Release 2026-12-14)",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51880",
+          "author_login": "ewbankkit",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-15T18:39:25Z"
+        },
+        {
+          "provider": "hashicorp/aws",
+          "repo": "hashicorp/terraform-provider-aws",
+          "number": 51672,
+          "title": "tools/injectr: prepare for codegen integration",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51672",
+          "author_login": "jar-b",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-14T15:57:48Z"
+        },
+        {
+          "provider": "hashicorp/aws",
+          "repo": "hashicorp/terraform-provider-aws",
+          "number": 51651,
+          "title": "tools/injectr: centralize logging",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51651",
+          "author_login": "jar-b",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-14T15:57:47Z"
+        },
+        {
+          "provider": "hashicorp/aws",
+          "repo": "hashicorp/terraform-provider-aws",
+          "number": 51588,
+          "title": "tools/injectr: adjust flag names",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51588",
+          "author_login": "jar-b",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-14T15:57:46Z"
+        },
+        {
+          "provider": "hashicorp/aws",
+          "repo": "hashicorp/terraform-provider-aws",
+          "number": 51587,
+          "title": "tools/injectr: add make target, install with tools",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51587",
+          "author_login": "jar-b",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-14T15:57:45Z"
+        },
+        {
+          "provider": "hashicorp/aws",
+          "repo": "hashicorp/terraform-provider-aws",
+          "number": 51712,
+          "title": "Build with Go v1.27.5",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51712",
+          "author_login": "ewbankkit",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-14T15:18:43Z"
+        },
         {
           "provider": "hashicorp/aws",
           "repo": "hashicorp/terraform-provider-aws",
@@ -8566,30 +8642,6 @@
           "author_association": "CONTRIBUTOR",
           "bucket": "community",
           "merged_at": "2026-12-04T13:56:42Z"
-        },
-        {
-          "provider": "hashicorp/aws",
-          "repo": "hashicorp/terraform-provider-aws",
-          "number": 51184,
-          "title": "Technical debt: Use `gosec` linter to check for weak algorithms",
-          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51184",
-          "author_login": "ewbankkit",
-          "author_company": "",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-03T21:30:15Z"
-        },
-        {
-          "provider": "hashicorp/aws",
-          "repo": "hashicorp/terraform-provider-aws",
-          "number": 51553,
-          "title": ".ci: allow IAM Permissions H2 headings",
-          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51553",
-          "author_login": "jar-b",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-12-03T21:17:29Z"
         },
         {
           "provider": "hashicorp/awscc",
@@ -8974,6 +9026,18 @@
           "author_association": "NONE",
           "bucket": "community",
           "merged_at": "2026-11-24T16:34:53Z"
+        },
+        {
+          "provider": "hashicorp/aws",
+          "repo": "hashicorp/terraform-provider-aws",
+          "number": 51238,
+          "title": "\ud83e\udd16\ud83e\udd16\ud83e\udd16 Fix generated tag waiters and changelog fragment checks",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51238",
+          "author_login": "sakshichitnis27",
+          "author_company": "",
+          "author_association": "CONTRIBUTOR",
+          "bucket": "community",
+          "merged_at": "2026-11-24T13:48:02Z"
         },
         {
           "provider": "hashicorp/awscc",
@@ -9502,21 +9566,33 @@
           "author_association": "CONTRIBUTOR",
           "bucket": "cloud-vendor",
           "merged_at": "2026-10-06T19:25:28Z"
-        },
-        {
-          "provider": "hashicorp/aws",
-          "repo": "hashicorp/terraform-provider-aws",
-          "number": 50119,
-          "title": "r/aws_network_interface: Add connection_tracking_specification \ud83e\udd16\ud83e\udd16\ud83e\udd16",
-          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/50119",
-          "author_login": "lyoung-confluent",
-          "author_company": "",
-          "author_association": "CONTRIBUTOR",
-          "bucket": "community",
-          "merged_at": "2026-10-06T18:41:26Z"
         }
       ],
       "GCP": [
+        {
+          "provider": "hashicorp/google-beta",
+          "repo": "hashicorp/terraform-provider-google-beta",
+          "number": 14100,
+          "title": "ci: remove redundant PR reviewer and MM notice workflows",
+          "html_url": "https://github.com/hashicorp/terraform-provider-google-beta/pull/14100",
+          "author_login": "BBBmau",
+          "author_company": "@hashicorp",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-17T00:35:50Z"
+        },
+        {
+          "provider": "hashicorp/google",
+          "repo": "hashicorp/terraform-provider-google",
+          "number": 31046,
+          "title": "ci: remove redundant PR reviewer and MM notice workflows",
+          "html_url": "https://github.com/hashicorp/terraform-provider-google/pull/31046",
+          "author_login": "BBBmau",
+          "author_company": "@hashicorp",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-17T00:35:47Z"
+        },
         {
           "provider": "hashicorp/google-beta",
           "repo": "hashicorp/terraform-provider-google-beta",
@@ -11810,18 +11886,6 @@
           "merged_at": "2026-12-01T23:42:50Z"
         },
         {
-          "provider": "hashicorp/google",
-          "repo": "hashicorp/terraform-provider-google",
-          "number": 30916,
-          "title": "ces: add sensitive_words_exemptions to google_ces_guardrail",
-          "html_url": "https://github.com/hashicorp/terraform-provider-google/pull/30916",
-          "author_login": "modular-magician",
-          "author_company": "",
-          "author_association": "CONTRIBUTOR",
-          "bucket": "community",
-          "merged_at": "2026-12-01T23:40:12Z"
-        },
-        {
           "provider": "hashicorp/google-beta",
           "repo": "hashicorp/terraform-provider-google-beta",
           "number": 14003,
@@ -11868,18 +11932,6 @@
           "author_association": "CONTRIBUTOR",
           "bucket": "community",
           "merged_at": "2026-12-01T23:29:16Z"
-        },
-        {
-          "provider": "hashicorp/google-beta",
-          "repo": "hashicorp/terraform-provider-google-beta",
-          "number": 13999,
-          "title": "compute: promote skip_guest_os_shutdown to GA",
-          "html_url": "https://github.com/hashicorp/terraform-provider-google-beta/pull/13999",
-          "author_login": "modular-magician",
-          "author_company": "",
-          "author_association": "CONTRIBUTOR",
-          "bucket": "community",
-          "merged_at": "2026-12-01T23:26:29Z"
         }
       ]
     }

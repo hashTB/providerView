@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T23:28:35.980862",
+  "generated_at": "2026-12-17T13:44:09.401168",
   "source_repo": {
     "repo": "hashicorp/terraform-provider-google",
     "url": "https://github.com/hashicorp/terraform-provider-google.git",
-    "commit": "c5e3011e73616de2c67c35080c95150892f4bd0e"
+    "commit": "e0751db135ccff7ab683477fd3885de283101818"
   },
   "registration_sources": {
     "scan_root": "google",
