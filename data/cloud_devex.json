@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:44:39.919606",
+  "generated_at": "2026-12-20T13:06:50.190126",
   "families": {
     "Azure": {
       "count": 5,
@@ -9,11 +9,11 @@
       "mux_pct": 20.0,
       "sdk_v1_pct": 0.0,
       "archived_count": 1,
-      "avg_repo_age_years": 6.85,
-      "pr_total": 249,
-      "pr_internal_pct": 67.5,
-      "pr_cloud_vendor_pct": 7.2,
-      "pr_community_pct": 25.3
+      "avg_repo_age_years": 6.86,
+      "pr_total": 247,
+      "pr_internal_pct": 67.6,
+      "pr_cloud_vendor_pct": 7.3,
+      "pr_community_pct": 25.1
     },
     "AWS": {
       "count": 2,
@@ -23,11 +23,11 @@
       "mux_pct": 50.0,
       "sdk_v1_pct": 0.0,
       "archived_count": 0,
-      "avg_repo_age_years": 7.6,
-      "pr_total": 102,
-      "pr_internal_pct": 44.1,
-      "pr_cloud_vendor_pct": 12.7,
-      "pr_community_pct": 43.1
+      "avg_repo_age_years": 7.61,
+      "pr_total": 103,
+      "pr_internal_pct": 44.7,
+      "pr_cloud_vendor_pct": 12.6,
+      "pr_community_pct": 42.7
     },
     "GCP": {
       "count": 2,
@@ -37,7 +37,7 @@
       "mux_pct": 100.0,
       "sdk_v1_pct": 0.0,
       "archived_count": 0,
-      "avg_repo_age_years": 8.88,
+      "avg_repo_age_years": 8.89,
       "pr_total": 197,
       "pr_internal_pct": 1.0,
       "pr_cloud_vendor_pct": 0.0,
@@ -60,19 +60,39 @@
       "source": "https://github.com/hashicorp/terraform-provider-azurerm",
       "repo": "hashicorp/terraform-provider-azurerm",
       "repo_created_at": "2017-06-05T20:53:54Z",
-      "repo_pushed_at": "2026-12-17T11:51:21Z",
+      "repo_pushed_at": "2026-12-18T22:00:36Z",
       "repo_archived": false,
       "repo_stars": 4982,
-      "repo_open_issues": 3110,
-      "repo_age_years": 9.53,
+      "repo_open_issues": 3117,
+      "repo_age_years": 9.54,
       "pr_window_days": 180,
-      "pr_merged_total": 60,
-      "pr_internal": 45,
+      "pr_merged_total": 59,
+      "pr_internal": 44,
       "pr_cloud_vendor": 2,
       "pr_community": 13,
       "pr_sampled_closed": 100,
       "pr_fetch_error": "",
       "merged_prs": [
+        {
+          "number": 34208,
+          "title": "add: changelog entry for #34197",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34208",
+          "author_login": "sreallymatt",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-18T21:44:33Z"
+        },
+        {
+          "number": 34197,
+          "title": "`azurerm_maintenance_configuration` - add support for `Manitoba Standard Time` in time zones",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34197",
+          "author_login": "MalikDagher",
+          "author_company": "",
+          "author_association": "CONTRIBUTOR",
+          "bucket": "community",
+          "merged_at": "2026-12-17T15:19:26Z"
+        },
         {
           "number": 34199,
           "title": "`make validate-examples` fails because three IoT Hub examples depend on Azure/naming/azurerm module which has been taken down",
@@ -642,36 +662,6 @@
           "author_association": "MEMBER",
           "bucket": "internal",
           "merged_at": "2026-12-03T10:42:48Z"
-        },
-        {
-          "number": 33762,
-          "title": "Bump the github-actions group with 7 updates",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/33762",
-          "author_login": "dependabot[bot]",
-          "author_company": "",
-          "author_association": "CONTRIBUTOR",
-          "bucket": "community",
-          "merged_at": "2026-11-02T12:27:43Z"
-        },
-        {
-          "number": 33761,
-          "title": "`azurerm_kubernetes_cluster` - support new KMS (CMK) by allowing versionless keys for `key_management_service.key_vault_key_id`",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/33761",
-          "author_login": "sreallymatt",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-11-02T14:03:41Z"
-        },
-        {
-          "number": 33765,
-          "title": "Adds privacy notice",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/33765",
-          "author_login": "breathingdust",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-11-02T16:42:58Z"
         }
       ],
       "has_framework": true,
@@ -700,12 +690,12 @@
       "repo_archived": false,
       "repo_stars": 247,
       "repo_open_issues": 81,
-      "repo_age_years": 5.23,
+      "repo_age_years": 5.24,
       "pr_window_days": 180,
-      "pr_merged_total": 74,
+      "pr_merged_total": 73,
       "pr_internal": 58,
       "pr_cloud_vendor": 5,
-      "pr_community": 11,
+      "pr_community": 10,
       "pr_sampled_closed": 100,
       "pr_fetch_error": "",
       "merged_prs": [
@@ -1438,16 +1428,6 @@
           "author_association": "MEMBER",
           "bucket": "internal",
           "merged_at": "2026-07-08T03:41:52Z"
-        },
-        {
-          "number": 1154,
-          "title": "Bump github.com/zclconf/go-cty from 1.18.1 to 1.19.0 in the gomod-dependencies group",
-          "html_url": "https://github.com/Azure/terraform-provider-azapi/pull/1154",
-          "author_login": "dependabot[bot]",
-          "author_company": "",
-          "author_association": "CONTRIBUTOR",
-          "bucket": "community",
-          "merged_at": "2026-07-08T02:45:11Z"
         }
       ],
       "has_framework": true,
@@ -1475,8 +1455,8 @@
       "repo_pushed_at": "2026-12-16T01:03:17Z",
       "repo_archived": false,
       "repo_stars": 489,
-      "repo_open_issues": 408,
-      "repo_age_years": 7.94,
+      "repo_open_issues": 409,
+      "repo_age_years": 7.95,
       "pr_window_days": 180,
       "pr_merged_total": 52,
       "pr_internal": 31,
@@ -2028,11 +2008,11 @@
       "source": "https://github.com/microsoft/terraform-provider-fabric",
       "repo": "microsoft/terraform-provider-fabric",
       "repo_created_at": "2023-11-20T17:35:32Z",
-      "repo_pushed_at": "2026-12-14T01:18:02Z",
+      "repo_pushed_at": "2026-12-20T09:13:44Z",
       "repo_archived": false,
       "repo_stars": 131,
       "repo_open_issues": 48,
-      "repo_age_years": 3.07,
+      "repo_age_years": 3.08,
       "pr_window_days": 180,
       "pr_merged_total": 63,
       "pr_internal": 34,
@@ -2729,19 +2709,39 @@
       "source": "https://github.com/hashicorp/terraform-provider-aws",
       "repo": "hashicorp/terraform-provider-aws",
       "repo_created_at": "2017-06-05T20:37:52Z",
-      "repo_pushed_at": "2026-12-17T13:14:10Z",
+      "repo_pushed_at": "2026-12-19T00:37:18Z",
       "repo_archived": false,
-      "repo_stars": 11181,
-      "repo_open_issues": 4380,
-      "repo_age_years": 9.53,
+      "repo_stars": 11182,
+      "repo_open_issues": 4423,
+      "repo_age_years": 9.54,
       "pr_window_days": 180,
-      "pr_merged_total": 81,
-      "pr_internal": 43,
+      "pr_merged_total": 82,
+      "pr_internal": 44,
       "pr_cloud_vendor": 13,
       "pr_community": 25,
       "pr_sampled_closed": 100,
       "pr_fetch_error": "",
       "merged_prs": [
+        {
+          "number": 51944,
+          "title": "`aws-sdk-go-v2` updates (Release 2026-12-17)",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51944",
+          "author_login": "ewbankkit",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-18T18:54:06Z"
+        },
+        {
+          "number": 51953,
+          "title": "r/aws_iam_virtual_mfa_device: Sweep only acceptance test devices",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51953",
+          "author_login": "YakDriver",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-18T18:10:22Z"
+        },
         {
           "number": 51801,
           "title": "resource/aws_comprehend_entity_recognizer: Adds rate limiting to Create and Delete",
@@ -3541,16 +3541,6 @@
           "author_association": "CONTRIBUTOR",
           "bucket": "community",
           "merged_at": "2026-11-24T20:36:07Z"
-        },
-        {
-          "number": 51506,
-          "title": "r/`aws_elasticache_user`: Clean up Read comments",
-          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51506",
-          "author_login": "taruntej-a",
-          "author_company": "@Hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-02T07:49:28Z"
         }
       ],
       "has_framework": true,
@@ -3579,7 +3569,7 @@
       "repo_archived": false,
       "repo_stars": 317,
       "repo_open_issues": 436,
-      "repo_age_years": 5.67,
+      "repo_age_years": 5.68,
       "pr_window_days": 180,
       "pr_merged_total": 21,
       "pr_internal": 2,
@@ -3824,8 +3814,8 @@
       "repo_pushed_at": "2026-12-17T00:35:47Z",
       "repo_archived": false,
       "repo_stars": 2680,
-      "repo_open_issues": 2346,
-      "repo_age_years": 9.53,
+      "repo_open_issues": 2344,
+      "repo_age_years": 9.54,
       "pr_window_days": 180,
       "pr_merged_total": 97,
       "pr_internal": 1,
@@ -4831,7 +4821,7 @@
       "repo_archived": false,
       "repo_stars": 319,
       "repo_open_issues": 8,
-      "repo_age_years": 8.24,
+      "repo_age_years": 8.25,
       "pr_window_days": 180,
       "pr_merged_total": 100,
       "pr_internal": 1,
@@ -5855,10 +5845,10 @@
         {
           "provider": "azure/azapi",
           "repo": "Azure/terraform-provider-azapi",
-          "total": 74,
+          "total": 73,
           "internal": 58,
           "cloud_vendor": 5,
-          "community": 11,
+          "community": 10,
           "status": "ok"
         },
         {
@@ -5873,8 +5863,8 @@
         {
           "provider": "hashicorp/azurerm",
           "repo": "hashicorp/terraform-provider-azurerm",
-          "total": 60,
-          "internal": 45,
+          "total": 59,
+          "internal": 44,
           "cloud_vendor": 2,
           "community": 13,
           "status": "ok"
@@ -5902,8 +5892,8 @@
         {
           "provider": "hashicorp/aws",
           "repo": "hashicorp/terraform-provider-aws",
-          "total": 81,
-          "internal": 43,
+          "total": 82,
+          "internal": 44,
           "cloud_vendor": 13,
           "community": 25,
           "status": "ok"
@@ -5941,6 +5931,30 @@
     },
     "merged_timeline": {
       "Azure": [
+        {
+          "provider": "hashicorp/azurerm",
+          "repo": "hashicorp/terraform-provider-azurerm",
+          "number": 34208,
+          "title": "add: changelog entry for #34197",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34208",
+          "author_login": "sreallymatt",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-18T21:44:33Z"
+        },
+        {
+          "provider": "hashicorp/azurerm",
+          "repo": "hashicorp/terraform-provider-azurerm",
+          "number": 34197,
+          "title": "`azurerm_maintenance_configuration` - add support for `Manitoba Standard Time` in time zones",
+          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/34197",
+          "author_login": "MalikDagher",
+          "author_company": "",
+          "author_association": "CONTRIBUTOR",
+          "bucket": "community",
+          "merged_at": "2026-12-17T15:19:26Z"
+        },
         {
           "provider": "hashicorp/azurerm",
           "repo": "hashicorp/terraform-provider-azurerm",
@@ -7358,42 +7372,6 @@
           "merged_at": "2026-11-03T14:14:04Z"
         },
         {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 33765,
-          "title": "Adds privacy notice",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/33765",
-          "author_login": "breathingdust",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-11-02T16:42:58Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 33761,
-          "title": "`azurerm_kubernetes_cluster` - support new KMS (CMK) by allowing versionless keys for `key_management_service.key_vault_key_id`",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/33761",
-          "author_login": "sreallymatt",
-          "author_company": "@hashicorp",
-          "author_association": "MEMBER",
-          "bucket": "internal",
-          "merged_at": "2026-11-02T14:03:41Z"
-        },
-        {
-          "provider": "hashicorp/azurerm",
-          "repo": "hashicorp/terraform-provider-azurerm",
-          "number": 33762,
-          "title": "Bump the github-actions group with 7 updates",
-          "html_url": "https://github.com/hashicorp/terraform-provider-azurerm/pull/33762",
-          "author_login": "dependabot[bot]",
-          "author_company": "",
-          "author_association": "CONTRIBUTOR",
-          "bucket": "community",
-          "merged_at": "2026-11-02T12:27:43Z"
-        },
-        {
           "provider": "microsoft/fabric",
           "repo": "microsoft/terraform-provider-fabric",
           "number": 1129,
@@ -8340,9 +8318,45 @@
           "author_association": "CONTRIBUTOR",
           "bucket": "cloud-vendor",
           "merged_at": "2026-08-26T17:36:29Z"
+        },
+        {
+          "provider": "azure/azapi",
+          "repo": "Azure/terraform-provider-azapi",
+          "number": 1193,
+          "title": "Fix retries for resource existence checks",
+          "html_url": "https://github.com/Azure/terraform-provider-azapi/pull/1193",
+          "author_login": "hqhqhqhqhqhqhqhqhqhqhq",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-08-26T04:01:35Z"
         }
       ],
       "AWS": [
+        {
+          "provider": "hashicorp/aws",
+          "repo": "hashicorp/terraform-provider-aws",
+          "number": 51944,
+          "title": "`aws-sdk-go-v2` updates (Release 2026-12-17)",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51944",
+          "author_login": "ewbankkit",
+          "author_company": "",
+          "author_association": "COLLABORATOR",
+          "bucket": "internal",
+          "merged_at": "2026-12-18T18:54:06Z"
+        },
+        {
+          "provider": "hashicorp/aws",
+          "repo": "hashicorp/terraform-provider-aws",
+          "number": 51953,
+          "title": "r/aws_iam_virtual_mfa_device: Sweep only acceptance test devices",
+          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51953",
+          "author_login": "YakDriver",
+          "author_company": "@hashicorp",
+          "author_association": "MEMBER",
+          "bucket": "internal",
+          "merged_at": "2026-12-18T18:10:22Z"
+        },
         {
           "provider": "hashicorp/aws",
           "repo": "hashicorp/terraform-provider-aws",
@@ -8810,18 +8824,6 @@
           "author_association": "CONTRIBUTOR",
           "bucket": "community",
           "merged_at": "2026-12-02T15:25:57Z"
-        },
-        {
-          "provider": "hashicorp/aws",
-          "repo": "hashicorp/terraform-provider-aws",
-          "number": 51506,
-          "title": "r/`aws_elasticache_user`: Clean up Read comments",
-          "html_url": "https://github.com/hashicorp/terraform-provider-aws/pull/51506",
-          "author_login": "taruntej-a",
-          "author_company": "@Hashicorp",
-          "author_association": "COLLABORATOR",
-          "bucket": "internal",
-          "merged_at": "2026-12-02T07:49:28Z"
         },
         {
           "provider": "hashicorp/aws",
